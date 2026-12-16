@@ -1,0 +1,24 @@
+{
+  "name": "shiqu-little-garden",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "tsx --test tests/*.test.ts",
+    "prepare:assets": "node scripts/prepare-all-assets.mjs"
+  },
+  "dependencies": {
+    "@cloudbase/js-sdk": "3.11.2",
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "24.10.1",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vite": "6.4.6"
+  }
+}

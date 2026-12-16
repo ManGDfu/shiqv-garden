@@ -1,0 +1,281 @@
+{
+  "date": "2026-11-25",
+  "version": "0.1.1",
+  "compiledStatic": true,
+  "subdirectoryHosted": true,
+  "results": [
+    {
+      "check": "compiled desktop title, native fullscreen enter/exit and new game",
+      "viewport": {
+        "w": 1366,
+        "h": 900
+      },
+      "side": {
+        "x": 0,
+        "y": 70,
+        "w": 302,
+        "h": 758
+      },
+      "stage": {
+        "x": 302,
+        "y": 70,
+        "w": 1064,
+        "h": 758
+      },
+      "host": {
+        "x": 302,
+        "y": 70,
+        "w": 1064,
+        "h": 758
+      },
+      "canvas": {
+        "x": 302,
+        "y": 70,
+        "w": 1064,
+        "h": 758
+      },
+      "nav": {
+        "x": 0,
+        "y": 828,
+        "w": 1366,
+        "h": 72
+      },
+      "overflow": false
+    },
+    {
+      "check": "live orientation change retains state; canvas fits host",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "side": {
+        "x": 0,
+        "y": 454.671875,
+        "w": 390,
+        "h": 596.140625
+      },
+      "stage": {
+        "x": 0,
+        "y": 58,
+        "w": 390,
+        "h": 396.671875
+      },
+      "host": {
+        "x": 0,
+        "y": 58,
+        "w": 390,
+        "h": 394.671875
+      },
+      "canvas": {
+        "x": 0,
+        "y": 58,
+        "w": 390,
+        "h": 394
+      },
+      "nav": {
+        "x": 0,
+        "y": 778,
+        "w": 390,
+        "h": 66
+      },
+      "overflow": false
+    },
+    {
+      "check": "live orientation change retains state; canvas fits host",
+      "viewport": {
+        "w": 844,
+        "h": 390
+      },
+      "side": {
+        "x": 0,
+        "y": 46,
+        "w": 226,
+        "h": 294
+      },
+      "stage": {
+        "x": 226,
+        "y": 46,
+        "w": 618,
+        "h": 294
+      },
+      "host": {
+        "x": 226,
+        "y": 46,
+        "w": 618,
+        "h": 294
+      },
+      "canvas": {
+        "x": 226,
+        "y": 46,
+        "w": 618,
+        "h": 294
+      },
+      "nav": {
+        "x": 0,
+        "y": 340,
+        "w": 844,
+        "h": 50
+      },
+      "overflow": false
+    },
+    {
+      "check": "live orientation change retains state; canvas fits host",
+      "viewport": {
+        "w": 667,
+        "h": 375
+      },
+      "side": {
+        "x": 0,
+        "y": 46,
+        "w": 180.078125,
+        "h": 279
+      },
+      "stage": {
+        "x": 180.078125,
+        "y": 46,
+        "w": 486.921875,
+        "h": 279
+      },
+      "host": {
+        "x": 180.078125,
+        "y": 46,
+        "w": 486.921875,
+        "h": 279
+      },
+      "canvas": {
+        "x": 180.078125,
+        "y": 46,
+        "w": 486,
+        "h": 279
+      },
+      "nav": {
+        "x": 0,
+        "y": 325,
+        "w": 667,
+        "h": 50
+      },
+      "overflow": false
+    },
+    {
+      "check": "live orientation change retains state; canvas fits host",
+      "viewport": {
+        "w": 568,
+        "h": 320
+      },
+      "side": {
+        "x": 0,
+        "y": 46,
+        "w": 180,
+        "h": 224
+      },
+      "stage": {
+        "x": 180,
+        "y": 46,
+        "w": 388,
+        "h": 224
+      },
+      "host": {
+        "x": 180,
+        "y": 46,
+        "w": 388,
+        "h": 224
+      },
+      "canvas": {
+        "x": 180,
+        "y": 46,
+        "w": 388,
+        "h": 224
+      },
+      "nav": {
+        "x": 0,
+        "y": 270,
+        "w": 568,
+        "h": 50
+      },
+      "overflow": false
+    },
+    {
+      "check": "live orientation change retains state; canvas fits host",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "side": {
+        "x": 0,
+        "y": 454.671875,
+        "w": 390,
+        "h": 596.140625
+      },
+      "stage": {
+        "x": 0,
+        "y": 58,
+        "w": 390,
+        "h": 396.671875
+      },
+      "host": {
+        "x": 0,
+        "y": 58,
+        "w": 390,
+        "h": 394.671875
+      },
+      "canvas": {
+        "x": 0,
+        "y": 58,
+        "w": 390,
+        "h": 394
+      },
+      "nav": {
+        "x": 0,
+        "y": 778,
+        "w": 390,
+        "h": 66
+      },
+      "overflow": false
+    },
+    {
+      "check": "live orientation change retains state; canvas fits host",
+      "viewport": {
+        "w": 740,
+        "h": 360
+      },
+      "side": {
+        "x": 0,
+        "y": 46,
+        "w": 199.796875,
+        "h": 264
+      },
+      "stage": {
+        "x": 199.796875,
+        "y": 46,
+        "w": 540.203125,
+        "h": 264
+      },
+      "host": {
+        "x": 199.796875,
+        "y": 46,
+        "w": 540.203125,
+        "h": 264
+      },
+      "canvas": {
+        "x": 199.796875,
+        "y": 46,
+        "w": 540,
+        "h": 264
+      },
+      "nav": {
+        "x": 0,
+        "y": 310,
+        "w": 740,
+        "h": 50
+      },
+      "overflow": false
+    },
+    {
+      "check": "real canvas clean hotspot remains clickable after six orientation changes",
+      "zone": "clean_a"
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "note": "Chrome desktop and Pixel 7 UA/touch emulation; latest update not yet uploaded to ModelScope or physically checked in WeChat/iOS."
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-28",
+  "version": "0.3.1",
+  "scope": "Actual primary open button in local production build; isolated guest save, disabled real auth configuration",
+  "checks": [
+    {
+      "buttonWidth": 100,
+      "iconWidth": 16,
+      "iconHeight": 16,
+      "frame": "ui-selected-frame.svg"
+    },
+    {
+      "buttonWidth": 320,
+      "iconWidth": 16,
+      "iconHeight": 16,
+      "frame": "ui-selected-frame.svg"
+    },
+    {
+      "buttonWidth": 680,
+      "iconWidth": 16,
+      "iconHeight": 16,
+      "frame": "ui-selected-frame.svg"
+    }
+  ],
+  "errors": []
+}

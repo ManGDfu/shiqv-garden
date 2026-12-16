@@ -1,0 +1,33 @@
+{
+  "version": "0.4.0",
+  "status": "published_and_verified",
+  "date": "2026-11-28",
+  "verifiedAt": "2026-11-28T14:14:19.108698+00:00",
+  "url": "https://shiqu-garden-d7guc7twt4e78daf3-1525658281.tcloudbaseapp.com/",
+  "refreshUrl": "https://shiqu-garden-d7guc7twt4e78daf3-1525658281.tcloudbaseapp.com/?v=0.4.0",
+  "envId": "shiqu-garden-d7guc7twt4e78daf3",
+  "region": "ap-shanghai",
+  "buildEntry": "index-CVwpfJj-.js",
+  "totalFiles": 321,
+  "successfulFiles": 321,
+  "failedFiles": 0,
+  "remoteVerified": true,
+  "backupPrefix": ".cloudbase-backup/1795875174381/",
+  "checks": {
+    "unit": 88,
+    "actualMainGroups": 29,
+    "actualMainLayouts": 169,
+    "buglogMainGroups": 10,
+    "cloudMockGroups": 10,
+    "craftAutoGroups": 19,
+    "craftLayouts": 88,
+    "sceneMapSizes": 4,
+    "sceneLifecycleSizes": 3,
+    "productionSmoke": 8,
+    "publishedSmoke": 6
+  },
+  "physicalPhoneTested": false,
+  "livePlayerWrites": false,
+  "unchangedSaveModules": 8,
+  "notes": "All PDF requested fixes mapped in docs/修改日志修复对照_v0.4.0.md. Same environment/domain/schema. No GitHub changes made."
+}

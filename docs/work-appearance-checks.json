@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-28",
+  "scope": "isolated browser canvas using real WebP layers; no accounts, save modifications or CloudBase requests",
+  "results": [
+    {
+      "shape": "bowl",
+      "diffs": {
+        "pattern": {
+          "rgb": 1156,
+          "alpha": 0,
+          "leaks": 0
+        },
+        "variant": {
+          "rgb": 309,
+          "alpha": 0,
+          "leaks": 0
+        },
+        "offset": {
+          "rgb": 1580,
+          "alpha": 0,
+          "leaks": 0
+        }
+      },
+      "cached": true,
+      "dimensions": [
+        192,
+        192
+      ]
+    },
+    {
+      "shape": "meiping",
+      "diffs": {
+        "pattern": {
+          "rgb": 927,
+          "alpha": 0,
+          "leaks": 0
+        },
+        "variant": {
+          "rgb": 322,
+          "alpha": 0,
+          "leaks": 0
+        },
+        "offset": {
+          "rgb": 967,
+          "alpha": 0,
+          "leaks": 0
+        }
+      },
+      "cached": true,
+      "dimensions": [
+        192,
+        192
+      ]
+    },
+    {
+      "shape": "jar",
+      "diffs": {
+        "pattern": {
+          "rgb": 1113,
+          "alpha": 0,
+          "leaks": 0
+        },
+        "variant": {
+          "rgb": 329,
+          "alpha": 0,
+          "leaks": 0
+        },
+        "offset": {
+          "rgb": 1110,
+          "alpha": 0,
+          "leaks": 0
+        }
+      },
+      "cached": true,
+      "dimensions": [
+        192,
+        192
+      ]
+    },
+    {
+      "shape": "yuhuchun",
+      "diffs": {
+        "pattern": {
+          "rgb": 539,
+          "alpha": 0,
+          "leaks": 0
+        },
+        "variant": {
+          "rgb": 308,
+          "alpha": 0,
+          "leaks": 0
+        },
+        "offset": {
+          "rgb": 869,
+          "alpha": 0,
+          "leaks": 0
+        }
+      },
+      "cached": true,
+      "dimensions": [
+        192,
+        192
+      ]
+    },
+    {
+      "shape": "cupstand",
+      "diffs": {
+        "pattern": {
+          "rgb": 912,
+          "alpha": 0,
+          "leaks": 0
+        },
+        "variant": {
+          "rgb": 256,
+          "alpha": 0,
+          "leaks": 0
+        },
+        "offset": {
+          "rgb": 1134,
+          "alpha": 0,
+          "leaks": 0
+        }
+      },
+      "cached": true,
+      "dimensions": [
+        192,
+        192
+      ]
+    }
+  ],
+  "mutationSafety": {
+    "sameSnapshot": true,
+    "distinctNewAppearance": true,
+    "originalSize": 256
+  },
+  "print": {
+    "width": 256,
+    "height": 256,
+    "visible": 42201
+  },
+  "offset": [
+    -15,
+    15
+  ],
+  "differentKeys": true,
+  "errors": []
+}

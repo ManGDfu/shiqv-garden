@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "revision": 41,
+  "deliveryScope": "core",
+  "player": {
+    "nickname": "迁移测试",
+    "appearance": "girl"
+  },
+  "coins": 311,
+  "handoverDone": true,
+  "cleanedZones": [
+    "clean_a",
+    "clean_b",
+    "clean_c"
+  ],
+  "explorationDone": [
+    "EX02",
+    "EX01",
+    "EX04"
+  ],
+  "clues": [
+    "CL_CERAMIC",
+    "CL_PRINT",
+    "CL_STAGE"
+  ],
+  "restoredBuildings": [
+    "CERAMIC",
+    "PRINT",
+    "STAGE"
+  ],
+  "unlockedOptions": [
+    "shape:bowl",
+    "method:wheel",
+    "palette:white",
+    "palette:rice",
+    "pattern:plain",
+    "shape:meiping",
+    "pattern:branch",
+    "plate:tile",
+    "ink:black",
+    "technique:dab",
+    "technique:rub"
+  ],
+  "works": {
+    "89133e19-e498-4cd8-906d-16b061f077d9": {
+      "instanceId": "89133e19-e498-4cd8-906d-16b061f077d9",
+      "kind": "ceramic",
+      "recipe": {
+        "shape": "bowl",
+        "method": "wheel",
+        "palette": "white",
+        "pattern": "plain"
+      },
+      "name": "旧版作品",
+      "authors": [
+        "迁移测试"
+      ],
+      "variant": null,
+      "appearance": {},
+      "createdAtSequence": 8,
+      "location": "slot",
+      "consumedBy": null
+    },
+    "968bc87b-6589-4e63-a706-ec65692d71a9": {
+      "instanceId": "968bc87b-6589-4e63-a706-ec65692d71a9",
+      "kind": "ceramic",
+      "recipe": {
+        "shape": "bowl",
+        "method": "wheel",
+        "palette": "white",
+        "pattern": "plain"
+      },
+      "name": "旧版作品",
+      "authors": [
+        "迁移测试"
+      ],
+      "variant": "flow",
+      "appearance": {},
+      "createdAtSequence": 11,
+      "location": "slot",
+      "consumedBy": null
+    },
+    "2a498b19-403d-4d1e-8fdc-9c65bd356f9f": {
+      "instanceId": "2a498b19-403d-4d1e-8fdc-9c65bd356f9f",
+      "kind": "ceramic",
+      "recipe": {
+        "shape": "bowl",
+        "method": "wheel",
+        "palette": "white",
+        "pattern": "plain"
+      },
+      "name": "旧版作品",
+      "authors": [
+        "迁移测试"
+      ],
+      "variant": null,
+      "appearance": {},
+      "createdAtSequence": 14,
+      "location": "slot",
+      "consumedBy": null
+    },
+    "3b36da21-1566-47cb-a02b-625119b49d03": {
+      "instanceId": "3b36da21-1566-47cb-a02b-625119b49d03",
+      "kind": "print",
+      "recipe": {
+        "plate": "tile",
+        "ink": "black",
+        "technique": "dab"
+      },
+      "name": "旧版作品",
+      "authors": [
+        "迁移测试"
+      ],
+      "variant": null,
+      "appearance": {},
+      "createdAtSequence": 27,
+      "location": "slot",
+      "consumedBy": null
+    }
+  },
+  "displaySlots": {
+    "sample_ceramic": "89133e19-e498-4cd8-906d-16b061f077d9",
+    "sample_print": "3b36da21-1566-47cb-a02b-625119b49d03",
+    "yard_1": "968bc87b-6589-4e63-a706-ec65692d71a9",
+    "yard_2": "2a498b19-403d-4d1e-8fdc-9c65bd356f9f",
+    "yard_3": null,
+    "yard_4": null
+  },
+  "bestStars": {
+    "huangmei": 1,
+    "nuo": 0
+  },
+  "claimedRewardKeys": [
+    "hand_over",
+    "explore:EX02",
+    "first_ceramic",
+    "first_open",
+    "explore:EX01",
+    "first_print",
+    "explore:EX04",
+    "first_practice:huangmei"
+  ],
+  "completedSessions": 4,
+  "visitors": {
+    "10": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "11": {
+      "firstSeen": true,
+      "visitCount": 1
+    },
+    "12": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "14": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "15": {
+      "firstSeen": true,
+      "visitCount": 2
+    },
+    "06": {
+      "firstSeen": true,
+      "visitCount": 3
+    },
+    "07": {
+      "firstSeen": true,
+      "visitCount": 4
+    },
+    "08": {
+      "firstSeen": true,
+      "visitCount": 2
+    },
+    "09": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "13A": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "13B": {
+      "firstSeen": false,
+      "visitCount": 0
+    }
+  },
+  "knownKnowledgeIds": [],
+  "messages": [
+    "PH_PRINT_3",
+    "PH_STAGE_5"
+  ],
+  "readMessages": [],
+  "saleQuota": {
+    "ceramic": 2,
+    "print": 2
+  },
+  "decorations": [],
+  "activeRun": {
+    "runId": "1b0b4e97-593d-4d70-9f58-49fc2bbf7379",
+    "createdRevision": 40,
+    "elapsedMs": 72000,
+    "seed": "3a9380c7-35a8-4578-af6d-6a1c047275a3",
+    "snapshot": {
+      "themeId": "TH_STAGE",
+      "performanceId": "huangmei",
+      "stars": 1,
+      "capacity": 4,
+      "displayedWorkIds": [
+        "968bc87b-6589-4e63-a706-ec65692d71a9",
+        "2a498b19-403d-4d1e-8fdc-9c65bd356f9f"
+      ],
+      "activeWorkshops": [
+        "ceramic",
+        "print"
+      ]
+    },
+    "visitorPlan": [
+      {
+        "visitorId": "14",
+        "arrivalMs": 1000,
+        "target": "ceramic",
+        "jobStartMs": 60000,
+        "jobEndMs": 75000,
+        "watchedShow": true
+      },
+      {
+        "visitorId": "06",
+        "arrivalMs": 4000,
+        "target": "print",
+        "jobStartMs": 60000,
+        "jobEndMs": 75000,
+        "watchedShow": true
+      },
+      {
+        "visitorId": "15",
+        "arrivalMs": 7000,
+        "target": "ceramic",
+        "jobStartMs": 60000,
+        "jobEndMs": 75000,
+        "watchedShow": true
+      },
+      {
+        "visitorId": "07",
+        "arrivalMs": 10000,
+        "target": "print",
+        "jobStartMs": 60000,
+        "jobEndMs": 75000,
+        "watchedShow": true
+      }
+    ],
+    "provisionalIntroIds": [
+      "14"
+    ],
+    "processedEventIds": [
+      "14:arrival",
+      "06:arrival",
+      "15:arrival",
+      "07:arrival",
+      "06:show",
+      "07:show",
+      "14:show",
+      "15:show"
+    ]
+  },
+  "pendingCraft": null,
+  "lastRunResult": {
+    "runId": "e3a7e2f9-13f0-45f9-9af1-4608c06fda59",
+    "kind": "completed",
+    "elapsedMs": 180000,
+    "sessionNumber": 4,
+    "themeId": "TH_CERAMIC",
+    "visitorIds": [
+      "11",
+      "08",
+      "06",
+      "07"
+    ],
+    "newVisitorIds": [
+      "11"
+    ],
+    "completedVisitorIds": [
+      "11",
+      "08",
+      "06",
+      "07"
+    ],
+    "themeMet": true,
+    "income": {
+      "base": 25,
+      "experience": 12,
+      "theme": 10,
+      "first": 0,
+      "total": 47
+    },
+    "messageIds": [
+      "PH_STAGE_5"
+    ],
+    "acknowledged": true
+  },
+  "journal": [
+    {
+      "runId": "e9b30d33-5070-40e6-86ca-32343ca59cef",
+      "kind": "completed",
+      "elapsedMs": 180000,
+      "sessionNumber": 1,
+      "themeId": "TH_CERAMIC",
+      "visitorIds": [
+        "06",
+        "07"
+      ],
+      "newVisitorIds": [
+        "06",
+        "07"
+      ],
+      "completedVisitorIds": [
+        "06",
+        "07"
+      ],
+      "themeMet": true,
+      "income": {
+        "base": 25,
+        "experience": 6,
+        "theme": 10,
+        "first": 50,
+        "total": 91
+      },
+      "messageIds": [],
+      "acknowledged": false
+    },
+    {
+      "runId": "03ccc877-3d59-4318-a682-0f2189ac09a0",
+      "kind": "completed",
+      "elapsedMs": 180000,
+      "sessionNumber": 2,
+      "themeId": "TH_CERAMIC",
+      "visitorIds": [
+        "15",
+        "07"
+      ],
+      "newVisitorIds": [
+        "15"
+      ],
+      "completedVisitorIds": [
+        "15",
+        "07"
+      ],
+      "themeMet": true,
+      "income": {
+        "base": 25,
+        "experience": 6,
+        "theme": 10,
+        "first": 0,
+        "total": 41
+      },
+      "messageIds": [
+        "PH_PRINT_3"
+      ],
+      "acknowledged": false
+    },
+    {
+      "runId": "a4cbb475-db04-4144-bd51-234a48392c88",
+      "kind": "completed",
+      "elapsedMs": 180000,
+      "sessionNumber": 3,
+      "themeId": "TH_CERAMIC",
+      "visitorIds": [
+        "08",
+        "15",
+        "06",
+        "07"
+      ],
+      "newVisitorIds": [
+        "08"
+      ],
+      "completedVisitorIds": [
+        "08",
+        "15",
+        "06",
+        "07"
+      ],
+      "themeMet": true,
+      "income": {
+        "base": 25,
+        "experience": 12,
+        "theme": 10,
+        "first": 0,
+        "total": 47
+      },
+      "messageIds": [],
+      "acknowledged": false
+    },
+    {
+      "runId": "e3a7e2f9-13f0-45f9-9af1-4608c06fda59",
+      "kind": "completed",
+      "elapsedMs": 180000,
+      "sessionNumber": 4,
+      "themeId": "TH_CERAMIC",
+      "visitorIds": [
+        "11",
+        "08",
+        "06",
+        "07"
+      ],
+      "newVisitorIds": [
+        "11"
+      ],
+      "completedVisitorIds": [
+        "11",
+        "08",
+        "06",
+        "07"
+      ],
+      "themeMet": true,
+      "income": {
+        "base": 25,
+        "experience": 12,
+        "theme": 10,
+        "first": 0,
+        "total": 47
+      },
+      "messageIds": [
+        "PH_STAGE_5"
+      ],
+      "acknowledged": false
+    }
+  ],
+  "settings": {
+    "music": 0.35,
+    "effects": 0.5,
+    "assist": false
+  },
+  "completedTransactionIds": [
+    "settle:e9b30d33-5070-40e6-86ca-32343ca59cef",
+    "settle:03ccc877-3d59-4318-a682-0f2189ac09a0",
+    "settle:a4cbb475-db04-4144-bd51-234a48392c88",
+    "settle:e3a7e2f9-13f0-45f9-9af1-4608c06fda59"
+  ]
+}

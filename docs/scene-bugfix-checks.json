@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-28",
+  "scope": "real Phaser with reducer fixtures; no CloudBase requests or player writes",
+  "results": [
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "initial": {
+        "clutter": [],
+        "people": 2,
+        "bubbles": 2,
+        "stateUnchanged": true,
+        "works": [
+          "work-appearance:{\"size\":256,\"base\":\"assets/ceramic-bowl-white.webp\",\"pattern\":null,\"variant\":null,\"mask\":\"assets/mask-ceramic-bowl.webp\",\"offset\":0}",
+          "work-appearance:{\"size\":256,\"base\":\"assets/ceramic-bowl-white.webp\",\"pattern\":\"assets/pattern-branch.webp\",\"variant\":null,\"mask\":\"assets/mask-ceramic-bowl.webp\",\"offset\":12}"
+        ],
+        "backgroundCount": 1
+      },
+      "retained": {
+        "background": true,
+        "person": true,
+        "target": true,
+        "work": true,
+        "camera": true
+      },
+      "checks": "complete appearance textures, corner rubbish removed, familiar idle visitors without progress writes, 100 refreshes preserve canvas objects/camera/DOM, clock-zero welcome, grounded entrance, visible speech, mode-switch/destroy cleanup"
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "initial": {
+        "clutter": [],
+        "people": 2,
+        "bubbles": 2,
+        "stateUnchanged": true,
+        "works": [
+          "work-appearance:{\"size\":256,\"base\":\"assets/ceramic-bowl-white.webp\",\"pattern\":null,\"variant\":null,\"mask\":\"assets/mask-ceramic-bowl.webp\",\"offset\":0}",
+          "work-appearance:{\"size\":256,\"base\":\"assets/ceramic-bowl-white.webp\",\"pattern\":\"assets/pattern-branch.webp\",\"variant\":null,\"mask\":\"assets/mask-ceramic-bowl.webp\",\"offset\":12}"
+        ],
+        "backgroundCount": 1
+      },
+      "retained": {
+        "background": true,
+        "person": true,
+        "target": true,
+        "work": true,
+        "camera": true
+      },
+      "checks": "complete appearance textures, corner rubbish removed, familiar idle visitors without progress writes, 100 refreshes preserve canvas objects/camera/DOM, clock-zero welcome, grounded entrance, visible speech, mode-switch/destroy cleanup"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "initial": {
+        "clutter": [],
+        "people": 2,
+        "bubbles": 2,
+        "stateUnchanged": true,
+        "works": [
+          "work-appearance:{\"size\":256,\"base\":\"assets/ceramic-bowl-white.webp\",\"pattern\":null,\"variant\":null,\"mask\":\"assets/mask-ceramic-bowl.webp\",\"offset\":0}",
+          "work-appearance:{\"size\":256,\"base\":\"assets/ceramic-bowl-white.webp\",\"pattern\":\"assets/pattern-branch.webp\",\"variant\":null,\"mask\":\"assets/mask-ceramic-bowl.webp\",\"offset\":12}"
+        ],
+        "backgroundCount": 1
+      },
+      "retained": {
+        "background": true,
+        "person": true,
+        "target": true,
+        "work": true,
+        "camera": true
+      },
+      "checks": "complete appearance textures, corner rubbish removed, familiar idle visitors without progress writes, 100 refreshes preserve canvas objects/camera/DOM, clock-zero welcome, grounded entrance, visible speech, mode-switch/destroy cleanup"
+    }
+  ],
+  "errors": []
+}

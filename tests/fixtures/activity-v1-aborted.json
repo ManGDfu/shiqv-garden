@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "revision": 22,
+  "deliveryScope": "core",
+  "player": {
+    "nickname": "迁移测试",
+    "appearance": "girl"
+  },
+  "coins": 197,
+  "handoverDone": true,
+  "cleanedZones": [
+    "clean_a",
+    "clean_b",
+    "clean_c"
+  ],
+  "explorationDone": [
+    "EX02"
+  ],
+  "clues": [
+    "CL_CERAMIC"
+  ],
+  "restoredBuildings": [
+    "CERAMIC"
+  ],
+  "unlockedOptions": [
+    "shape:bowl",
+    "method:wheel",
+    "palette:white",
+    "palette:rice",
+    "pattern:plain",
+    "shape:meiping",
+    "pattern:branch"
+  ],
+  "works": {
+    "2fea5f83-d663-4c7a-a16d-d6c81a3fb454": {
+      "instanceId": "2fea5f83-d663-4c7a-a16d-d6c81a3fb454",
+      "kind": "ceramic",
+      "recipe": {
+        "shape": "bowl",
+        "method": "wheel",
+        "palette": "white",
+        "pattern": "plain"
+      },
+      "name": "旧版作品",
+      "authors": [
+        "迁移测试"
+      ],
+      "variant": null,
+      "appearance": {},
+      "createdAtSequence": 8,
+      "location": "slot",
+      "consumedBy": null
+    },
+    "81c73840-74c2-4d6c-aa99-985d63bc5f73": {
+      "instanceId": "81c73840-74c2-4d6c-aa99-985d63bc5f73",
+      "kind": "ceramic",
+      "recipe": {
+        "shape": "bowl",
+        "method": "wheel",
+        "palette": "white",
+        "pattern": "plain"
+      },
+      "name": "旧版作品",
+      "authors": [
+        "迁移测试"
+      ],
+      "variant": null,
+      "appearance": {},
+      "createdAtSequence": 11,
+      "location": "slot",
+      "consumedBy": null
+    },
+    "91f1f729-3d73-4b93-976c-9c2858e5a2fd": {
+      "instanceId": "91f1f729-3d73-4b93-976c-9c2858e5a2fd",
+      "kind": "ceramic",
+      "recipe": {
+        "shape": "bowl",
+        "method": "wheel",
+        "palette": "white",
+        "pattern": "plain"
+      },
+      "name": "旧版作品",
+      "authors": [
+        "迁移测试"
+      ],
+      "variant": null,
+      "appearance": {},
+      "createdAtSequence": 14,
+      "location": "slot",
+      "consumedBy": null
+    }
+  },
+  "displaySlots": {
+    "sample_ceramic": "2fea5f83-d663-4c7a-a16d-d6c81a3fb454",
+    "sample_print": null,
+    "yard_1": "81c73840-74c2-4d6c-aa99-985d63bc5f73",
+    "yard_2": "91f1f729-3d73-4b93-976c-9c2858e5a2fd",
+    "yard_3": null,
+    "yard_4": null
+  },
+  "bestStars": {
+    "huangmei": 0,
+    "nuo": 0
+  },
+  "claimedRewardKeys": [
+    "hand_over",
+    "explore:EX02",
+    "first_ceramic",
+    "first_open"
+  ],
+  "completedSessions": 1,
+  "visitors": {
+    "10": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "11": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "12": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "14": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "15": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "06": {
+      "firstSeen": true,
+      "visitCount": 1
+    },
+    "07": {
+      "firstSeen": true,
+      "visitCount": 1
+    },
+    "08": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "09": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "13A": {
+      "firstSeen": false,
+      "visitCount": 0
+    },
+    "13B": {
+      "firstSeen": false,
+      "visitCount": 0
+    }
+  },
+  "knownKnowledgeIds": [],
+  "messages": [],
+  "readMessages": [],
+  "saleQuota": {
+    "ceramic": 2,
+    "print": 2
+  },
+  "decorations": [],
+  "activeRun": null,
+  "pendingCraft": null,
+  "lastRunResult": {
+    "runId": "95e50152-64b3-4927-a069-d6cbabfa473e",
+    "kind": "aborted",
+    "elapsedMs": 120000,
+    "sessionNumber": null,
+    "themeId": "TH_CERAMIC",
+    "visitorIds": [
+      "15",
+      "06"
+    ],
+    "newVisitorIds": [],
+    "completedVisitorIds": [
+      "15",
+      "06"
+    ],
+    "themeMet": false,
+    "income": {
+      "base": 0,
+      "experience": 6,
+      "theme": 0,
+      "first": 0,
+      "total": 6
+    },
+    "messageIds": [],
+    "acknowledged": false
+  },
+  "journal": [
+    {
+      "runId": "f11dc1c5-32fa-4aaa-a87d-5ef271b314a1",
+      "kind": "completed",
+      "elapsedMs": 180000,
+      "sessionNumber": 1,
+      "themeId": "TH_CERAMIC",
+      "visitorIds": [
+        "06",
+        "07"
+      ],
+      "newVisitorIds": [
+        "06",
+        "07"
+      ],
+      "completedVisitorIds": [
+        "06",
+        "07"
+      ],
+      "themeMet": true,
+      "income": {
+        "base": 25,
+        "experience": 6,
+        "theme": 10,
+        "first": 50,
+        "total": 91
+      },
+      "messageIds": [],
+      "acknowledged": false
+    }
+  ],
+  "settings": {
+    "music": 0.35,
+    "effects": 0.5,
+    "assist": false
+  },
+  "completedTransactionIds": [
+    "settle:f11dc1c5-32fa-4aaa-a87d-5ef271b314a1",
+    "settle:95e50152-64b3-4927-a069-d6cbabfa473e"
+  ]
+}

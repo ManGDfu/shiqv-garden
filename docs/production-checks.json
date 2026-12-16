@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-25",
+  "target": "local production dist over HTTP",
+  "checks": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "overflow": false,
+      "coins": "100\n园币"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "overflow": false,
+      "coins": "100"
+    }
+  ]
+}

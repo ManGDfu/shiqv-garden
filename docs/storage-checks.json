@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-27T08:33:46.891Z",
+  "browser": "Chrome headless",
+  "checks": {
+    "roundTrip": true,
+    "badRetained": true,
+    "replacementNotifiedOnce": true,
+    "missingRecovered": true,
+    "damagedRecovered": true,
+    "bothRejected": true,
+    "invalidOriginalRetained": true
+  }
+}

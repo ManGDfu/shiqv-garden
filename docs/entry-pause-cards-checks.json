@@ -1,0 +1,277 @@
+{
+  "date": "2026-11-26T07:17:10.845Z",
+  "results": [
+    {
+      "label": "1366x900 handover initial",
+      "viewport": [
+        1366,
+        900
+      ],
+      "dialogBottom": 810,
+      "bodyBottom": 808,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "1366x900 handover boy",
+      "viewport": [
+        1366,
+        900
+      ],
+      "dialogBottom": 810,
+      "bodyBottom": 808,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "1366x900 handover filled",
+      "viewport": [
+        1366,
+        900
+      ],
+      "dialogBottom": 810,
+      "bodyBottom": 808,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "1366x900 handover dialogue",
+      "viewport": [
+        1366,
+        900
+      ],
+      "dialogBottom": 810,
+      "bodyBottom": 808,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "1366x900 pause",
+      "viewport": [
+        1366,
+        900
+      ],
+      "dialogBottom": 810,
+      "bodyBottom": 808,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "844x390 handover initial",
+      "viewport": [
+        844,
+        390
+      ],
+      "dialogBottom": 384,
+      "bodyBottom": 382,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "844x390 handover boy",
+      "viewport": [
+        844,
+        390
+      ],
+      "dialogBottom": 384,
+      "bodyBottom": 382,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "844x390 handover filled",
+      "viewport": [
+        844,
+        390
+      ],
+      "dialogBottom": 384,
+      "bodyBottom": 382,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "844x390 handover dialogue",
+      "viewport": [
+        844,
+        390
+      ],
+      "dialogBottom": 384,
+      "bodyBottom": 382,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "844x390 pause",
+      "viewport": [
+        844,
+        390
+      ],
+      "dialogBottom": 384,
+      "bodyBottom": 382,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "667x375 handover initial",
+      "viewport": [
+        667,
+        375
+      ],
+      "dialogBottom": 369,
+      "bodyBottom": 367,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "667x375 handover boy",
+      "viewport": [
+        667,
+        375
+      ],
+      "dialogBottom": 369,
+      "bodyBottom": 367,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "667x375 handover filled",
+      "viewport": [
+        667,
+        375
+      ],
+      "dialogBottom": 369,
+      "bodyBottom": 367,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "667x375 handover dialogue",
+      "viewport": [
+        667,
+        375
+      ],
+      "dialogBottom": 369,
+      "bodyBottom": 367,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "667x375 pause",
+      "viewport": [
+        667,
+        375
+      ],
+      "dialogBottom": 369,
+      "bodyBottom": 367,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "390x844 handover initial",
+      "viewport": [
+        390,
+        844
+      ],
+      "dialogBottom": 812,
+      "bodyBottom": 810,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "390x844 handover boy",
+      "viewport": [
+        390,
+        844
+      ],
+      "dialogBottom": 812,
+      "bodyBottom": 810,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "390x844 handover filled",
+      "viewport": [
+        390,
+        844
+      ],
+      "dialogBottom": 812,
+      "bodyBottom": 810,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "390x844 handover dialogue",
+      "viewport": [
+        390,
+        844
+      ],
+      "dialogBottom": 812,
+      "bodyBottom": 810,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    },
+    {
+      "label": "390x844 pause",
+      "viewport": [
+        390,
+        844
+      ],
+      "dialogBottom": 812,
+      "bodyBottom": 810,
+      "bodyExtra": 0,
+      "issues": [],
+      "outsideViewport": [],
+      "smallControls": []
+    }
+  ],
+  "events": [
+    "1366x900 appearance/nickname/cleanup preserve the original handover event",
+    "1366x900 resume/settings/early-end buttons preserve the original events",
+    "844x390 appearance/nickname/cleanup preserve the original handover event",
+    "844x390 resume/settings/early-end buttons preserve the original events",
+    "667x375 appearance/nickname/cleanup preserve the original handover event",
+    "667x375 resume/settings/early-end buttons preserve the original events",
+    "390x844 appearance/nickname/cleanup preserve the original handover event",
+    "390x844 resume/settings/early-end buttons preserve the original events"
+  ],
+  "errors": [],
+  "note": "Actual main.ts handover/pause functions and original handlers; four viewports, every visible descendant within the card and controls >=40px; no clipping or modal scrolling."
+}

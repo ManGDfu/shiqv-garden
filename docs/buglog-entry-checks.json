@@ -1,0 +1,285 @@
+{
+  "scope": "Entry coverage contained in final production build actual main regression; see buglog-ui-checks.json for full29 groups/169 checks. Earlier HMR development run superseded.",
+  "expectedVersion": "0.4.0",
+  "base": "http://127.0.0.1:4181",
+  "entryEvidence": [
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    }
+  ],
+  "errors": [],
+  "failures": []
+}

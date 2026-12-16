@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-26T07:20:30.147Z",
+  "scope": "Local build routed in browser at intended origin; API requests real. This does not prove upload, CDN/TLS or physical mobile access.",
+  "published": false,
+  "origin": "https://shiqu-garden-d7guc7twt4e78daf3-1525658281.tcloudbaseapp.com",
+  "anonymousDenied": true,
+  "code": "DATABASE_42501",
+  "message": "permission denied for table shiqu_saves"
+}

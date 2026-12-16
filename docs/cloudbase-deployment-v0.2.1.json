@@ -1,0 +1,36 @@
+{
+  "version": "0.2.1",
+  "status": "published_and_verified",
+  "publishedAt": "2026-11-27T16:42:55+08:00",
+  "url": "https://shiqu-garden-d7guc7twt4e78daf3-1525658281.tcloudbaseapp.com/",
+  "refreshUrl": "https://shiqu-garden-d7guc7twt4e78daf3-1525658281.tcloudbaseapp.com/?v=0.2.1",
+  "envId": "shiqu-garden-d7guc7twt4e78daf3",
+  "region": "ap-shanghai",
+  "buildEntry": "index-DC5NcnmR.js",
+  "totalFiles": 271,
+  "successfulFiles": 271,
+  "failedFiles": 0,
+  "remoteVerified": true,
+  "backupPrefix": ".cloudbase-backup/1795768966053/",
+  "webArchiveSha256": "3ED2E1175D4633C11489A3C9BF8C9724D17F474DE19AE631B62E91F8FBBE6D9A",
+  "cloudRecovery": {
+    "originalSaveNotModifiedByVerification": true,
+    "clientAccess": false,
+    "schema": "shiqu_private",
+    "snapshots": 1,
+    "table": "sync_recovery_20261127",
+    "version": 17
+  },
+  "evidence": {
+    "unitTests": 82,
+    "readOnlyWriteAttempts": 0,
+    "storageBrowser": 7,
+    "originalAppBrowser": 9,
+    "mainCloudIntegration": 10,
+    "accountBrowser": 20,
+    "readOnlyRealAccountRestore": 3,
+    "productionBrowser": 8,
+    "publishedBrowser": 6
+  },
+  "physicalPhoneTested": false
+}

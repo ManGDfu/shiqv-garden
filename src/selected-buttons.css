@@ -1,0 +1,6 @@
+/* The paper frame may stretch; the check is an independent, fixed square. */
+:root{--art-selected:url('/assets/ui-selected-frame.svg')}
+:is(.button.primary,.cf-scene .cf-primary,.pr-root .pr-primary,.pr-root .pr-control[data-pr-input=tap]){position:relative;--button-check-size:16px;padding-inline-start:28px}
+:is(.button.primary,.cf-scene .cf-primary,.pr-root .pr-primary,.pr-root .pr-control[data-pr-input=tap])::before{content:'';position:absolute;inset-inline-start:5px;top:50%;width:var(--button-check-size);height:var(--button-check-size);transform:translateY(-50%);background:url('/assets/ui-check.svg') center/contain no-repeat;pointer-events:none}
+:is(.button.primary,.cf-scene .cf-primary,.pr-root .pr-primary,.pr-root .pr-control[data-pr-input=tap]):disabled::before{display:none}
+.pr-root :is(.pr-primary,.pr-control[data-pr-input=tap]){border-image-source:var(--art-selected);border-image-slice:6 fill;border-width:6px;padding-inline-start:28px}

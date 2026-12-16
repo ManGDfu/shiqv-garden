@@ -1,0 +1,259 @@
+{
+  "date": "2026-11-28T14:06:05.938Z",
+  "base": "http://127.0.0.1:4181",
+  "scope": "Actual main + Store + Phaser, fresh isolated guests, CloudBase disabled. Header geometry, no navigations/canvas recreation, shop, unchanged idle rewards, personalized pre-arrival introduction and paused 20s settlement.",
+  "results": [
+    {
+      "label": "1366x768",
+      "hud": {
+        "panel": [
+          1082,
+          74,
+          270,
+          236.9375
+        ],
+        "title": [
+          1100,
+          82,
+          234,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      },
+      "clue": {
+        "panel": [
+          423,
+          233.9375,
+          520,
+          330.84375
+        ],
+        "title": [
+          459,
+          241.9375,
+          448,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      },
+      "spacing": 14,
+      "documents": 0,
+      "preservedCanvas": true,
+      "idleDoesNotReward": true,
+      "shopRoute": true
+    },
+    {
+      "label": "1366x768",
+      "dialogue": {
+        "panel": [
+          95.609375,
+          557.21875,
+          1174.78125,
+          172.390625
+        ],
+        "title": [
+          123.609375,
+          565.21875,
+          1118.78125,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      }
+    },
+    {
+      "label": "844x390",
+      "hud": {
+        "panel": [
+          607,
+          57,
+          228,
+          221.6875
+        ],
+        "title": [
+          622,
+          65,
+          198,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      },
+      "clue": {
+        "panel": [
+          162,
+          75.6796875,
+          520,
+          254.234375
+        ],
+        "title": [
+          190,
+          83.6796875,
+          464,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      },
+      "spacing": 12,
+      "documents": 0,
+      "preservedCanvas": true,
+      "idleDoesNotReward": true,
+      "shopRoute": true
+    },
+    {
+      "label": "844x390",
+      "dialogue": {
+        "panel": [
+          42.1875,
+          232.21875,
+          759.625,
+          142.1875
+        ],
+        "title": [
+          64.1875,
+          240.21875,
+          715.625,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      }
+    },
+    {
+      "label": "667x375",
+      "hud": {
+        "panel": [
+          430,
+          57,
+          228,
+          221.6875
+        ],
+        "title": [
+          445,
+          65,
+          198,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      },
+      "clue": {
+        "panel": [
+          73.5,
+          69.6015625,
+          520,
+          250.796875
+        ],
+        "title": [
+          101.5,
+          77.6015625,
+          464,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      },
+      "spacing": 12,
+      "documents": 0,
+      "preservedCanvas": true,
+      "idleDoesNotReward": true,
+      "shopRoute": true
+    },
+    {
+      "label": "667x375",
+      "dialogue": {
+        "panel": [
+          33.34375,
+          217.8125,
+          600.3125,
+          142.1875
+        ],
+        "title": [
+          55.34375,
+          225.8125,
+          556.3125,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      }
+    },
+    {
+      "label": "390x844",
+      "hud": {
+        "panel": [
+          162,
+          102,
+          220,
+          273.71875
+        ],
+        "title": [
+          178,
+          110,
+          188,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      },
+      "clue": {
+        "panel": [
+          23.40625,
+          275.6015625,
+          343.1875,
+          326.546875
+        ],
+        "title": [
+          48.40625,
+          283.6015625,
+          293.1875,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      },
+      "spacing": 14,
+      "documents": 0,
+      "preservedCanvas": true,
+      "idleDoesNotReward": true,
+      "shopRoute": true
+    },
+    {
+      "label": "390x844",
+      "dialogue": {
+        "panel": [
+          15.59375,
+          600.203125,
+          358.8125,
+          193.171875
+        ],
+        "title": [
+          35.59375,
+          608.203125,
+          318.8125,
+          44
+        ],
+        "top": 8,
+        "bottom": 52
+      }
+    },
+    {
+      "singleCleaningAnimation": true,
+      "cancelStopsTimerAndAnimation": true,
+      "completeRemovesAnimation": true
+    },
+    {
+      "welcomeBeforeArrival": true,
+      "personalized": [
+        "新街坊要来啦 · 女大学生\n\n听说这里能亲手做陶器，我想做一只自己的小碗。",
+        "新街坊要来啦 · 男大学生\n\n捏泥看起来很有意思，今天就从陶舍开始吧！"
+      ],
+      "pauseWelcome": true,
+      "completedSessions": 1,
+      "confirmedVisitors": 2
+    }
+  ],
+  "errors": []
+}

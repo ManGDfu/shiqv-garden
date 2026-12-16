@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-28",
+  "scope": "isolated real Phaser scene with guest reducer fixtures; no CloudBase login or writes",
+  "results": [
+    "1366×768: original pins, locked/ready/recorded state, exact action routing, 44px targets, entire map fit, home, broom/door controls, visitor camera follows/rebinds and cancels on manual pan",
+    "844×390: original pins, locked/ready/recorded state, exact action routing, 44px targets, entire map fit, home, broom/door controls, visitor camera follows/rebinds and cancels on manual pan",
+    "667×375: original pins, locked/ready/recorded state, exact action routing, 44px targets, entire map fit, home, broom/door controls, visitor camera follows/rebinds and cancels on manual pan",
+    "390×844: original pins, locked/ready/recorded state, exact action routing, 44px targets, entire map fit, home, broom/door controls, visitor camera follows/rebinds and cancels on manual pan"
+  ],
+  "errors": []
+}

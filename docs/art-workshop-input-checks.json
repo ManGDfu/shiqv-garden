@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-28",
+  "scope": "Workshop-only existing real input regression; no cloud requests or player saves",
+  "workflows": [
+    "ceramic wheel/plain",
+    "ceramic slab/plain",
+    "ceramic pinch/branch",
+    "ceramic mold/plain",
+    "print dab",
+    "print rub",
+    "print cicada",
+    "touch ceramic wheel/plain assist",
+    "touch print dab assist"
+  ],
+  "coverageChecks": [
+    "shared alpha mask, outside exclusion, idempotence",
+    "pointer cancellation does not complete taps or holds"
+  ],
+  "errors": []
+}

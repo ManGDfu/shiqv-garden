@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-26T06:48:42.020Z",
+  "envId": "shiqu-garden-d7guc7twt4e78daf3",
+  "origin": "http://127.0.0.1:4180",
+  "completed": true,
+  "scope": "Live Auth + PostgreSQL using two isolated browser storage contexts; not a published mobile URL test",
+  "results": [
+    "用户通过真实邮箱和密码登录已注册账号",
+    "浏览器A上传真实PG记录，独立浏览器B下载相同进度",
+    "浏览器B更新后，A能够读回新进度",
+    "真实CAS冲突被检测，选择云端后恢复正确进度",
+    "真实登录请求只读到本人记录，伪造归属写入被服务端拒绝",
+    "无登录会话的真实SDK请求无法读取存档表",
+    "关闭运行对象并重载页面后，真实会话及云版本仍可读取",
+    "验收专用账号恢复为新游戏状态，测试未改动其他账号"
+  ]
+}

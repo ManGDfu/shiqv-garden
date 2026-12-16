@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-26T06:53:38.942Z",
+  "scope": "Real app clock and IndexedDB, browser desktop/mobile emulation",
+  "wallMs": 20433,
+  "results": [
+    "首页两条页脚提示已移除",
+    "1366×900标题菜单及登录状态可见",
+    "667×375标题菜单及登录状态可见",
+    "390×844标题菜单及登录状态可见",
+    "真实Phaser活动20.4秒完成，完整结算一次81园币",
+    "真实IndexedDB旧档与旧导出迁移，72秒映射7.2秒，钱币不变且旧档完整保留"
+  ],
+  "errors": []
+}

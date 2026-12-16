@@ -1,0 +1,3079 @@
+{
+  "date": "2026-11-28",
+  "mode": "all",
+  "base": "http://127.0.0.1:4181",
+  "expectedVersion": "0.4.0",
+  "entryEvidence": [
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.4.0",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-CVwpfJj-.js"
+      ]
+    }
+  ],
+  "scope": "Real main.ts entry and UI handlers, actual Phaser/IndexedDB/reducer; isolated guest contexts; config disabled; zero live authentication or cloud writes. Portrait orientation onboarding is tested, then explicitly dismissed before gameplay checks; explicitly expanded workshop menus may cover a scene door only if the menu offers the same action.",
+  "results": [
+    "1366x768: real title, role selection, three Zhou pages, handover 100 coins, full stage",
+    "1366x768: actual three 3s cleanups, direct ! clue, locked condition, record→repair20, pottery gestures→firing→save first work and20 reward",
+    "1366x768: sample display, first real20s activity, pause freezes logic, actual settlement and acknowledge does not duplicate coins",
+    "844x390: real title, role selection, three Zhou pages, handover 100 coins, full stage",
+    "667x375: real title, role selection, three Zhou pages, handover 100 coins, full stage",
+    "390x844: real title, role selection, three Zhou pages, handover 100 coins, full stage",
+    "1366x768: actual advanced HUD, map→recorded clue→home, all three theme checks, two programs, viewing and practice stages",
+    "1366x768: actual six-slot bag, management/rename, all seven shop categories and30-coin purchase, all five journal tabs and source pagination",
+    "1366x768: actual main auto-restores pending-ceramic, orientation hint hides with modal and resumes after close in portrait",
+    "1366x768: actual main auto-restores pending-print, orientation hint hides with modal and resumes after close in portrait",
+    "1366x768: actual main auto-restores settlement, orientation hint hides with modal and resumes after close in portrait",
+    "844x390: actual advanced HUD, map→recorded clue→home, all three theme checks, two programs, viewing and practice stages",
+    "844x390: actual six-slot bag, management/rename, all seven shop categories and30-coin purchase, all five journal tabs and source pagination",
+    "844x390: actual main auto-restores pending-ceramic, orientation hint hides with modal and resumes after close in portrait",
+    "844x390: actual main auto-restores pending-print, orientation hint hides with modal and resumes after close in portrait",
+    "844x390: actual main auto-restores settlement, orientation hint hides with modal and resumes after close in portrait",
+    "667x375: actual advanced HUD, map→recorded clue→home, all three theme checks, two programs, viewing and practice stages",
+    "667x375: actual six-slot bag, management/rename, all seven shop categories and30-coin purchase, all five journal tabs and source pagination",
+    "667x375: actual main auto-restores pending-ceramic, orientation hint hides with modal and resumes after close in portrait",
+    "667x375: actual main auto-restores pending-print, orientation hint hides with modal and resumes after close in portrait",
+    "667x375: actual main auto-restores settlement, orientation hint hides with modal and resumes after close in portrait",
+    "390x844: actual advanced HUD, map→recorded clue→home, all three theme checks, two programs, viewing and practice stages",
+    "390x844: actual six-slot bag, management/rename, all seven shop categories and30-coin purchase, all five journal tabs and source pagination",
+    "390x844: actual main auto-restores pending-ceramic, orientation hint hides with modal and resumes after close in portrait",
+    "390x844: actual main auto-restores pending-print, orientation hint hides with modal and resumes after close in portrait",
+    "390x844: actual main auto-restores settlement, orientation hint hides with modal and resumes after close in portrait",
+    "844x390: actual pottery gestures, 3s firing, result and first-work save using actual main+Phaser+Store",
+    "667x375: actual pottery gestures, 3s firing, result and first-work save using actual main+Phaser+Store",
+    "390x844: actual pottery gestures, 3s firing, result and first-work save using actual main+Phaser+Store"
+  ],
+  "layoutChecks": [
+    {
+      "label": "1366x768-title",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-roles",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-handover-1",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-handover-2",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-handover-3",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-new-garden",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 1366,
+        "h": 768
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-street",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": 5,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-locked-paper",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-clue-inspect",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-clue-recorded",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-repair",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-pottery-choices",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-pottery-forming",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-firing",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-pottery-result",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-first-open",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-first-settlement",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-title",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "844x390-roles",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-handover-1",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-handover-2",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-handover-3",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-new-garden",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 844,
+        "h": 390
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "667x375-title",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "667x375-roles",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-handover-1",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-handover-2",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-handover-3",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-new-garden",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 667,
+        "h": 375
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-title",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-roles",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-handover-1",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-handover-2",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-handover-3",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390-portrait-onboarding",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-new-garden",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-advanced-garden",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 1366,
+        "h": 768
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-workshop-hud",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-recorded-map",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": 5,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-recorded-ruins",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-open-陶作雅集",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-open-拓印小展",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-open-小园听戏",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-programs",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-watch",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-practice-ready",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-practice-playing",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-bag-slots",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-bag-management",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-shop-器形",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-shop-工法",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-shop-釉色",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-shop-纹样",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-shop-拓版",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-shop-拓法",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-shop-墨色",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-journal-消息",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-journal-街坊",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-journal-工艺札记",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-journal-source",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-journal-作品",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-journal-大事记",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-pending-ceramic",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-pending-print",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-settlement",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-advanced-garden",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 844,
+        "h": 390
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "844x390-workshop-hud",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "844x390-recorded-map",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": 5,
+      "modalScroll": null
+    },
+    {
+      "label": "844x390-recorded-ruins",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-open-陶作雅集",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-open-拓印小展",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-open-小园听戏",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-programs",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-watch",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-practice-ready",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-practice-playing",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-bag-slots",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-bag-management",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-shop-器形",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-shop-工法",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-shop-釉色",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-shop-纹样",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-shop-拓版",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-shop-拓法",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-shop-墨色",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-journal-消息",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-journal-街坊",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-journal-工艺札记",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-journal-source",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-journal-作品",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-journal-大事记",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-pending-ceramic",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-pending-print",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-settlement",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-advanced-garden",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 667,
+        "h": 375
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "667x375-workshop-hud",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [
+        {
+          "name": "街口杂货铺，进入",
+          "kind": "center occluded",
+          "by": "STRONG",
+          "reason": "Explicitly expanded workshop menu offers the same building action"
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "667x375-recorded-map",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": 5,
+      "modalScroll": null
+    },
+    {
+      "label": "667x375-recorded-ruins",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-open-陶作雅集",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 13
+    },
+    {
+      "label": "667x375-open-拓印小展",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 13
+    },
+    {
+      "label": "667x375-open-小园听戏",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 13
+    },
+    {
+      "label": "667x375-programs",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-watch",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-practice-ready",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-practice-playing",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-bag-slots",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-bag-management",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 19
+    },
+    {
+      "label": "667x375-shop-器形",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-shop-工法",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-shop-釉色",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-shop-纹样",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-shop-拓版",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-shop-拓法",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-shop-墨色",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-journal-消息",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-journal-街坊",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-journal-工艺札记",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-journal-source",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-journal-作品",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-journal-大事记",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-pending-ceramic",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-pending-print",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-settlement",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390-portrait-onboarding",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-advanced-garden",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-workshop-hud",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [
+        {
+          "name": "拓墨轩，进入工坊",
+          "kind": "center occluded",
+          "by": "workshop-row",
+          "reason": "Explicitly expanded workshop menu offers the same building action"
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-recorded-map",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": 5,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-recorded-ruins",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-open-陶作雅集",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-open-拓印小展",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-open-小园听戏",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-programs",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-watch",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-practice-ready",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-practice-playing",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-bag-slots",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-bag-management",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-shop-器形",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-shop-工法",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-shop-釉色",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-shop-纹样",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-shop-拓版",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-shop-拓法",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-shop-墨色",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-journal-消息",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-journal-街坊",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-journal-工艺札记",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-journal-source",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-journal-作品",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-journal-大事记",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-pending-ceramic",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390-portrait-onboarding",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-pending-print",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390-portrait-onboarding",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-settlement",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390-portrait-onboarding",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "844x390-pottery-choices",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-pottery-forming",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-firing",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 32
+    },
+    {
+      "label": "844x390-pottery-result",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-pottery-choices",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-pottery-forming",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-firing",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-pottery-result",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390-portrait-onboarding",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-pottery-choices",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-pottery-forming",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-firing",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-pottery-result",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    }
+  ],
+  "errors": [],
+  "unexpectedNetwork": [],
+  "failures": []
+}

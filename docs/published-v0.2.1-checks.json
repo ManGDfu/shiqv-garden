@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-27T08:44:24.842Z",
+  "url": "https://shiqu-garden-d7guc7twt4e78daf3-1525658281.tcloudbaseapp.com/?v=0.2.1",
+  "version": "0.2.1",
+  "buildEntry": "index-DC5NcnmR.js",
+  "scope": "Real published HTTPS origin and live CloudBase API; Chrome desktop and phone viewport/touch emulation, not physical iOS/Android verification",
+  "results": [
+    "电脑公开HTTPS入口、标题、字体及首页菜单正常",
+    "实际已发布来源加载真实CloudBase SDK及公开配置，匿名请求被PG权限拒绝",
+    "实际线上游客交接、100园币及Phaser场景启动成功",
+    "手机尺寸模拟公开HTTPS入口、标题、字体及首页菜单正常",
+    "390×844手机尺寸触控交接和场景正常，无横向溢出",
+    "844×390横屏任务栏与场景分栏正常"
+  ],
+  "errors": [],
+  "failedAssets": []
+}

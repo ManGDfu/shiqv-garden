@@ -1,0 +1,29 @@
+{
+  "version": "0.3.1",
+  "status": "published_and_verified",
+  "date": "2026-11-28",
+  "verifiedAt": "2026-11-28T07:36:03.257683+00:00",
+  "url": "https://shiqu-garden-d7guc7twt4e78daf3-1525658281.tcloudbaseapp.com/",
+  "refreshUrl": "https://shiqu-garden-d7guc7twt4e78daf3-1525658281.tcloudbaseapp.com/?v=0.3.1",
+  "envId": "shiqu-garden-d7guc7twt4e78daf3",
+  "region": "ap-shanghai",
+  "buildEntry": "index-LxTLS_cM.js",
+  "totalFiles": 321,
+  "successfulFiles": 321,
+  "failedFiles": 0,
+  "remoteVerified": true,
+  "backupPrefix": ".cloudbase-backup/1795851207993/",
+  "fix": "Stretchable SVG frame and independent fixed 16x16 check, no rule/auth/save changes",
+  "checks": {
+    "localLayoutChecks": 120,
+    "localCraftLayoutChecks": 17,
+    "fixedAspectWidths": [
+      100,
+      320,
+      680
+    ],
+    "publishedIcon": true,
+    "publishedSmoke": 6
+  },
+  "physicalPhoneTested": false
+}

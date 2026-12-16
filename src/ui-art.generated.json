@@ -1,0 +1,60 @@
+{
+  "assets": {
+    "panel": "assets/ui-panel.webp",
+    "button": "assets/ui-button.webp",
+    "selected": "assets/ui-selected.webp",
+    "disabled": "assets/ui-disabled.webp",
+    "icon": "assets/ui-icon.webp",
+    "dialogue": "assets/ui-dialogue.webp",
+    "role": "assets/ui-role.webp",
+    "roleSelected": "assets/ui-roleSelected.webp",
+    "reward": "assets/ui-reward.webp"
+  },
+  "provenance": [
+    {
+      "id": "panel",
+      "source": "01_通用界面/02_面板/UI01_通用面板_空底_v01.png",
+      "file": "assets/ui-panel.webp"
+    },
+    {
+      "id": "button",
+      "source": "01_通用界面/01_按钮/UI01_通用按钮_默认_v01.png",
+      "file": "assets/ui-button.webp"
+    },
+    {
+      "id": "selected",
+      "source": "01_通用界面/01_按钮/UI01_通用按钮_选中_v01.png",
+      "file": "assets/ui-selected.webp"
+    },
+    {
+      "id": "disabled",
+      "source": "01_通用界面/01_按钮/UI01_通用按钮_禁用_v01.png",
+      "file": "assets/ui-disabled.webp"
+    },
+    {
+      "id": "icon",
+      "source": "01_通用界面/01_按钮/UI01_图标按钮底_默认_v01.png",
+      "file": "assets/ui-icon.webp"
+    },
+    {
+      "id": "dialogue",
+      "source": "03_启动与新手引导/02_昵称与委托/P02_交接对话框_空底_v01.png",
+      "file": "assets/ui-dialogue.webp"
+    },
+    {
+      "id": "role",
+      "source": "03_启动与新手引导/02_昵称与委托/P02_角色选择卡_默认_v01.png",
+      "file": "assets/ui-role.webp"
+    },
+    {
+      "id": "roleSelected",
+      "source": "03_启动与新手引导/02_昵称与委托/P02_角色选择卡_选中_v01.png",
+      "file": "assets/ui-roleSelected.webp"
+    },
+    {
+      "id": "reward",
+      "source": "09_开门活动/03_数据与奖励/首场活动奖励券_v01.png",
+      "file": "assets/ui-reward.webp"
+    }
+  ]
+}

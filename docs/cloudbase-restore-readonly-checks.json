@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-27T08:41:16.652Z",
+  "envId": "shiqu-garden-d7guc7twt4e78daf3",
+  "scope": "Real CloudBase auth/read + real main.ts; cloud writes blocked, second context has no copied game IndexedDB; phone viewport emulation only",
+  "completed": true,
+  "results": [
+    "原账号通过真实登录和主页面恢复云档，继续小园可操作，本机内容与云档一致",
+    "第二份手机尺寸存储只带登录会话、完全没有游戏IndexedDB，仍从真实云端恢复原进度",
+    "真实云档下载后主页面保持响应，没有监听器循环"
+  ],
+  "cloudVersion": 17,
+  "writeAttempts": 0
+}

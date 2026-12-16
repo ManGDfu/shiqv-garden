@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-27T08:40:47.655Z",
+  "base": "http://127.0.0.1:4181",
+  "version": "0.2.1",
+  "scope": "Production static build served locally; not an online deployment check",
+  "results": [
+    "正式静态构建载入，首页提示移除",
+    "正式构建成功加载公开配置和真实CloudBase SDK",
+    "1366×900静态构建登录卡片可操作",
+    "844×390静态构建登录卡片可操作",
+    "667×375静态构建登录卡片可操作",
+    "390×844静态构建登录卡片可操作",
+    "正式Phaser构建与本地交接流程正常",
+    "正式构建手机横屏场景及工具栏无横向溢出"
+  ],
+  "errors": [],
+  "failedRequests": []
+}

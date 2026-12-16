@@ -1,0 +1,4329 @@
+{
+  "assets": {
+    "garden": "assets/garden.webp",
+    "title": "assets/title.webp",
+    "titleLogo": "assets/title-logo.webp",
+    "street": "assets/street.webp",
+    "ceramicRoom": "assets/ceramic-room.webp",
+    "printRoom": "assets/print-room.webp",
+    "stageRoom": "assets/stage-room.webp",
+    "handover": "assets/handover.webp",
+    "portraits": {
+      "10": "assets/portrait-10.webp",
+      "11": "assets/portrait-11.webp",
+      "12": "assets/portrait-12.webp",
+      "14": "assets/portrait-14.webp",
+      "15": "assets/portrait-15.webp",
+      "boy": "assets/portrait-boy.webp",
+      "girl": "assets/portrait-girl.webp",
+      "atao": "assets/portrait-atao.webp",
+      "xiaoyin": "assets/portrait-xiaoyin.webp",
+      "zhou": "assets/portrait-zhou.webp",
+      "shopkeeper": "assets/portrait-shopkeeper.webp",
+      "06": "assets/portrait-06.webp",
+      "07": "assets/portrait-07.webp",
+      "08": "assets/portrait-08.webp",
+      "09": "assets/portrait-09.webp",
+      "13A": "assets/portrait-13a.webp",
+      "13B": "assets/portrait-13b.webp"
+    },
+    "halfPortraits": {
+      "boy": "assets/half-boy.webp",
+      "girl": "assets/half-girl.webp",
+      "atao": "assets/half-atao.webp",
+      "xiaoyin": "assets/half-xiaoyin.webp",
+      "zhou": "assets/half-zhou.webp",
+      "shopkeeper": "assets/half-shopkeeper.webp"
+    },
+    "actors": {
+      "huangmei": "assets/actor-huangmei.webp",
+      "nuo": "assets/actor-nuo.webp"
+    },
+    "actorSheets": {
+      "huangmei": "assets/actor-huangmei-sheet.webp",
+      "nuo": "assets/actor-nuo-sheet.webp"
+    },
+    "sprites": {
+      "10": {
+        "url": "assets/sprite-10.webp",
+        "frameWidth": 48,
+        "frameHeight": 64,
+        "anchorX": 24,
+        "anchorY": 60,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      },
+      "11": {
+        "url": "assets/sprite-11.webp",
+        "frameWidth": 48,
+        "frameHeight": 64,
+        "anchorX": 24,
+        "anchorY": 60,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      },
+      "12": {
+        "url": "assets/sprite-12.webp",
+        "frameWidth": 48,
+        "frameHeight": 64,
+        "anchorX": 24,
+        "anchorY": 60,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      },
+      "14": {
+        "url": "assets/sprite-14.webp",
+        "frameWidth": 48,
+        "frameHeight": 64,
+        "anchorX": 24,
+        "anchorY": 60,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      },
+      "15": {
+        "url": "assets/sprite-15.webp",
+        "frameWidth": 48,
+        "frameHeight": 64,
+        "anchorX": 24,
+        "anchorY": 60,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      },
+      "06": {
+        "url": "assets/sprite-06.webp",
+        "frameWidth": 48,
+        "frameHeight": 64,
+        "anchorX": 24,
+        "anchorY": 60,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      },
+      "07": {
+        "url": "assets/sprite-07.webp",
+        "frameWidth": 48,
+        "frameHeight": 64,
+        "anchorX": 24,
+        "anchorY": 60,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      },
+      "08": {
+        "url": "assets/sprite-08.webp",
+        "frameWidth": 48,
+        "frameHeight": 64,
+        "anchorX": 24,
+        "anchorY": 60,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      },
+      "09": {
+        "url": "assets/sprite-09.webp",
+        "frameWidth": 48,
+        "frameHeight": 64,
+        "anchorX": 24,
+        "anchorY": 60,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      },
+      "13A": {
+        "url": "assets/sprite-13a.webp",
+        "frameWidth": 48,
+        "frameHeight": 64,
+        "anchorX": 24,
+        "anchorY": 60,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      },
+      "13B": {
+        "url": "assets/sprite-13b.webp",
+        "frameWidth": 40,
+        "frameHeight": 52,
+        "anchorX": 20,
+        "anchorY": 48,
+        "directions": [
+          "南",
+          "西",
+          "东",
+          "北"
+        ],
+        "animations": {
+          "站立": {
+            "起始列": 0,
+            "帧时长ms": [
+              1300,
+              180
+            ],
+            "循环": true
+          },
+          "行走": {
+            "起始列": 2,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          },
+          "参观": {
+            "起始列": 8,
+            "帧时长ms": [
+              380,
+              220,
+              525
+            ],
+            "循环": true
+          },
+          "体验": {
+            "起始列": 11,
+            "帧时长ms": [
+              225,
+              245,
+              270,
+              245
+            ],
+            "循环": true
+          },
+          "陶作体验": {
+            "起始列": 15,
+            "帧时长ms": [
+              280,
+              230,
+              280,
+              230
+            ],
+            "循环": true
+          },
+          "传拓体验": {
+            "起始列": 19,
+            "帧时长ms": [
+              240,
+              180,
+              210,
+              230
+            ],
+            "循环": true
+          },
+          "看戏": {
+            "起始列": 23,
+            "帧时长ms": [
+              390,
+              530,
+              200
+            ],
+            "循环": true
+          },
+          "鼓掌": {
+            "起始列": 26,
+            "帧时长ms": [
+              155,
+              115,
+              155,
+              115
+            ],
+            "循环": true
+          },
+          "休息": {
+            "起始列": 30,
+            "帧时长ms": [
+              820,
+              240,
+              820
+            ],
+            "循环": true
+          },
+          "拿作品": {
+            "起始列": 33,
+            "帧时长ms": [
+              340,
+              470,
+              340
+            ],
+            "循环": true
+          },
+          "离场": {
+            "起始列": 36,
+            "帧时长ms": [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            "循环": true
+          }
+        }
+      }
+    },
+    "buildingOverlays": {
+      "CERAMIC": {
+        "url": "assets/building-ceramic-ruined.webp",
+        "x": 530,
+        "y": 212,
+        "width": 254,
+        "height": 160
+      },
+      "CERAMIC_restored": {
+        "url": "assets/building-ceramic-restored.webp",
+        "x": 530,
+        "y": 212,
+        "width": 254,
+        "height": 160
+      },
+      "PRINT": {
+        "url": "assets/building-print-ruined.webp",
+        "x": 812,
+        "y": 212,
+        "width": 253,
+        "height": 160
+      },
+      "PRINT_restored": {
+        "url": "assets/building-print-restored.webp",
+        "x": 812,
+        "y": 212,
+        "width": 253,
+        "height": 160
+      },
+      "STAGE": {
+        "url": "assets/building-stage-ruined.webp",
+        "x": 429,
+        "y": 373,
+        "width": 196,
+        "height": 181
+      },
+      "STAGE_restored": {
+        "url": "assets/building-stage-restored.webp",
+        "x": 429,
+        "y": 373,
+        "width": 196,
+        "height": 181
+      }
+    },
+    "buildingDoors": {
+      "CERAMIC": {
+        "url": "assets/door-ceramic.webp",
+        "x": 612,
+        "y": 300,
+        "width": 53,
+        "height": 69
+      },
+      "PRINT": {
+        "url": "assets/door-print.webp",
+        "x": 904,
+        "y": 300,
+        "width": 54,
+        "height": 69
+      }
+    },
+    "cleaning": [
+      {
+        "id": "clean_a",
+        "url": "assets/clean_a.webp",
+        "x": 0,
+        "y": 0,
+        "targetX": 678,
+        "targetY": 400
+      },
+      {
+        "id": "clean_b",
+        "url": "assets/clean_b.webp",
+        "x": 0,
+        "y": 0,
+        "targetX": 942,
+        "targetY": 461
+      },
+      {
+        "id": "clean_c",
+        "url": "assets/clean_c.webp",
+        "x": 0,
+        "y": 0,
+        "targetX": 953,
+        "targetY": 585
+      }
+    ],
+    "corners": [
+      {
+        "url": "assets/corner-0.webp",
+        "x": 472,
+        "y": 582
+      },
+      {
+        "url": "assets/corner-1.webp",
+        "x": 668,
+        "y": 489
+      },
+      {
+        "url": "assets/corner-2.webp",
+        "x": 703,
+        "y": 647
+      }
+    ],
+    "foreground": [
+      {
+        "url": "assets/foreground-0.webp",
+        "x": 446,
+        "y": 246
+      },
+      {
+        "url": "assets/foreground-1.webp",
+        "x": 936,
+        "y": 400
+      },
+      {
+        "url": "assets/foreground-2.webp",
+        "x": 1196,
+        "y": 160
+      },
+      {
+        "url": "assets/foreground-3.webp",
+        "x": 1160,
+        "y": 568
+      }
+    ],
+    "ceramicMasks": {
+      "bowl": "assets/mask-ceramic-bowl.webp",
+      "meiping": "assets/mask-ceramic-meiping.webp",
+      "jar": "assets/mask-ceramic-jar.webp",
+      "yuhuchun": "assets/mask-ceramic-yuhuchun.webp",
+      "cupstand": "assets/mask-ceramic-cupstand.webp"
+    },
+    "printMasks": {
+      "tile": "assets/mask-print-tile.webp",
+      "leaf": "assets/mask-print-leaf.webp",
+      "cloth": "assets/mask-print-cloth.webp",
+      "stele": "assets/mask-print-stele.webp",
+      "mirror": "assets/mask-print-mirror.webp",
+      "brick": "assets/mask-print-brick.webp"
+    },
+    "printPlates": {
+      "tile": "assets/plate-tile.webp",
+      "leaf": "assets/plate-leaf.webp",
+      "cloth": "assets/plate-cloth.webp",
+      "stele": "assets/plate-stele.webp",
+      "mirror": "assets/plate-mirror.webp",
+      "brick": "assets/plate-brick.webp"
+    },
+    "ceramicSteps": {
+      "bowl": {
+        "form": "assets/ceramic-bowl-form.webp",
+        "trim": "assets/ceramic-bowl-trim.webp",
+        "pattern": "assets/ceramic-bowl-pattern.webp",
+        "glaze": "assets/ceramic-bowl-glaze.webp"
+      },
+      "meiping": {
+        "form": "assets/ceramic-meiping-form.webp",
+        "trim": "assets/ceramic-meiping-trim.webp",
+        "pattern": "assets/ceramic-meiping-pattern.webp",
+        "glaze": "assets/ceramic-meiping-glaze.webp"
+      },
+      "jar": {
+        "form": "assets/ceramic-jar-form.webp",
+        "trim": "assets/ceramic-jar-trim.webp",
+        "pattern": "assets/ceramic-jar-pattern.webp",
+        "glaze": "assets/ceramic-jar-glaze.webp"
+      },
+      "yuhuchun": {
+        "form": "assets/ceramic-yuhuchun-form.webp",
+        "trim": "assets/ceramic-yuhuchun-trim.webp",
+        "pattern": "assets/ceramic-yuhuchun-pattern.webp",
+        "glaze": "assets/ceramic-yuhuchun-glaze.webp"
+      },
+      "cupstand": {
+        "form": "assets/ceramic-cupstand-form.webp",
+        "trim": "assets/ceramic-cupstand-trim.webp",
+        "pattern": "assets/ceramic-cupstand-pattern.webp",
+        "glaze": "assets/ceramic-cupstand-glaze.webp"
+      }
+    },
+    "tools": {
+      "拉坯转盘": "assets/tool-0.webp",
+      "泥板与擀棒": "assets/tool-1.webp",
+      "陶泥": "assets/tool-2.webp",
+      "模印陶模": "assets/tool-3.webp",
+      "利坯修刀": "assets/tool-4.webp",
+      "画坯笔": "assets/tool-5.webp",
+      "施釉刷": "assets/tool-6.webp",
+      "釉碗": "assets/tool-7.webp",
+      "耐火匣钵": "assets/tool-8.webp",
+      "木作操作台": "assets/tool-9.webp",
+      "现代电窑_待机": "assets/tool-10.webp",
+      "现代电窑_开门": "assets/tool-11.webp",
+      "现代电窑_升温": "assets/tool-12.webp",
+      "现代电窑_烧成": "assets/tool-13.webp",
+      "捏塑手势": "assets/tool-14.webp"
+    },
+    "explorationScenes": {
+      "EX01": "assets/exploration-ex01.webp",
+      "EX02": "assets/exploration-ex02.webp",
+      "EX03": "assets/exploration-ex03.webp",
+      "EX04": "assets/exploration-ex04.webp"
+    },
+    "explorationObjects": {
+      "EX01": "assets/exploration-object-ex01.webp",
+      "EX02": "assets/exploration-object-ex02.webp",
+      "EX03": "assets/exploration-object-ex03.webp",
+      "EX04": "assets/exploration-object-ex04.webp"
+    },
+    "moods": {
+      "10": {
+        "happy": "assets/portrait-10-happy.webp",
+        "calm": "assets/portrait-10-calm.webp",
+        "unhappy": "assets/portrait-10-unhappy.webp"
+      },
+      "11": {
+        "happy": "assets/portrait-11-happy.webp",
+        "calm": "assets/portrait-11-calm.webp",
+        "unhappy": "assets/portrait-11-unhappy.webp"
+      },
+      "12": {
+        "happy": "assets/portrait-12-happy.webp",
+        "calm": "assets/portrait-12-calm.webp",
+        "unhappy": "assets/portrait-12-unhappy.webp"
+      },
+      "14": {
+        "happy": "assets/portrait-14-happy.webp",
+        "calm": "assets/portrait-14-calm.webp",
+        "unhappy": "assets/portrait-14-unhappy.webp"
+      },
+      "15": {
+        "happy": "assets/portrait-15-happy.webp",
+        "calm": "assets/portrait-15-calm.webp",
+        "unhappy": "assets/portrait-15-unhappy.webp"
+      },
+      "06": {
+        "happy": "assets/portrait-06-happy.webp",
+        "calm": "assets/portrait-06-calm.webp",
+        "unhappy": "assets/portrait-06-unhappy.webp"
+      },
+      "07": {
+        "happy": "assets/portrait-07-happy.webp",
+        "calm": "assets/portrait-07-calm.webp",
+        "unhappy": "assets/portrait-07-unhappy.webp"
+      },
+      "08": {
+        "happy": "assets/portrait-08-happy.webp",
+        "calm": "assets/portrait-08-calm.webp",
+        "unhappy": "assets/portrait-08-unhappy.webp"
+      },
+      "09": {
+        "happy": "assets/portrait-09-happy.webp",
+        "calm": "assets/portrait-09-calm.webp",
+        "unhappy": "assets/portrait-09-unhappy.webp"
+      },
+      "13A": {
+        "happy": "assets/portrait-13a-happy.webp",
+        "calm": "assets/portrait-13a-calm.webp",
+        "unhappy": "assets/portrait-13a-unhappy.webp"
+      },
+      "13B": {
+        "happy": "assets/portrait-13b-happy.webp",
+        "calm": "assets/portrait-13b-calm.webp",
+        "unhappy": "assets/portrait-13b-unhappy.webp"
+      }
+    },
+    "actorFrames": {
+      "huangmei": {
+        "frameWidth": 384,
+        "frameHeight": 448,
+        "anchorX": 192,
+        "anchorY": 438,
+        "sequence": [
+          0,
+          1,
+          2,
+          1,
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      "nuo": {
+        "frameWidth": 384,
+        "frameHeight": 448,
+        "anchorX": 192,
+        "anchorY": 438,
+        "sequence": [
+          0,
+          1,
+          2,
+          1,
+          0,
+          1,
+          3,
+          2
+        ]
+      }
+    }
+  },
+  "ceramicImages": {
+    "bowl:white": "assets/ceramic-bowl-white.webp",
+    "bowl:rice": "assets/ceramic-bowl-rice.webp",
+    "bowl:qing": "assets/ceramic-bowl-qing.webp",
+    "bowl:blue": "assets/ceramic-bowl-blue.webp",
+    "bowl:red": "assets/ceramic-bowl-red.webp",
+    "bowl:tea": "assets/ceramic-bowl-tea.webp",
+    "bowl:celadon": "assets/ceramic-bowl-celadon.webp",
+    "bowl:underglaze": "assets/ceramic-bowl-underglaze.webp",
+    "meiping:white": "assets/ceramic-meiping-white.webp",
+    "meiping:rice": "assets/ceramic-meiping-rice.webp",
+    "meiping:qing": "assets/ceramic-meiping-qing.webp",
+    "meiping:blue": "assets/ceramic-meiping-blue.webp",
+    "meiping:red": "assets/ceramic-meiping-red.webp",
+    "meiping:tea": "assets/ceramic-meiping-tea.webp",
+    "meiping:celadon": "assets/ceramic-meiping-celadon.webp",
+    "meiping:underglaze": "assets/ceramic-meiping-underglaze.webp",
+    "jar:white": "assets/ceramic-jar-white.webp",
+    "jar:rice": "assets/ceramic-jar-rice.webp",
+    "jar:qing": "assets/ceramic-jar-qing.webp",
+    "jar:blue": "assets/ceramic-jar-blue.webp",
+    "jar:red": "assets/ceramic-jar-red.webp",
+    "jar:tea": "assets/ceramic-jar-tea.webp",
+    "jar:celadon": "assets/ceramic-jar-celadon.webp",
+    "jar:underglaze": "assets/ceramic-jar-underglaze.webp",
+    "yuhuchun:white": "assets/ceramic-yuhuchun-white.webp",
+    "yuhuchun:rice": "assets/ceramic-yuhuchun-rice.webp",
+    "yuhuchun:qing": "assets/ceramic-yuhuchun-qing.webp",
+    "yuhuchun:blue": "assets/ceramic-yuhuchun-blue.webp",
+    "yuhuchun:red": "assets/ceramic-yuhuchun-red.webp",
+    "yuhuchun:tea": "assets/ceramic-yuhuchun-tea.webp",
+    "yuhuchun:celadon": "assets/ceramic-yuhuchun-celadon.webp",
+    "yuhuchun:underglaze": "assets/ceramic-yuhuchun-underglaze.webp",
+    "cupstand:white": "assets/ceramic-cupstand-white.webp",
+    "cupstand:rice": "assets/ceramic-cupstand-rice.webp",
+    "cupstand:qing": "assets/ceramic-cupstand-qing.webp",
+    "cupstand:blue": "assets/ceramic-cupstand-blue.webp",
+    "cupstand:red": "assets/ceramic-cupstand-red.webp",
+    "cupstand:tea": "assets/ceramic-cupstand-tea.webp",
+    "cupstand:celadon": "assets/ceramic-cupstand-celadon.webp",
+    "cupstand:underglaze": "assets/ceramic-cupstand-underglaze.webp"
+  },
+  "printImages": {
+    "tile:black:dab": "assets/print-tile-black-dab.webp",
+    "tile:black:rub": "assets/print-tile-black-rub.webp",
+    "tile:black:cicada": "assets/print-tile-black-cicada.webp",
+    "tile:vermilion:dab": "assets/print-tile-vermilion-dab.webp",
+    "tile:vermilion:rub": "assets/print-tile-vermilion-rub.webp",
+    "tile:vermilion:cicada": "assets/print-tile-vermilion-cicada.webp",
+    "tile:indigo:dab": "assets/print-tile-indigo-dab.webp",
+    "tile:indigo:rub": "assets/print-tile-indigo-rub.webp",
+    "tile:indigo:cicada": "assets/print-tile-indigo-cicada.webp",
+    "leaf:black:dab": "assets/print-leaf-black-dab.webp",
+    "leaf:black:rub": "assets/print-leaf-black-rub.webp",
+    "leaf:black:cicada": "assets/print-leaf-black-cicada.webp",
+    "leaf:vermilion:dab": "assets/print-leaf-vermilion-dab.webp",
+    "leaf:vermilion:rub": "assets/print-leaf-vermilion-rub.webp",
+    "leaf:vermilion:cicada": "assets/print-leaf-vermilion-cicada.webp",
+    "leaf:indigo:dab": "assets/print-leaf-indigo-dab.webp",
+    "leaf:indigo:rub": "assets/print-leaf-indigo-rub.webp",
+    "leaf:indigo:cicada": "assets/print-leaf-indigo-cicada.webp",
+    "cloth:black:dab": "assets/print-cloth-black-dab.webp",
+    "cloth:black:rub": "assets/print-cloth-black-rub.webp",
+    "cloth:black:cicada": "assets/print-cloth-black-cicada.webp",
+    "cloth:vermilion:dab": "assets/print-cloth-vermilion-dab.webp",
+    "cloth:vermilion:rub": "assets/print-cloth-vermilion-rub.webp",
+    "cloth:vermilion:cicada": "assets/print-cloth-vermilion-cicada.webp",
+    "cloth:indigo:dab": "assets/print-cloth-indigo-dab.webp",
+    "cloth:indigo:rub": "assets/print-cloth-indigo-rub.webp",
+    "cloth:indigo:cicada": "assets/print-cloth-indigo-cicada.webp",
+    "stele:black:dab": "assets/print-stele-black-dab.webp",
+    "stele:black:rub": "assets/print-stele-black-rub.webp",
+    "stele:black:cicada": "assets/print-stele-black-cicada.webp",
+    "stele:vermilion:dab": "assets/print-stele-vermilion-dab.webp",
+    "stele:vermilion:rub": "assets/print-stele-vermilion-rub.webp",
+    "stele:vermilion:cicada": "assets/print-stele-vermilion-cicada.webp",
+    "stele:indigo:dab": "assets/print-stele-indigo-dab.webp",
+    "stele:indigo:rub": "assets/print-stele-indigo-rub.webp",
+    "stele:indigo:cicada": "assets/print-stele-indigo-cicada.webp",
+    "mirror:black:dab": "assets/print-mirror-black-dab.webp",
+    "mirror:black:rub": "assets/print-mirror-black-rub.webp",
+    "mirror:black:cicada": "assets/print-mirror-black-cicada.webp",
+    "mirror:vermilion:dab": "assets/print-mirror-vermilion-dab.webp",
+    "mirror:vermilion:rub": "assets/print-mirror-vermilion-rub.webp",
+    "mirror:vermilion:cicada": "assets/print-mirror-vermilion-cicada.webp",
+    "mirror:indigo:dab": "assets/print-mirror-indigo-dab.webp",
+    "mirror:indigo:rub": "assets/print-mirror-indigo-rub.webp",
+    "mirror:indigo:cicada": "assets/print-mirror-indigo-cicada.webp",
+    "brick:black:dab": "assets/print-brick-black-dab.webp",
+    "brick:black:rub": "assets/print-brick-black-rub.webp",
+    "brick:black:cicada": "assets/print-brick-black-cicada.webp",
+    "brick:vermilion:dab": "assets/print-brick-vermilion-dab.webp",
+    "brick:vermilion:rub": "assets/print-brick-vermilion-rub.webp",
+    "brick:vermilion:cicada": "assets/print-brick-vermilion-cicada.webp",
+    "brick:indigo:dab": "assets/print-brick-indigo-dab.webp",
+    "brick:indigo:rub": "assets/print-brick-indigo-rub.webp",
+    "brick:indigo:cicada": "assets/print-brick-indigo-cicada.webp"
+  },
+  "patternImages": {
+    "branch": "assets/pattern-branch.webp",
+    "lotus": "assets/pattern-lotus.webp",
+    "wave": "assets/pattern-wave.webp",
+    "dragon": "assets/pattern-dragon.webp",
+    "children": "assets/pattern-children.webp"
+  },
+  "variantImages": {
+    "crackle": "assets/variant-crackle.webp",
+    "flow": "assets/variant-flow.webp",
+    "shift": "assets/variant-shift.webp"
+  },
+  "displayPositions": {
+    "sample_ceramic": {
+      "x": 686,
+      "y": 347
+    },
+    "sample_print": {
+      "x": 1003,
+      "y": 348
+    },
+    "yard_1": {
+      "x": 717,
+      "y": 442
+    },
+    "yard_2": {
+      "x": 856,
+      "y": 442
+    },
+    "yard_3": {
+      "x": 718,
+      "y": 535
+    },
+    "yard_4": {
+      "x": 856,
+      "y": 535
+    }
+  },
+  "gardenSpots": {
+    "CERAMIC": {
+      "x": 650,
+      "y": 332
+    },
+    "PRINT": {
+      "x": 930,
+      "y": 332
+    },
+    "STAGE": {
+      "x": 527,
+      "y": 460
+    }
+  },
+  "gardenHotspots": {
+    "CERAMIC": [
+      530,
+      214,
+      251,
+      157
+    ],
+    "PRINT": [
+      813,
+      214,
+      251,
+      157
+    ],
+    "STAGE": [
+      432,
+      374,
+      188,
+      177
+    ],
+    "shop": [
+      1009,
+      426,
+      110,
+      107
+    ],
+    "street": [
+      1120,
+      675,
+      125,
+      80
+    ]
+  },
+  "explorationSpots": {
+    "EX01": {
+      "x": 590,
+      "y": 115
+    },
+    "EX02": {
+      "x": 804,
+      "y": 116
+    },
+    "EX03": {
+      "x": 850,
+      "y": 258
+    },
+    "EX04": {
+      "x": 337,
+      "y": 313
+    }
+  },
+  "explorationHotspots": {
+    "EX01": [
+      [
+        520,
+        146
+      ],
+      [
+        655,
+        133
+      ],
+      [
+        665,
+        230
+      ],
+      [
+        536,
+        247
+      ]
+    ],
+    "EX02": [
+      [
+        744,
+        151
+      ],
+      [
+        868,
+        146
+      ],
+      [
+        862,
+        215
+      ],
+      [
+        744,
+        227
+      ]
+    ],
+    "EX03": [
+      [
+        729,
+        276
+      ],
+      [
+        786,
+        219
+      ],
+      [
+        894,
+        215
+      ],
+      [
+        955,
+        279
+      ],
+      [
+        933,
+        358
+      ],
+      [
+        844,
+        386
+      ],
+      [
+        757,
+        353
+      ]
+    ],
+    "EX04": [
+      [
+        220,
+        329
+      ],
+      [
+        351,
+        309
+      ],
+      [
+        418,
+        344
+      ],
+      [
+        437,
+        383
+      ],
+      [
+        326,
+        405
+      ],
+      [
+        233,
+        371
+      ]
+    ]
+  },
+  "provenance": [
+    {
+      "id": "garden",
+      "source": "04_小园主场景/07_v8阶段运行层/BG01_地面与外围_全修底_v8.png",
+      "file": "assets/garden.webp",
+      "contentVersion": "v8",
+      "width": 1600,
+      "height": 960,
+      "bytes": 2660260
+    },
+    {
+      "id": "title",
+      "source": "03_启动与新手引导/01_标题界面/P01_标题背景_960x540_v01.png",
+      "file": "assets/title.webp",
+      "contentVersion": "handoff-current",
+      "width": 960,
+      "height": 540,
+      "bytes": 860530
+    },
+    {
+      "id": "title-logo",
+      "source": "03_启动与新手引导/01_标题界面/P01_游戏字标_v01.png",
+      "file": "assets/title-logo.webp",
+      "contentVersion": "handoff-current",
+      "width": 448,
+      "height": 164,
+      "bytes": 52800
+    },
+    {
+      "id": "handover",
+      "source": "03_启动与新手引导/02_昵称与委托/P02_南门交接背景_960x540_v01.png",
+      "file": "assets/handover.webp",
+      "contentVersion": "handoff-current",
+      "width": 960,
+      "height": 540,
+      "bytes": 878486
+    },
+    {
+      "id": "street",
+      "source": "05_周边探索/01_街区底图与遮挡/BG02_云溪镇周边_干净底图_960x540_v01.png",
+      "file": "assets/street.webp",
+      "contentVersion": "handoff-current",
+      "width": 960,
+      "height": 540,
+      "bytes": 954726
+    },
+    {
+      "id": "ceramic-room",
+      "source": "06_昌南陶舍/02_场景底图/BG_陶舍内景_960x540_v01.png",
+      "file": "assets/ceramic-room.webp",
+      "contentVersion": "handoff-current",
+      "width": 960,
+      "height": 540,
+      "bytes": 776252
+    },
+    {
+      "id": "print-room",
+      "source": "07_拓墨轩/02_场景底图/BG_拓墨轩内景_960x540_v01.png",
+      "file": "assets/print-room.webp",
+      "contentVersion": "handoff-current",
+      "width": 960,
+      "height": 540,
+      "bytes": 803238
+    },
+    {
+      "id": "stage-room",
+      "source": "08_戏台与演出/02_场景底图/BG_戏台近景_960x540_v01.png",
+      "file": "assets/stage-room.webp",
+      "contentVersion": "handoff-current",
+      "width": 960,
+      "height": 540,
+      "bytes": 885582
+    },
+    {
+      "id": "building-ceramic-ruined",
+      "source": "04_小园主场景/07_v8阶段运行层/BG01_CERAMIC_待修覆盖_v8.png",
+      "file": "assets/building-ceramic-ruined.webp",
+      "contentVersion": "v8",
+      "width": 254,
+      "height": 160,
+      "bytes": 78298
+    },
+    {
+      "id": "building-ceramic-restored",
+      "source": "04_小园主场景/07_v8阶段运行层/BG01_CERAMIC_修复覆盖_v8.png",
+      "file": "assets/building-ceramic-restored.webp",
+      "contentVersion": "v8",
+      "width": 254,
+      "height": 160,
+      "bytes": 62646
+    },
+    {
+      "id": "building-print-ruined",
+      "source": "04_小园主场景/07_v8阶段运行层/BG01_PRINT_待修覆盖_v8.png",
+      "file": "assets/building-print-ruined.webp",
+      "contentVersion": "v8",
+      "width": 253,
+      "height": 160,
+      "bytes": 78814
+    },
+    {
+      "id": "building-print-restored",
+      "source": "04_小园主场景/07_v8阶段运行层/BG01_PRINT_修复覆盖_v8.png",
+      "file": "assets/building-print-restored.webp",
+      "contentVersion": "v8",
+      "width": 253,
+      "height": 160,
+      "bytes": 62618
+    },
+    {
+      "id": "building-stage-ruined",
+      "source": "04_小园主场景/07_v8阶段运行层/BG01_STAGE_待修覆盖_v8.png",
+      "file": "assets/building-stage-ruined.webp",
+      "contentVersion": "v8",
+      "width": 196,
+      "height": 181,
+      "bytes": 58856
+    },
+    {
+      "id": "building-stage-restored",
+      "source": "04_小园主场景/07_v8阶段运行层/BG01_STAGE_修复覆盖_v8.png",
+      "file": "assets/building-stage-restored.webp",
+      "contentVersion": "v8",
+      "width": 196,
+      "height": 181,
+      "bytes": 60436
+    },
+    {
+      "id": "clean_a",
+      "source": "04_小园主场景/04_荒废修复与开门/SC15_清扫区_1_v02.png",
+      "file": "assets/clean_a.webp",
+      "contentVersion": "handoff-current",
+      "width": 1600,
+      "height": 960,
+      "bytes": 21314
+    },
+    {
+      "id": "clean_b",
+      "source": "04_小园主场景/04_荒废修复与开门/SC15_清扫区_2_v02.png",
+      "file": "assets/clean_b.webp",
+      "contentVersion": "handoff-current",
+      "width": 1600,
+      "height": 960,
+      "bytes": 18944
+    },
+    {
+      "id": "clean_c",
+      "source": "04_小园主场景/04_荒废修复与开门/SC15_清扫区_3_v02.png",
+      "file": "assets/clean_c.webp",
+      "contentVersion": "handoff-current",
+      "width": 1600,
+      "height": 960,
+      "bytes": 22450
+    },
+    {
+      "id": "corner-0",
+      "source": "04_小园主场景/07_v8阶段运行层/茶歇角_待整理_v8.png",
+      "file": "assets/corner-0.webp",
+      "contentVersion": "v8",
+      "width": 107,
+      "height": 63,
+      "bytes": 3070
+    },
+    {
+      "id": "corner-1",
+      "source": "04_小园主场景/07_v8阶段运行层/小展角_待整理_v8.png",
+      "file": "assets/corner-1.webp",
+      "contentVersion": "v8",
+      "width": 97,
+      "height": 80,
+      "bytes": 2728
+    },
+    {
+      "id": "corner-2",
+      "source": "04_小园主场景/07_v8阶段运行层/许愿廊_待整理_v8.png",
+      "file": "assets/corner-2.webp",
+      "contentVersion": "v8",
+      "width": 179,
+      "height": 75,
+      "bytes": 3050
+    },
+    {
+      "id": "door-ceramic",
+      "source": "04_小园主场景/04_荒废修复与开门/SC04_昌南陶舍_开放_v01.png",
+      "file": "assets/door-ceramic.webp",
+      "contentVersion": "handoff-current",
+      "width": 53,
+      "height": 69,
+      "bytes": 4546
+    },
+    {
+      "id": "door-print",
+      "source": "04_小园主场景/04_荒废修复与开门/SC04_拓墨轩_开放_v01.png",
+      "file": "assets/door-print.webp",
+      "contentVersion": "handoff-current",
+      "width": 54,
+      "height": 69,
+      "bytes": 4630
+    },
+    {
+      "id": "foreground-0",
+      "source": "04_小园主场景/02_建筑与遮挡/SC01_西北香樟_树冠遮挡_v01.png",
+      "file": "assets/foreground-0.webp",
+      "contentVersion": "handoff-current",
+      "width": 84,
+      "height": 77,
+      "bytes": 14190
+    },
+    {
+      "id": "foreground-1",
+      "source": "04_小园主场景/02_建筑与遮挡/SC01_庭院右树_树冠遮挡_v01.png",
+      "file": "assets/foreground-1.webp",
+      "contentVersion": "handoff-current",
+      "width": 78,
+      "height": 64,
+      "bytes": 10974
+    },
+    {
+      "id": "foreground-2",
+      "source": "04_小园主场景/02_建筑与遮挡/SC01_东岸柳_树冠遮挡_v01.png",
+      "file": "assets/foreground-2.webp",
+      "contentVersion": "handoff-current",
+      "width": 108,
+      "height": 104,
+      "bytes": 23254
+    },
+    {
+      "id": "foreground-3",
+      "source": "04_小园主场景/02_建筑与遮挡/SC01_东桥_前侧桥栏_v01.png",
+      "file": "assets/foreground-3.webp",
+      "contentVersion": "handoff-current",
+      "width": 123,
+      "height": 79,
+      "bytes": 16166
+    },
+    {
+      "id": "portrait-boy",
+      "source": "02_人物/01_立绘与头像/头像/CH01_01_主理人_头像_v01.png",
+      "file": "assets/portrait-boy.webp",
+      "contentVersion": "handoff-current",
+      "width": 96,
+      "height": 96,
+      "bytes": 9370
+    },
+    {
+      "id": "half-boy",
+      "source": "02_人物/01_立绘与头像/立绘/CH01_01_主理人_半身立绘_v01.png",
+      "file": "assets/half-boy.webp",
+      "contentVersion": "handoff-current",
+      "width": 320,
+      "height": 384,
+      "bytes": 82636
+    },
+    {
+      "id": "portrait-girl",
+      "source": "02_人物/01_立绘与头像/头像/CH01_01B_女主理人_头像_v01.png",
+      "file": "assets/portrait-girl.webp",
+      "contentVersion": "handoff-current",
+      "width": 96,
+      "height": 96,
+      "bytes": 9634
+    },
+    {
+      "id": "half-girl",
+      "source": "02_人物/01_立绘与头像/立绘/CH01_01B_女主理人_半身立绘_v01.png",
+      "file": "assets/half-girl.webp",
+      "contentVersion": "handoff-current",
+      "width": 320,
+      "height": 384,
+      "bytes": 77054
+    },
+    {
+      "id": "portrait-atao",
+      "source": "02_人物/01_立绘与头像/头像/CH03_02_阿陶_头像_v01.png",
+      "file": "assets/portrait-atao.webp",
+      "contentVersion": "handoff-current",
+      "width": 96,
+      "height": 96,
+      "bytes": 10392
+    },
+    {
+      "id": "half-atao",
+      "source": "02_人物/01_立绘与头像/立绘/CH03_02_阿陶_半身立绘_v01.png",
+      "file": "assets/half-atao.webp",
+      "contentVersion": "handoff-current",
+      "width": 320,
+      "height": 384,
+      "bytes": 101694
+    },
+    {
+      "id": "portrait-xiaoyin",
+      "source": "02_人物/01_立绘与头像/头像/CH04_03_小印_头像_v01.png",
+      "file": "assets/portrait-xiaoyin.webp",
+      "contentVersion": "handoff-current",
+      "width": 96,
+      "height": 96,
+      "bytes": 9252
+    },
+    {
+      "id": "half-xiaoyin",
+      "source": "02_人物/01_立绘与头像/立绘/CH04_03_小印_半身立绘_v01.png",
+      "file": "assets/half-xiaoyin.webp",
+      "contentVersion": "handoff-current",
+      "width": 320,
+      "height": 384,
+      "bytes": 90100
+    },
+    {
+      "id": "portrait-zhou",
+      "source": "02_人物/01_立绘与头像/头像/CH05_04_周怀安_头像_v01.png",
+      "file": "assets/portrait-zhou.webp",
+      "contentVersion": "handoff-current",
+      "width": 96,
+      "height": 96,
+      "bytes": 7232
+    },
+    {
+      "id": "half-zhou",
+      "source": "02_人物/01_立绘与头像/立绘/CH05_04_周怀安_半身立绘_v01.png",
+      "file": "assets/half-zhou.webp",
+      "contentVersion": "handoff-current",
+      "width": 320,
+      "height": 384,
+      "bytes": 87994
+    },
+    {
+      "id": "portrait-shopkeeper",
+      "source": "02_人物/01_立绘与头像/头像/CH05_05_杂货店主_头像_v01.png",
+      "file": "assets/portrait-shopkeeper.webp",
+      "contentVersion": "handoff-current",
+      "width": 96,
+      "height": 96,
+      "bytes": 9026
+    },
+    {
+      "id": "half-shopkeeper",
+      "source": "02_人物/01_立绘与头像/立绘/CH05_05_杂货店主_半身立绘_v01.png",
+      "file": "assets/half-shopkeeper.webp",
+      "contentVersion": "handoff-current",
+      "width": 320,
+      "height": 384,
+      "bytes": 104488
+    },
+    {
+      "id": "sprite-06",
+      "source": "02_人物/02_游客与动作/CH06_06_女大学生_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-06.webp",
+      "contentVersion": "handoff-current",
+      "width": 2016,
+      "height": 256,
+      "bytes": 75644
+    },
+    {
+      "id": "sprite-07",
+      "source": "02_人物/02_游客与动作/CH06_07_男大学生_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-07.webp",
+      "contentVersion": "handoff-current",
+      "width": 2016,
+      "height": 256,
+      "bytes": 70380
+    },
+    {
+      "id": "sprite-08",
+      "source": "02_人物/02_游客与动作/CH06_08_摄影青年_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-08.webp",
+      "contentVersion": "handoff-current",
+      "width": 2016,
+      "height": 256,
+      "bytes": 79232
+    },
+    {
+      "id": "sprite-09",
+      "source": "02_人物/02_游客与动作/CH06_09_滑板青年_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-09.webp",
+      "contentVersion": "handoff-current",
+      "width": 2016,
+      "height": 256,
+      "bytes": 74408
+    },
+    {
+      "id": "sprite-10",
+      "source": "02_人物/02_游客与动作/CH06_10_国风女孩_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-10.webp",
+      "contentVersion": "handoff-current",
+      "width": 2016,
+      "height": 256,
+      "bytes": 72256
+    },
+    {
+      "id": "sprite-11",
+      "source": "02_人物/02_游客与动作/CH06_11_通勤青年_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-11.webp",
+      "contentVersion": "handoff-current",
+      "width": 2016,
+      "height": 256,
+      "bytes": 74414
+    },
+    {
+      "id": "sprite-12",
+      "source": "02_人物/02_游客与动作/CH06_12_运动青年_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-12.webp",
+      "contentVersion": "handoff-current",
+      "width": 2016,
+      "height": 256,
+      "bytes": 69302
+    },
+    {
+      "id": "sprite-13a",
+      "source": "02_人物/02_游客与动作/CH06_13A_带娃家长_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-13a.webp",
+      "contentVersion": "handoff-current",
+      "width": 2016,
+      "height": 256,
+      "bytes": 74648
+    },
+    {
+      "id": "sprite-13b",
+      "source": "02_人物/02_游客与动作/CH06_13B_随行儿童_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-13b.webp",
+      "contentVersion": "handoff-current",
+      "width": 1680,
+      "height": 208,
+      "bytes": 49420
+    },
+    {
+      "id": "sprite-14",
+      "source": "02_人物/02_游客与动作/CH06_14_邻家奶奶_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-14.webp",
+      "contentVersion": "handoff-current",
+      "width": 2016,
+      "height": 256,
+      "bytes": 72656
+    },
+    {
+      "id": "sprite-15",
+      "source": "02_人物/02_游客与动作/CH06_15_放学少年_平行俯视_动作图集_v01.png",
+      "file": "assets/sprite-15.webp",
+      "contentVersion": "handoff-current",
+      "width": 2016,
+      "height": 256,
+      "bytes": 65776
+    },
+    {
+      "id": "portrait-06",
+      "source": "02_人物/02_游客与动作/头像/CH06_06_女大学生_头像_v01.png",
+      "file": "assets/portrait-06.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4474
+    },
+    {
+      "id": "portrait-06-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_06_女大学生_开心_头像_v01.png",
+      "file": "assets/portrait-06-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4500
+    },
+    {
+      "id": "portrait-06-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_06_女大学生_平静_头像_v01.png",
+      "file": "assets/portrait-06-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4482
+    },
+    {
+      "id": "portrait-06-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_06_女大学生_不满_头像_v01.png",
+      "file": "assets/portrait-06-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4494
+    },
+    {
+      "id": "portrait-07",
+      "source": "02_人物/02_游客与动作/头像/CH06_07_男大学生_头像_v01.png",
+      "file": "assets/portrait-07.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4372
+    },
+    {
+      "id": "portrait-07-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_07_男大学生_开心_头像_v01.png",
+      "file": "assets/portrait-07-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4338
+    },
+    {
+      "id": "portrait-07-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_07_男大学生_平静_头像_v01.png",
+      "file": "assets/portrait-07-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4280
+    },
+    {
+      "id": "portrait-07-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_07_男大学生_不满_头像_v01.png",
+      "file": "assets/portrait-07-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4294
+    },
+    {
+      "id": "portrait-08",
+      "source": "02_人物/02_游客与动作/头像/CH06_08_摄影青年_头像_v01.png",
+      "file": "assets/portrait-08.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4064
+    },
+    {
+      "id": "portrait-08-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_08_摄影青年_开心_头像_v01.png",
+      "file": "assets/portrait-08-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4156
+    },
+    {
+      "id": "portrait-08-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_08_摄影青年_平静_头像_v01.png",
+      "file": "assets/portrait-08-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4068
+    },
+    {
+      "id": "portrait-08-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_08_摄影青年_不满_头像_v01.png",
+      "file": "assets/portrait-08-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4078
+    },
+    {
+      "id": "portrait-09",
+      "source": "02_人物/02_游客与动作/头像/CH06_09_滑板青年_头像_v01.png",
+      "file": "assets/portrait-09.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4376
+    },
+    {
+      "id": "portrait-09-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_09_滑板青年_开心_头像_v01.png",
+      "file": "assets/portrait-09-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4418
+    },
+    {
+      "id": "portrait-09-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_09_滑板青年_平静_头像_v01.png",
+      "file": "assets/portrait-09-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4402
+    },
+    {
+      "id": "portrait-09-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_09_滑板青年_不满_头像_v01.png",
+      "file": "assets/portrait-09-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4468
+    },
+    {
+      "id": "portrait-10",
+      "source": "02_人物/02_游客与动作/头像/CH06_10_国风女孩_头像_v01.png",
+      "file": "assets/portrait-10.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4446
+    },
+    {
+      "id": "portrait-10-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_10_国风女孩_开心_头像_v01.png",
+      "file": "assets/portrait-10-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4474
+    },
+    {
+      "id": "portrait-10-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_10_国风女孩_平静_头像_v01.png",
+      "file": "assets/portrait-10-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4422
+    },
+    {
+      "id": "portrait-10-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_10_国风女孩_不满_头像_v01.png",
+      "file": "assets/portrait-10-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4488
+    },
+    {
+      "id": "portrait-11",
+      "source": "02_人物/02_游客与动作/头像/CH06_11_通勤青年_头像_v01.png",
+      "file": "assets/portrait-11.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 3996
+    },
+    {
+      "id": "portrait-11-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_11_通勤青年_开心_头像_v01.png",
+      "file": "assets/portrait-11-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4030
+    },
+    {
+      "id": "portrait-11-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_11_通勤青年_平静_头像_v01.png",
+      "file": "assets/portrait-11-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 3948
+    },
+    {
+      "id": "portrait-11-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_11_通勤青年_不满_头像_v01.png",
+      "file": "assets/portrait-11-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4006
+    },
+    {
+      "id": "portrait-12",
+      "source": "02_人物/02_游客与动作/头像/CH06_12_运动青年_头像_v01.png",
+      "file": "assets/portrait-12.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4062
+    },
+    {
+      "id": "portrait-12-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_12_运动青年_开心_头像_v01.png",
+      "file": "assets/portrait-12-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 3968
+    },
+    {
+      "id": "portrait-12-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_12_运动青年_平静_头像_v01.png",
+      "file": "assets/portrait-12-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 3920
+    },
+    {
+      "id": "portrait-12-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_12_运动青年_不满_头像_v01.png",
+      "file": "assets/portrait-12-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 3914
+    },
+    {
+      "id": "portrait-13a",
+      "source": "02_人物/02_游客与动作/头像/CH06_13A_带娃家长_头像_v01.png",
+      "file": "assets/portrait-13a.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4338
+    },
+    {
+      "id": "portrait-13a-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_13A_带娃家长_开心_头像_v01.png",
+      "file": "assets/portrait-13a-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4380
+    },
+    {
+      "id": "portrait-13a-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_13A_带娃家长_平静_头像_v01.png",
+      "file": "assets/portrait-13a-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4296
+    },
+    {
+      "id": "portrait-13a-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_13A_带娃家长_不满_头像_v01.png",
+      "file": "assets/portrait-13a-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4392
+    },
+    {
+      "id": "portrait-13b",
+      "source": "02_人物/02_游客与动作/头像/CH06_13B_随行儿童_头像_v01.png",
+      "file": "assets/portrait-13b.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 3894
+    },
+    {
+      "id": "portrait-13b-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_13B_随行儿童_开心_头像_v01.png",
+      "file": "assets/portrait-13b-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 3914
+    },
+    {
+      "id": "portrait-13b-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_13B_随行儿童_平静_头像_v01.png",
+      "file": "assets/portrait-13b-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 3900
+    },
+    {
+      "id": "portrait-13b-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_13B_随行儿童_不满_头像_v01.png",
+      "file": "assets/portrait-13b-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 3924
+    },
+    {
+      "id": "portrait-14",
+      "source": "02_人物/02_游客与动作/头像/CH06_14_邻家奶奶_头像_v01.png",
+      "file": "assets/portrait-14.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4766
+    },
+    {
+      "id": "portrait-14-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_14_邻家奶奶_开心_头像_v01.png",
+      "file": "assets/portrait-14-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4904
+    },
+    {
+      "id": "portrait-14-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_14_邻家奶奶_平静_头像_v01.png",
+      "file": "assets/portrait-14-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4796
+    },
+    {
+      "id": "portrait-14-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_14_邻家奶奶_不满_头像_v01.png",
+      "file": "assets/portrait-14-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4768
+    },
+    {
+      "id": "portrait-15",
+      "source": "02_人物/02_游客与动作/头像/CH06_15_放学少年_头像_v01.png",
+      "file": "assets/portrait-15.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4392
+    },
+    {
+      "id": "portrait-15-happy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_15_放学少年_开心_头像_v01.png",
+      "file": "assets/portrait-15-happy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4416
+    },
+    {
+      "id": "portrait-15-calm",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_15_放学少年_平静_头像_v01.png",
+      "file": "assets/portrait-15-calm.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4352
+    },
+    {
+      "id": "portrait-15-unhappy",
+      "source": "02_人物/06_心情与表情/01_心情头像/CH06_15_放学少年_不满_头像_v01.png",
+      "file": "assets/portrait-15-unhappy.webp",
+      "contentVersion": "handoff-current",
+      "width": 64,
+      "height": 64,
+      "bytes": 4412
+    },
+    {
+      "id": "actor-huangmei",
+      "source": "02_人物/04_演员与乐师/18_黄梅戏演员/CH10_18_黄梅戏演员_正面站姿_v01.png",
+      "file": "assets/actor-huangmei.webp",
+      "contentVersion": "handoff-current",
+      "width": 384,
+      "height": 448,
+      "bytes": 80912
+    },
+    {
+      "id": "actor-huangmei-sheet",
+      "source": "02_人物/04_演员与乐师/18_黄梅戏演员/CH10_18_黄梅戏演员_关键姿势图集_v01.png",
+      "file": "assets/actor-huangmei-sheet.webp",
+      "contentVersion": "handoff-current",
+      "width": 1536,
+      "height": 448,
+      "bytes": 307656
+    },
+    {
+      "id": "actor-nuo",
+      "source": "02_人物/04_演员与乐师/19_傩舞演员/CH11_19_傩舞演员_正面站姿_v01.png",
+      "file": "assets/actor-nuo.webp",
+      "contentVersion": "handoff-current",
+      "width": 384,
+      "height": 448,
+      "bytes": 97942
+    },
+    {
+      "id": "actor-nuo-sheet",
+      "source": "02_人物/04_演员与乐师/19_傩舞演员/CH11_19_傩舞演员_关键姿势图集_v01.png",
+      "file": "assets/actor-nuo-sheet.webp",
+      "contentVersion": "handoff-current",
+      "width": 1536,
+      "height": 448,
+      "bytes": 296524
+    },
+    {
+      "id": "mask-ceramic-bowl",
+      "source": "06_昌南陶舍/03_器形与制作中间态/器形遮罩_碗_v01.png",
+      "file": "assets/mask-ceramic-bowl.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 142
+    },
+    {
+      "id": "ceramic-bowl-form",
+      "source": "06_昌南陶舍/03_器形与制作中间态/碗_初坯_v01.png",
+      "file": "assets/ceramic-bowl-form.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 668
+    },
+    {
+      "id": "ceramic-bowl-trim",
+      "source": "06_昌南陶舍/03_器形与制作中间态/碗_利坯_v01.png",
+      "file": "assets/ceramic-bowl-trim.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 622
+    },
+    {
+      "id": "ceramic-bowl-pattern",
+      "source": "06_昌南陶舍/03_器形与制作中间态/碗_画坯_v01.png",
+      "file": "assets/ceramic-bowl-pattern.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 774
+    },
+    {
+      "id": "ceramic-bowl-glaze",
+      "source": "06_昌南陶舍/03_器形与制作中间态/碗_湿釉_v01.png",
+      "file": "assets/ceramic-bowl-glaze.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 638
+    },
+    {
+      "id": "ceramic-bowl-white",
+      "source": "06_昌南陶舍/05_烧成与成果/碗_甜白_v01.png",
+      "file": "assets/ceramic-bowl-white.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 618
+    },
+    {
+      "id": "ceramic-bowl-rice",
+      "source": "06_昌南陶舍/05_烧成与成果/碗_米色_v01.png",
+      "file": "assets/ceramic-bowl-rice.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 638
+    },
+    {
+      "id": "ceramic-bowl-qing",
+      "source": "06_昌南陶舍/05_烧成与成果/碗_影青_v01.png",
+      "file": "assets/ceramic-bowl-qing.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 636
+    },
+    {
+      "id": "ceramic-bowl-blue",
+      "source": "06_昌南陶舍/05_烧成与成果/碗_霁蓝_v01.png",
+      "file": "assets/ceramic-bowl-blue.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 624
+    },
+    {
+      "id": "ceramic-bowl-red",
+      "source": "06_昌南陶舍/05_烧成与成果/碗_郎窑红_v01.png",
+      "file": "assets/ceramic-bowl-red.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 624
+    },
+    {
+      "id": "ceramic-bowl-tea",
+      "source": "06_昌南陶舍/05_烧成与成果/碗_茶叶末_v01.png",
+      "file": "assets/ceramic-bowl-tea.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 630
+    },
+    {
+      "id": "ceramic-bowl-celadon",
+      "source": "06_昌南陶舍/05_烧成与成果/碗_豆青_v01.png",
+      "file": "assets/ceramic-bowl-celadon.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 630
+    },
+    {
+      "id": "ceramic-bowl-underglaze",
+      "source": "06_昌南陶舍/05_烧成与成果/碗_釉里红_v01.png",
+      "file": "assets/ceramic-bowl-underglaze.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 762
+    },
+    {
+      "id": "mask-ceramic-meiping",
+      "source": "06_昌南陶舍/03_器形与制作中间态/器形遮罩_梅瓶_v01.png",
+      "file": "assets/mask-ceramic-meiping.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 168
+    },
+    {
+      "id": "ceramic-meiping-form",
+      "source": "06_昌南陶舍/03_器形与制作中间态/梅瓶_初坯_v01.png",
+      "file": "assets/ceramic-meiping-form.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 702
+    },
+    {
+      "id": "ceramic-meiping-trim",
+      "source": "06_昌南陶舍/03_器形与制作中间态/梅瓶_利坯_v01.png",
+      "file": "assets/ceramic-meiping-trim.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 604
+    },
+    {
+      "id": "ceramic-meiping-pattern",
+      "source": "06_昌南陶舍/03_器形与制作中间态/梅瓶_画坯_v01.png",
+      "file": "assets/ceramic-meiping-pattern.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 728
+    },
+    {
+      "id": "ceramic-meiping-glaze",
+      "source": "06_昌南陶舍/03_器形与制作中间态/梅瓶_湿釉_v01.png",
+      "file": "assets/ceramic-meiping-glaze.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 616
+    },
+    {
+      "id": "ceramic-meiping-white",
+      "source": "06_昌南陶舍/05_烧成与成果/梅瓶_甜白_v01.png",
+      "file": "assets/ceramic-meiping-white.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 604
+    },
+    {
+      "id": "ceramic-meiping-rice",
+      "source": "06_昌南陶舍/05_烧成与成果/梅瓶_米色_v01.png",
+      "file": "assets/ceramic-meiping-rice.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 614
+    },
+    {
+      "id": "ceramic-meiping-qing",
+      "source": "06_昌南陶舍/05_烧成与成果/梅瓶_影青_v01.png",
+      "file": "assets/ceramic-meiping-qing.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 618
+    },
+    {
+      "id": "ceramic-meiping-blue",
+      "source": "06_昌南陶舍/05_烧成与成果/梅瓶_霁蓝_v01.png",
+      "file": "assets/ceramic-meiping-blue.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 606
+    },
+    {
+      "id": "ceramic-meiping-red",
+      "source": "06_昌南陶舍/05_烧成与成果/梅瓶_郎窑红_v01.png",
+      "file": "assets/ceramic-meiping-red.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 604
+    },
+    {
+      "id": "ceramic-meiping-tea",
+      "source": "06_昌南陶舍/05_烧成与成果/梅瓶_茶叶末_v01.png",
+      "file": "assets/ceramic-meiping-tea.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 610
+    },
+    {
+      "id": "ceramic-meiping-celadon",
+      "source": "06_昌南陶舍/05_烧成与成果/梅瓶_豆青_v01.png",
+      "file": "assets/ceramic-meiping-celadon.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 608
+    },
+    {
+      "id": "ceramic-meiping-underglaze",
+      "source": "06_昌南陶舍/05_烧成与成果/梅瓶_釉里红_v01.png",
+      "file": "assets/ceramic-meiping-underglaze.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 730
+    },
+    {
+      "id": "mask-ceramic-jar",
+      "source": "06_昌南陶舍/03_器形与制作中间态/器形遮罩_盖罐_v01.png",
+      "file": "assets/mask-ceramic-jar.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 166
+    },
+    {
+      "id": "ceramic-jar-form",
+      "source": "06_昌南陶舍/03_器形与制作中间态/盖罐_初坯_v01.png",
+      "file": "assets/ceramic-jar-form.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 652
+    },
+    {
+      "id": "ceramic-jar-trim",
+      "source": "06_昌南陶舍/03_器形与制作中间态/盖罐_利坯_v01.png",
+      "file": "assets/ceramic-jar-trim.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 590
+    },
+    {
+      "id": "ceramic-jar-pattern",
+      "source": "06_昌南陶舍/03_器形与制作中间态/盖罐_画坯_v01.png",
+      "file": "assets/ceramic-jar-pattern.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 724
+    },
+    {
+      "id": "ceramic-jar-glaze",
+      "source": "06_昌南陶舍/03_器形与制作中间态/盖罐_湿釉_v01.png",
+      "file": "assets/ceramic-jar-glaze.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 600
+    },
+    {
+      "id": "ceramic-jar-white",
+      "source": "06_昌南陶舍/05_烧成与成果/盖罐_甜白_v01.png",
+      "file": "assets/ceramic-jar-white.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 586
+    },
+    {
+      "id": "ceramic-jar-rice",
+      "source": "06_昌南陶舍/05_烧成与成果/盖罐_米色_v01.png",
+      "file": "assets/ceramic-jar-rice.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 598
+    },
+    {
+      "id": "ceramic-jar-qing",
+      "source": "06_昌南陶舍/05_烧成与成果/盖罐_影青_v01.png",
+      "file": "assets/ceramic-jar-qing.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 602
+    },
+    {
+      "id": "ceramic-jar-blue",
+      "source": "06_昌南陶舍/05_烧成与成果/盖罐_霁蓝_v01.png",
+      "file": "assets/ceramic-jar-blue.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 582
+    },
+    {
+      "id": "ceramic-jar-red",
+      "source": "06_昌南陶舍/05_烧成与成果/盖罐_郎窑红_v01.png",
+      "file": "assets/ceramic-jar-red.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 586
+    },
+    {
+      "id": "ceramic-jar-tea",
+      "source": "06_昌南陶舍/05_烧成与成果/盖罐_茶叶末_v01.png",
+      "file": "assets/ceramic-jar-tea.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 592
+    },
+    {
+      "id": "ceramic-jar-celadon",
+      "source": "06_昌南陶舍/05_烧成与成果/盖罐_豆青_v01.png",
+      "file": "assets/ceramic-jar-celadon.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 592
+    },
+    {
+      "id": "ceramic-jar-underglaze",
+      "source": "06_昌南陶舍/05_烧成与成果/盖罐_釉里红_v01.png",
+      "file": "assets/ceramic-jar-underglaze.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 724
+    },
+    {
+      "id": "mask-ceramic-yuhuchun",
+      "source": "06_昌南陶舍/03_器形与制作中间态/器形遮罩_玉壶春瓶_v01.png",
+      "file": "assets/mask-ceramic-yuhuchun.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 206
+    },
+    {
+      "id": "ceramic-yuhuchun-form",
+      "source": "06_昌南陶舍/03_器形与制作中间态/玉壶春瓶_初坯_v01.png",
+      "file": "assets/ceramic-yuhuchun-form.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 726
+    },
+    {
+      "id": "ceramic-yuhuchun-trim",
+      "source": "06_昌南陶舍/03_器形与制作中间态/玉壶春瓶_利坯_v01.png",
+      "file": "assets/ceramic-yuhuchun-trim.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 676
+    },
+    {
+      "id": "ceramic-yuhuchun-pattern",
+      "source": "06_昌南陶舍/03_器形与制作中间态/玉壶春瓶_画坯_v01.png",
+      "file": "assets/ceramic-yuhuchun-pattern.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 804
+    },
+    {
+      "id": "ceramic-yuhuchun-glaze",
+      "source": "06_昌南陶舍/03_器形与制作中间态/玉壶春瓶_湿釉_v01.png",
+      "file": "assets/ceramic-yuhuchun-glaze.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 686
+    },
+    {
+      "id": "ceramic-yuhuchun-white",
+      "source": "06_昌南陶舍/05_烧成与成果/玉壶春瓶_甜白_v01.png",
+      "file": "assets/ceramic-yuhuchun-white.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 676
+    },
+    {
+      "id": "ceramic-yuhuchun-rice",
+      "source": "06_昌南陶舍/05_烧成与成果/玉壶春瓶_米色_v01.png",
+      "file": "assets/ceramic-yuhuchun-rice.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 686
+    },
+    {
+      "id": "ceramic-yuhuchun-qing",
+      "source": "06_昌南陶舍/05_烧成与成果/玉壶春瓶_影青_v01.png",
+      "file": "assets/ceramic-yuhuchun-qing.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 690
+    },
+    {
+      "id": "ceramic-yuhuchun-blue",
+      "source": "06_昌南陶舍/05_烧成与成果/玉壶春瓶_霁蓝_v01.png",
+      "file": "assets/ceramic-yuhuchun-blue.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 674
+    },
+    {
+      "id": "ceramic-yuhuchun-red",
+      "source": "06_昌南陶舍/05_烧成与成果/玉壶春瓶_郎窑红_v01.png",
+      "file": "assets/ceramic-yuhuchun-red.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 676
+    },
+    {
+      "id": "ceramic-yuhuchun-tea",
+      "source": "06_昌南陶舍/05_烧成与成果/玉壶春瓶_茶叶末_v01.png",
+      "file": "assets/ceramic-yuhuchun-tea.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 680
+    },
+    {
+      "id": "ceramic-yuhuchun-celadon",
+      "source": "06_昌南陶舍/05_烧成与成果/玉壶春瓶_豆青_v01.png",
+      "file": "assets/ceramic-yuhuchun-celadon.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 678
+    },
+    {
+      "id": "ceramic-yuhuchun-underglaze",
+      "source": "06_昌南陶舍/05_烧成与成果/玉壶春瓶_釉里红_v01.png",
+      "file": "assets/ceramic-yuhuchun-underglaze.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 794
+    },
+    {
+      "id": "mask-ceramic-cupstand",
+      "source": "06_昌南陶舍/03_器形与制作中间态/器形遮罩_盏托_v01.png",
+      "file": "assets/mask-ceramic-cupstand.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 136
+    },
+    {
+      "id": "ceramic-cupstand-form",
+      "source": "06_昌南陶舍/03_器形与制作中间态/盏托_初坯_v01.png",
+      "file": "assets/ceramic-cupstand-form.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 630
+    },
+    {
+      "id": "ceramic-cupstand-trim",
+      "source": "06_昌南陶舍/03_器形与制作中间态/盏托_利坯_v01.png",
+      "file": "assets/ceramic-cupstand-trim.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 588
+    },
+    {
+      "id": "ceramic-cupstand-pattern",
+      "source": "06_昌南陶舍/03_器形与制作中间态/盏托_画坯_v01.png",
+      "file": "assets/ceramic-cupstand-pattern.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 696
+    },
+    {
+      "id": "ceramic-cupstand-glaze",
+      "source": "06_昌南陶舍/03_器形与制作中间态/盏托_湿釉_v01.png",
+      "file": "assets/ceramic-cupstand-glaze.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 606
+    },
+    {
+      "id": "ceramic-cupstand-white",
+      "source": "06_昌南陶舍/05_烧成与成果/盏托_甜白_v01.png",
+      "file": "assets/ceramic-cupstand-white.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 586
+    },
+    {
+      "id": "ceramic-cupstand-rice",
+      "source": "06_昌南陶舍/05_烧成与成果/盏托_米色_v01.png",
+      "file": "assets/ceramic-cupstand-rice.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 606
+    },
+    {
+      "id": "ceramic-cupstand-qing",
+      "source": "06_昌南陶舍/05_烧成与成果/盏托_影青_v01.png",
+      "file": "assets/ceramic-cupstand-qing.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 604
+    },
+    {
+      "id": "ceramic-cupstand-blue",
+      "source": "06_昌南陶舍/05_烧成与成果/盏托_霁蓝_v01.png",
+      "file": "assets/ceramic-cupstand-blue.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 594
+    },
+    {
+      "id": "ceramic-cupstand-red",
+      "source": "06_昌南陶舍/05_烧成与成果/盏托_郎窑红_v01.png",
+      "file": "assets/ceramic-cupstand-red.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 590
+    },
+    {
+      "id": "ceramic-cupstand-tea",
+      "source": "06_昌南陶舍/05_烧成与成果/盏托_茶叶末_v01.png",
+      "file": "assets/ceramic-cupstand-tea.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 600
+    },
+    {
+      "id": "ceramic-cupstand-celadon",
+      "source": "06_昌南陶舍/05_烧成与成果/盏托_豆青_v01.png",
+      "file": "assets/ceramic-cupstand-celadon.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 600
+    },
+    {
+      "id": "ceramic-cupstand-underglaze",
+      "source": "06_昌南陶舍/05_烧成与成果/盏托_釉里红_v01.png",
+      "file": "assets/ceramic-cupstand-underglaze.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 684
+    },
+    {
+      "id": "pattern-branch",
+      "source": "06_昌南陶舍/04_釉色与纹样/纹样_折枝花_v01.png",
+      "file": "assets/pattern-branch.webp",
+      "contentVersion": "handoff-current",
+      "width": 118,
+      "height": 42,
+      "bytes": 156
+    },
+    {
+      "id": "pattern-lotus",
+      "source": "06_昌南陶舍/04_釉色与纹样/纹样_缠枝莲_v01.png",
+      "file": "assets/pattern-lotus.webp",
+      "contentVersion": "handoff-current",
+      "width": 118,
+      "height": 42,
+      "bytes": 206
+    },
+    {
+      "id": "pattern-wave",
+      "source": "06_昌南陶舍/04_釉色与纹样/纹样_海水江崖_v01.png",
+      "file": "assets/pattern-wave.webp",
+      "contentVersion": "handoff-current",
+      "width": 118,
+      "height": 42,
+      "bytes": 210
+    },
+    {
+      "id": "pattern-dragon",
+      "source": "06_昌南陶舍/04_釉色与纹样/纹样_云龙_v01.png",
+      "file": "assets/pattern-dragon.webp",
+      "contentVersion": "handoff-current",
+      "width": 118,
+      "height": 42,
+      "bytes": 220
+    },
+    {
+      "id": "pattern-children",
+      "source": "06_昌南陶舍/04_釉色与纹样/纹样_婴戏_v01.png",
+      "file": "assets/pattern-children.webp",
+      "contentVersion": "handoff-current",
+      "width": 118,
+      "height": 42,
+      "bytes": 174
+    },
+    {
+      "id": "variant-crackle",
+      "source": "06_昌南陶舍/05_烧成与成果/窑变_裂纹_v01.png",
+      "file": "assets/variant-crackle.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 128
+    },
+    {
+      "id": "variant-flow",
+      "source": "06_昌南陶舍/05_烧成与成果/窑变_流釉_v01.png",
+      "file": "assets/variant-flow.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 98
+    },
+    {
+      "id": "variant-shift",
+      "source": "06_昌南陶舍/05_烧成与成果/窑变_偏色_v01.png",
+      "file": "assets/variant-shift.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 114,
+      "bytes": 136
+    },
+    {
+      "id": "mask-print-tile",
+      "source": "07_拓墨轩/03_拓版与墨色/纹样遮罩_瓦当_v01.png",
+      "file": "assets/mask-print-tile.webp",
+      "contentVersion": "handoff-current",
+      "width": 158,
+      "height": 142,
+      "bytes": 638
+    },
+    {
+      "id": "plate-tile",
+      "source": "07_拓墨轩/03_拓版与墨色/拓版_瓦当_v01.png",
+      "file": "assets/plate-tile.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1288
+    },
+    {
+      "id": "print-tile-black-dab",
+      "source": "07_拓墨轩/05_拓印成果/瓦当_墨_扑拓_v01.png",
+      "file": "assets/print-tile-black-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1604
+    },
+    {
+      "id": "print-tile-black-rub",
+      "source": "07_拓墨轩/05_拓印成果/瓦当_墨_擦拓_v01.png",
+      "file": "assets/print-tile-black-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1368
+    },
+    {
+      "id": "print-tile-black-cicada",
+      "source": "07_拓墨轩/05_拓印成果/瓦当_墨_蝉翼拓_v01.png",
+      "file": "assets/print-tile-black-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1372
+    },
+    {
+      "id": "print-tile-vermilion-dab",
+      "source": "07_拓墨轩/05_拓印成果/瓦当_朱_扑拓_v01.png",
+      "file": "assets/print-tile-vermilion-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1628
+    },
+    {
+      "id": "print-tile-vermilion-rub",
+      "source": "07_拓墨轩/05_拓印成果/瓦当_朱_擦拓_v01.png",
+      "file": "assets/print-tile-vermilion-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1368
+    },
+    {
+      "id": "print-tile-vermilion-cicada",
+      "source": "07_拓墨轩/05_拓印成果/瓦当_朱_蝉翼拓_v01.png",
+      "file": "assets/print-tile-vermilion-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1376
+    },
+    {
+      "id": "print-tile-indigo-dab",
+      "source": "07_拓墨轩/05_拓印成果/瓦当_蓝_扑拓_v01.png",
+      "file": "assets/print-tile-indigo-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1610
+    },
+    {
+      "id": "print-tile-indigo-rub",
+      "source": "07_拓墨轩/05_拓印成果/瓦当_蓝_擦拓_v01.png",
+      "file": "assets/print-tile-indigo-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1370
+    },
+    {
+      "id": "print-tile-indigo-cicada",
+      "source": "07_拓墨轩/05_拓印成果/瓦当_蓝_蝉翼拓_v01.png",
+      "file": "assets/print-tile-indigo-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1374
+    },
+    {
+      "id": "mask-print-leaf",
+      "source": "07_拓墨轩/03_拓版与墨色/纹样遮罩_植物叶脉_v01.png",
+      "file": "assets/mask-print-leaf.webp",
+      "contentVersion": "handoff-current",
+      "width": 158,
+      "height": 142,
+      "bytes": 474
+    },
+    {
+      "id": "plate-leaf",
+      "source": "07_拓墨轩/03_拓版与墨色/拓版_植物叶脉_v01.png",
+      "file": "assets/plate-leaf.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 798
+    },
+    {
+      "id": "print-leaf-black-dab",
+      "source": "07_拓墨轩/05_拓印成果/植物叶脉_墨_扑拓_v01.png",
+      "file": "assets/print-leaf-black-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1340
+    },
+    {
+      "id": "print-leaf-black-rub",
+      "source": "07_拓墨轩/05_拓印成果/植物叶脉_墨_擦拓_v01.png",
+      "file": "assets/print-leaf-black-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1110
+    },
+    {
+      "id": "print-leaf-black-cicada",
+      "source": "07_拓墨轩/05_拓印成果/植物叶脉_墨_蝉翼拓_v01.png",
+      "file": "assets/print-leaf-black-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1112
+    },
+    {
+      "id": "print-leaf-vermilion-dab",
+      "source": "07_拓墨轩/05_拓印成果/植物叶脉_朱_扑拓_v01.png",
+      "file": "assets/print-leaf-vermilion-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1342
+    },
+    {
+      "id": "print-leaf-vermilion-rub",
+      "source": "07_拓墨轩/05_拓印成果/植物叶脉_朱_擦拓_v01.png",
+      "file": "assets/print-leaf-vermilion-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1120
+    },
+    {
+      "id": "print-leaf-vermilion-cicada",
+      "source": "07_拓墨轩/05_拓印成果/植物叶脉_朱_蝉翼拓_v01.png",
+      "file": "assets/print-leaf-vermilion-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1110
+    },
+    {
+      "id": "print-leaf-indigo-dab",
+      "source": "07_拓墨轩/05_拓印成果/植物叶脉_蓝_扑拓_v01.png",
+      "file": "assets/print-leaf-indigo-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1344
+    },
+    {
+      "id": "print-leaf-indigo-rub",
+      "source": "07_拓墨轩/05_拓印成果/植物叶脉_蓝_擦拓_v01.png",
+      "file": "assets/print-leaf-indigo-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1110
+    },
+    {
+      "id": "print-leaf-indigo-cicada",
+      "source": "07_拓墨轩/05_拓印成果/植物叶脉_蓝_蝉翼拓_v01.png",
+      "file": "assets/print-leaf-indigo-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1102
+    },
+    {
+      "id": "mask-print-cloth",
+      "source": "07_拓墨轩/03_拓版与墨色/纹样遮罩_蓝印花布_v01.png",
+      "file": "assets/mask-print-cloth.webp",
+      "contentVersion": "handoff-current",
+      "width": 158,
+      "height": 142,
+      "bytes": 392
+    },
+    {
+      "id": "plate-cloth",
+      "source": "07_拓墨轩/03_拓版与墨色/拓版_蓝印花布_v01.png",
+      "file": "assets/plate-cloth.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 840
+    },
+    {
+      "id": "print-cloth-black-dab",
+      "source": "07_拓墨轩/05_拓印成果/蓝印花布_墨_扑拓_v01.png",
+      "file": "assets/print-cloth-black-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1464
+    },
+    {
+      "id": "print-cloth-black-rub",
+      "source": "07_拓墨轩/05_拓印成果/蓝印花布_墨_擦拓_v01.png",
+      "file": "assets/print-cloth-black-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1196
+    },
+    {
+      "id": "print-cloth-black-cicada",
+      "source": "07_拓墨轩/05_拓印成果/蓝印花布_墨_蝉翼拓_v01.png",
+      "file": "assets/print-cloth-black-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1196
+    },
+    {
+      "id": "print-cloth-vermilion-dab",
+      "source": "07_拓墨轩/05_拓印成果/蓝印花布_朱_扑拓_v01.png",
+      "file": "assets/print-cloth-vermilion-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1466
+    },
+    {
+      "id": "print-cloth-vermilion-rub",
+      "source": "07_拓墨轩/05_拓印成果/蓝印花布_朱_擦拓_v01.png",
+      "file": "assets/print-cloth-vermilion-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1194
+    },
+    {
+      "id": "print-cloth-vermilion-cicada",
+      "source": "07_拓墨轩/05_拓印成果/蓝印花布_朱_蝉翼拓_v01.png",
+      "file": "assets/print-cloth-vermilion-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1196
+    },
+    {
+      "id": "print-cloth-indigo-dab",
+      "source": "07_拓墨轩/05_拓印成果/蓝印花布_蓝_扑拓_v01.png",
+      "file": "assets/print-cloth-indigo-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1462
+    },
+    {
+      "id": "print-cloth-indigo-rub",
+      "source": "07_拓墨轩/05_拓印成果/蓝印花布_蓝_擦拓_v01.png",
+      "file": "assets/print-cloth-indigo-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1192
+    },
+    {
+      "id": "print-cloth-indigo-cicada",
+      "source": "07_拓墨轩/05_拓印成果/蓝印花布_蓝_蝉翼拓_v01.png",
+      "file": "assets/print-cloth-indigo-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1196
+    },
+    {
+      "id": "mask-print-stele",
+      "source": "07_拓墨轩/03_拓版与墨色/纹样遮罩_碑刻_v01.png",
+      "file": "assets/mask-print-stele.webp",
+      "contentVersion": "handoff-current",
+      "width": 158,
+      "height": 142,
+      "bytes": 198
+    },
+    {
+      "id": "plate-stele",
+      "source": "07_拓墨轩/03_拓版与墨色/拓版_碑刻_v01.png",
+      "file": "assets/plate-stele.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 434
+    },
+    {
+      "id": "print-stele-black-dab",
+      "source": "07_拓墨轩/05_拓印成果/碑刻_墨_扑拓_v01.png",
+      "file": "assets/print-stele-black-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1014
+    },
+    {
+      "id": "print-stele-black-rub",
+      "source": "07_拓墨轩/05_拓印成果/碑刻_墨_擦拓_v01.png",
+      "file": "assets/print-stele-black-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 870
+    },
+    {
+      "id": "print-stele-black-cicada",
+      "source": "07_拓墨轩/05_拓印成果/碑刻_墨_蝉翼拓_v01.png",
+      "file": "assets/print-stele-black-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 864
+    },
+    {
+      "id": "print-stele-vermilion-dab",
+      "source": "07_拓墨轩/05_拓印成果/碑刻_朱_扑拓_v01.png",
+      "file": "assets/print-stele-vermilion-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1044
+    },
+    {
+      "id": "print-stele-vermilion-rub",
+      "source": "07_拓墨轩/05_拓印成果/碑刻_朱_擦拓_v01.png",
+      "file": "assets/print-stele-vermilion-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 870
+    },
+    {
+      "id": "print-stele-vermilion-cicada",
+      "source": "07_拓墨轩/05_拓印成果/碑刻_朱_蝉翼拓_v01.png",
+      "file": "assets/print-stele-vermilion-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 878
+    },
+    {
+      "id": "print-stele-indigo-dab",
+      "source": "07_拓墨轩/05_拓印成果/碑刻_蓝_扑拓_v01.png",
+      "file": "assets/print-stele-indigo-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1020
+    },
+    {
+      "id": "print-stele-indigo-rub",
+      "source": "07_拓墨轩/05_拓印成果/碑刻_蓝_擦拓_v01.png",
+      "file": "assets/print-stele-indigo-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 864
+    },
+    {
+      "id": "print-stele-indigo-cicada",
+      "source": "07_拓墨轩/05_拓印成果/碑刻_蓝_蝉翼拓_v01.png",
+      "file": "assets/print-stele-indigo-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 866
+    },
+    {
+      "id": "mask-print-mirror",
+      "source": "07_拓墨轩/03_拓版与墨色/纹样遮罩_铜镜_v01.png",
+      "file": "assets/mask-print-mirror.webp",
+      "contentVersion": "handoff-current",
+      "width": 158,
+      "height": 142,
+      "bytes": 640
+    },
+    {
+      "id": "plate-mirror",
+      "source": "07_拓墨轩/03_拓版与墨色/拓版_铜镜_v01.png",
+      "file": "assets/plate-mirror.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1380
+    },
+    {
+      "id": "print-mirror-black-dab",
+      "source": "07_拓墨轩/05_拓印成果/铜镜_墨_扑拓_v01.png",
+      "file": "assets/print-mirror-black-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1680
+    },
+    {
+      "id": "print-mirror-black-rub",
+      "source": "07_拓墨轩/05_拓印成果/铜镜_墨_擦拓_v01.png",
+      "file": "assets/print-mirror-black-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1412
+    },
+    {
+      "id": "print-mirror-black-cicada",
+      "source": "07_拓墨轩/05_拓印成果/铜镜_墨_蝉翼拓_v01.png",
+      "file": "assets/print-mirror-black-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1420
+    },
+    {
+      "id": "print-mirror-vermilion-dab",
+      "source": "07_拓墨轩/05_拓印成果/铜镜_朱_扑拓_v01.png",
+      "file": "assets/print-mirror-vermilion-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1684
+    },
+    {
+      "id": "print-mirror-vermilion-rub",
+      "source": "07_拓墨轩/05_拓印成果/铜镜_朱_擦拓_v01.png",
+      "file": "assets/print-mirror-vermilion-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1428
+    },
+    {
+      "id": "print-mirror-vermilion-cicada",
+      "source": "07_拓墨轩/05_拓印成果/铜镜_朱_蝉翼拓_v01.png",
+      "file": "assets/print-mirror-vermilion-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1418
+    },
+    {
+      "id": "print-mirror-indigo-dab",
+      "source": "07_拓墨轩/05_拓印成果/铜镜_蓝_扑拓_v01.png",
+      "file": "assets/print-mirror-indigo-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1662
+    },
+    {
+      "id": "print-mirror-indigo-rub",
+      "source": "07_拓墨轩/05_拓印成果/铜镜_蓝_擦拓_v01.png",
+      "file": "assets/print-mirror-indigo-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1412
+    },
+    {
+      "id": "print-mirror-indigo-cicada",
+      "source": "07_拓墨轩/05_拓印成果/铜镜_蓝_蝉翼拓_v01.png",
+      "file": "assets/print-mirror-indigo-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1428
+    },
+    {
+      "id": "mask-print-brick",
+      "source": "07_拓墨轩/03_拓版与墨色/纹样遮罩_砖雕_v01.png",
+      "file": "assets/mask-print-brick.webp",
+      "contentVersion": "handoff-current",
+      "width": 158,
+      "height": 142,
+      "bytes": 382
+    },
+    {
+      "id": "plate-brick",
+      "source": "07_拓墨轩/03_拓版与墨色/拓版_砖雕_v01.png",
+      "file": "assets/plate-brick.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 708
+    },
+    {
+      "id": "print-brick-black-dab",
+      "source": "07_拓墨轩/05_拓印成果/砖雕_墨_扑拓_v01.png",
+      "file": "assets/print-brick-black-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1324
+    },
+    {
+      "id": "print-brick-black-rub",
+      "source": "07_拓墨轩/05_拓印成果/砖雕_墨_擦拓_v01.png",
+      "file": "assets/print-brick-black-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1108
+    },
+    {
+      "id": "print-brick-black-cicada",
+      "source": "07_拓墨轩/05_拓印成果/砖雕_墨_蝉翼拓_v01.png",
+      "file": "assets/print-brick-black-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1096
+    },
+    {
+      "id": "print-brick-vermilion-dab",
+      "source": "07_拓墨轩/05_拓印成果/砖雕_朱_扑拓_v01.png",
+      "file": "assets/print-brick-vermilion-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1332
+    },
+    {
+      "id": "print-brick-vermilion-rub",
+      "source": "07_拓墨轩/05_拓印成果/砖雕_朱_擦拓_v01.png",
+      "file": "assets/print-brick-vermilion-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1106
+    },
+    {
+      "id": "print-brick-vermilion-cicada",
+      "source": "07_拓墨轩/05_拓印成果/砖雕_朱_蝉翼拓_v01.png",
+      "file": "assets/print-brick-vermilion-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1112
+    },
+    {
+      "id": "print-brick-indigo-dab",
+      "source": "07_拓墨轩/05_拓印成果/砖雕_蓝_扑拓_v01.png",
+      "file": "assets/print-brick-indigo-dab.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1330
+    },
+    {
+      "id": "print-brick-indigo-rub",
+      "source": "07_拓墨轩/05_拓印成果/砖雕_蓝_擦拓_v01.png",
+      "file": "assets/print-brick-indigo-rub.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1096
+    },
+    {
+      "id": "print-brick-indigo-cicada",
+      "source": "07_拓墨轩/05_拓印成果/砖雕_蓝_蝉翼拓_v01.png",
+      "file": "assets/print-brick-indigo-cicada.webp",
+      "contentVersion": "handoff-current",
+      "width": 222,
+      "height": 176,
+      "bytes": 1098
+    },
+    {
+      "id": "exploration-ex01",
+      "source": "05_周边探索/02_地点近景/BG07_街角纸铺_近景_960x540_v01.png",
+      "file": "assets/exploration-ex01.webp",
+      "contentVersion": "handoff-current",
+      "width": 960,
+      "height": 540,
+      "bytes": 850156
+    },
+    {
+      "id": "exploration-object-ex01",
+      "source": "05_周边探索/03_观察物件/SC14_纸与拓包_v01.png",
+      "file": "assets/exploration-object-ex01.webp",
+      "contentVersion": "handoff-current",
+      "width": 184,
+      "height": 164,
+      "bytes": 28686
+    },
+    {
+      "id": "exploration-ex02",
+      "source": "05_周边探索/02_地点近景/BG07_日用百货_近景_960x540_v01.png",
+      "file": "assets/exploration-ex02.webp",
+      "contentVersion": "handoff-current",
+      "width": 960,
+      "height": 540,
+      "bytes": 896330
+    },
+    {
+      "id": "exploration-object-ex02",
+      "source": "05_周边探索/03_观察物件/SC14_麻绳与铁钉_v01.png",
+      "file": "assets/exploration-object-ex02.webp",
+      "contentVersion": "handoff-current",
+      "width": 184,
+      "height": 164,
+      "bytes": 31818
+    },
+    {
+      "id": "exploration-ex03",
+      "source": "05_周边探索/02_地点近景/BG07_河边老树_近景_960x540_v01.png",
+      "file": "assets/exploration-ex03.webp",
+      "contentVersion": "handoff-current",
+      "width": 960,
+      "height": 540,
+      "bytes": 923380
+    },
+    {
+      "id": "exploration-object-ex03",
+      "source": "05_周边探索/03_观察物件/SC14_树下落叶_v01.png",
+      "file": "assets/exploration-object-ex03.webp",
+      "contentVersion": "handoff-current",
+      "width": 184,
+      "height": 164,
+      "bytes": 31528
+    },
+    {
+      "id": "exploration-ex04",
+      "source": "05_周边探索/02_地点近景/BG07_旧戏台遗址_近景_960x540_v01.png",
+      "file": "assets/exploration-ex04.webp",
+      "contentVersion": "handoff-current",
+      "width": 960,
+      "height": 540,
+      "bytes": 907004
+    },
+    {
+      "id": "exploration-object-ex04",
+      "source": "05_周边探索/03_观察物件/SC14_修台草图_v01.png",
+      "file": "assets/exploration-object-ex04.webp",
+      "contentVersion": "handoff-current",
+      "width": 184,
+      "height": 164,
+      "bytes": 36684
+    },
+    {
+      "id": "tool-0",
+      "source": "06_昌南陶舍/02_操作台与电窑/拉坯转盘_v01.png",
+      "file": "assets/tool-0.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 112,
+      "bytes": 15242
+    },
+    {
+      "id": "tool-1",
+      "source": "06_昌南陶舍/02_操作台与电窑/泥板与擀棒_v01.png",
+      "file": "assets/tool-1.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 112,
+      "bytes": 11134
+    },
+    {
+      "id": "tool-2",
+      "source": "06_昌南陶舍/02_操作台与电窑/陶泥_v01.png",
+      "file": "assets/tool-2.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 112,
+      "bytes": 13054
+    },
+    {
+      "id": "tool-3",
+      "source": "06_昌南陶舍/02_操作台与电窑/模印陶模_v01.png",
+      "file": "assets/tool-3.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 112,
+      "bytes": 14244
+    },
+    {
+      "id": "tool-4",
+      "source": "06_昌南陶舍/02_操作台与电窑/利坯修刀_v01.png",
+      "file": "assets/tool-4.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 112,
+      "bytes": 7604
+    },
+    {
+      "id": "tool-5",
+      "source": "06_昌南陶舍/02_操作台与电窑/画坯笔_v01.png",
+      "file": "assets/tool-5.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 112,
+      "bytes": 5504
+    },
+    {
+      "id": "tool-6",
+      "source": "06_昌南陶舍/02_操作台与电窑/施釉刷_v01.png",
+      "file": "assets/tool-6.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 112,
+      "bytes": 11296
+    },
+    {
+      "id": "tool-7",
+      "source": "06_昌南陶舍/02_操作台与电窑/釉碗_v01.png",
+      "file": "assets/tool-7.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 112,
+      "bytes": 16936
+    },
+    {
+      "id": "tool-8",
+      "source": "06_昌南陶舍/02_操作台与电窑/耐火匣钵_v01.png",
+      "file": "assets/tool-8.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 112,
+      "bytes": 13388
+    },
+    {
+      "id": "tool-9",
+      "source": "06_昌南陶舍/02_操作台与电窑/木作操作台_v01.png",
+      "file": "assets/tool-9.webp",
+      "contentVersion": "handoff-current",
+      "width": 480,
+      "height": 127,
+      "bytes": 310
+    },
+    {
+      "id": "tool-10",
+      "source": "06_昌南陶舍/02_操作台与电窑/现代电窑_待机_v01.png",
+      "file": "assets/tool-10.webp",
+      "contentVersion": "handoff-current",
+      "width": 212,
+      "height": 184,
+      "bytes": 374
+    },
+    {
+      "id": "tool-11",
+      "source": "06_昌南陶舍/02_操作台与电窑/现代电窑_开门_v01.png",
+      "file": "assets/tool-11.webp",
+      "contentVersion": "handoff-current",
+      "width": 212,
+      "height": 184,
+      "bytes": 472
+    },
+    {
+      "id": "tool-12",
+      "source": "06_昌南陶舍/02_操作台与电窑/现代电窑_升温_v01.png",
+      "file": "assets/tool-12.webp",
+      "contentVersion": "handoff-current",
+      "width": 212,
+      "height": 184,
+      "bytes": 384
+    },
+    {
+      "id": "tool-13",
+      "source": "06_昌南陶舍/02_操作台与电窑/现代电窑_烧成_v01.png",
+      "file": "assets/tool-13.webp",
+      "contentVersion": "handoff-current",
+      "width": 212,
+      "height": 184,
+      "bytes": 376
+    },
+    {
+      "id": "tool-14",
+      "source": "06_昌南陶舍/02_操作台与电窑/捏塑手势_v01.png",
+      "file": "assets/tool-14.webp",
+      "contentVersion": "handoff-current",
+      "width": 128,
+      "height": 112,
+      "bytes": 486
+    }
+  ]
+}

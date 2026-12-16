@@ -1,0 +1,47 @@
+{
+  "version": "0.4.0",
+  "baseline": "..\\交付成果\\20261128_v0.3.1_按钮勾号修复\\拾趣小园_v0.3.1_源码与开发说明.zip",
+  "files": [
+    {
+      "path": "src/domain.ts",
+      "unchanged": true,
+      "sha256": "0a13902dab6d5a17c4adf52f185e47446c5d633f98a438ea2477b394ab627909"
+    },
+    {
+      "path": "src/types.ts",
+      "unchanged": true,
+      "sha256": "9d642703bd9f3b8659bd3e56ce0f6dd9d0f9de956c0cd5f2e4f8f1b55634924a"
+    },
+    {
+      "path": "src/storage.ts",
+      "unchanged": true,
+      "sha256": "7a9672fc854862f7b956e540bf1c74a3c92a0c16bfe99c912cc76514468e2a84"
+    },
+    {
+      "path": "src/activity.ts",
+      "unchanged": true,
+      "sha256": "8d54427cc179038ade886ee2321324e543ea41dc06e4ede7140825597ab6e33a"
+    },
+    {
+      "path": "src/cloud/account.ts",
+      "unchanged": true,
+      "sha256": "3b9bf63e64e12256bed6eb1a29b707601fa44308d4c761ac619f61c0e7021f02"
+    },
+    {
+      "path": "src/cloud/cloudbase.ts",
+      "unchanged": true,
+      "sha256": "c028cd5c362da4a18fac23f3d163fce3e9a3ae21ea8f923f3ed4992d67b22dc5"
+    },
+    {
+      "path": "src/cloud/sync.ts",
+      "unchanged": true,
+      "sha256": "bed00f526689270ccd998e7dac129421b38b2dd8eca0bb7ad42bffe95fce311a"
+    },
+    {
+      "path": "src/cloud/types.ts",
+      "unchanged": true,
+      "sha256": "74b3a9af9deda59c7a15ccaf0c233aa7ece7724956ff2beba37197742e7f2031"
+    }
+  ],
+  "scope": "Byte comparison of save schema, domain/rewards, activity boundaries, IndexedDB and complete account/cloud modules. No migration or live player writes."
+}

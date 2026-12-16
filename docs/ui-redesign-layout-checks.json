@@ -1,0 +1,1964 @@
+{
+  "date": "2026-11-28",
+  "mode": "layouts",
+  "scope": "Real main.ts entry and UI handlers, actual Phaser/IndexedDB/reducer; isolated guest contexts; config disabled; zero live authentication or cloud writes",
+  "results": [
+    "1366x768: actual advanced HUD, map→recorded clue→home, all three theme checks, two programs, viewing and practice stages",
+    "1366x768: actual main auto-restores pending-ceramic",
+    "1366x768: actual main auto-restores pending-print",
+    "1366x768: actual main auto-restores settlement",
+    "844x390: actual advanced HUD, map→recorded clue→home, all three theme checks, two programs, viewing and practice stages",
+    "844x390: actual main auto-restores pending-ceramic",
+    "844x390: actual main auto-restores pending-print",
+    "844x390: actual main auto-restores settlement",
+    "667x375: actual advanced HUD, map→recorded clue→home, all three theme checks, two programs, viewing and practice stages",
+    "667x375: actual main auto-restores pending-ceramic",
+    "667x375: actual main auto-restores pending-print",
+    "667x375: actual main auto-restores settlement",
+    "390x844: actual advanced HUD, map→recorded clue→home, all three theme checks, two programs, viewing and practice stages",
+    "390x844: actual main auto-restores pending-ceramic",
+    "390x844: actual main auto-restores pending-print",
+    "390x844: actual main auto-restores settlement"
+  ],
+  "layoutChecks": [
+    {
+      "label": "1366x768-advanced-garden",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 36
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 1366,
+        "h": 768
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-workshop-hud",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 36
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-recorded-map",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": 5,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-recorded-ruins",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-open-陶作雅集",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-open-拓印小展",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-open-小园听戏",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-programs",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-watch",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-practice-ready",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-practice-playing",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-pending-ceramic",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-pending-print",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-settlement",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-advanced-garden",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 32,
+            "h": 32
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 844,
+        "h": 390
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "844x390-workshop-hud",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 32,
+            "h": 32
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "844x390-recorded-map",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": 5,
+      "modalScroll": null
+    },
+    {
+      "label": "844x390-recorded-ruins",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [
+        {
+          "name": "回到街区",
+          "kind": "outside viewport",
+          "box": {
+            "x": 526.421875,
+            "y": 355.4986877441406,
+            "w": 272.265625,
+            "h": 44
+          }
+        },
+        {
+          "name": "回到街区",
+          "kind": "center occluded",
+          "by": "art-inspect-panel art-paper"
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-open-陶作雅集",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-open-拓印小展",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [
+        {
+          "name": "挂上招牌，开门迎客",
+          "kind": "outside viewport",
+          "box": {
+            "x": 406.59375,
+            "y": 376.1418151855469,
+            "w": 406.40625,
+            "h": 41.6875
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 48
+    },
+    {
+      "label": "844x390-open-小园听戏",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [
+        {
+          "name": "挂上招牌，开门迎客",
+          "kind": "outside viewport",
+          "box": {
+            "x": 406.59375,
+            "y": 421.10992431640625,
+            "w": 406.40625,
+            "h": 41.6875
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 93
+    },
+    {
+      "label": "844x390-programs",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-watch",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-practice-ready",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-practice-playing",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-pending-ceramic",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [
+        {
+          "name": "放弃这件作品",
+          "kind": "target below 40px",
+          "box": {
+            "w": 272.265625,
+            "h": 32
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-pending-print",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [
+        {
+          "name": "放弃这件作品",
+          "kind": "target below 40px",
+          "box": {
+            "w": 272.265625,
+            "h": 32
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-settlement",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-advanced-garden",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 32,
+            "h": 32
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 667,
+        "h": 375
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "667x375-workshop-hud",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 32,
+            "h": 32
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "667x375-recorded-map",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": 5,
+      "modalScroll": null
+    },
+    {
+      "label": "667x375-recorded-ruins",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [
+        {
+          "name": "回到街区",
+          "kind": "outside viewport",
+          "box": {
+            "x": 420.21875,
+            "y": 368.6690979003906,
+            "w": 206.78125,
+            "h": 44
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-open-陶作雅集",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [
+        {
+          "name": "小园听戏选一段排练过的节目，一起看看动作示意。可以开门",
+          "kind": "outside viewport",
+          "box": {
+            "x": 31,
+            "y": 287.6847839355469,
+            "w": 265.9375,
+            "h": 93.5625
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 30
+    },
+    {
+      "label": "667x375-open-拓印小展",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [
+        {
+          "name": "小园听戏选一段排练过的节目，一起看看动作示意。可以开门",
+          "kind": "outside viewport",
+          "box": {
+            "x": 31,
+            "y": 287.6739501953125,
+            "w": 265.9375,
+            "h": 93.5625
+          }
+        },
+        {
+          "name": "挂上招牌，开门迎客",
+          "kind": "outside viewport",
+          "box": {
+            "x": 326.9375,
+            "y": 372.2208251953125,
+            "w": 309.0625,
+            "h": 41.6875
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 63
+    },
+    {
+      "label": "667x375-open-小园听戏",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [
+        {
+          "name": "小园听戏选一段排练过的节目，一起看看动作示意。可以开门",
+          "kind": "outside viewport",
+          "box": {
+            "x": 31,
+            "y": 289.3779296875,
+            "w": 265.9375,
+            "h": 93.5625
+          }
+        },
+        {
+          "name": "挂上招牌，开门迎客",
+          "kind": "outside viewport",
+          "box": {
+            "x": 326.9375,
+            "y": 418.9248046875,
+            "w": 309.0625,
+            "h": 41.6875
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 108
+    },
+    {
+      "label": "667x375-programs",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-watch",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-practice-ready",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-practice-playing",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-pending-ceramic",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [
+        {
+          "name": "放弃这件作品",
+          "kind": "target below 40px",
+          "box": {
+            "w": 206.78125,
+            "h": 32
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-pending-print",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [
+        {
+          "name": "放弃这件作品",
+          "kind": "target below 40px",
+          "box": {
+            "w": 206.78125,
+            "h": 32
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-settlement",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-advanced-garden",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [
+        {
+          "name": "拓墨轩，进入工坊",
+          "kind": "center occluded",
+          "by": "garden-hud-panel art-paper"
+        },
+        {
+          "name": "镜头回到中心",
+          "kind": "center occluded",
+          "by": "landscape-hint-actions"
+        },
+        {
+          "name": "缩小镜头",
+          "kind": "center occluded",
+          "by": "landscape-hint-actions"
+        },
+        {
+          "name": "放大镜头",
+          "kind": "center occluded",
+          "by": "landscape-hint-actions"
+        },
+        {
+          "name": "全屏游玩",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 44
+          }
+        },
+        {
+          "name": "设置与存档",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 44
+          }
+        },
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 36
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-workshop-hud",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [
+        {
+          "name": "拓墨轩，进入工坊",
+          "kind": "center occluded",
+          "by": "garden-hud-panel art-paper"
+        },
+        {
+          "name": "镜头回到中心",
+          "kind": "center occluded",
+          "by": "landscape-hint-actions"
+        },
+        {
+          "name": "缩小镜头",
+          "kind": "center occluded",
+          "by": "landscape-hint-actions"
+        },
+        {
+          "name": "放大镜头",
+          "kind": "center occluded",
+          "by": "landscape-hint-actions"
+        },
+        {
+          "name": "全屏游玩",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 44
+          }
+        },
+        {
+          "name": "设置与存档",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 44
+          }
+        },
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 36
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-recorded-map",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [
+        {
+          "name": "全屏游玩",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 44
+          }
+        },
+        {
+          "name": "设置与存档",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 44
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": 5,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-recorded-ruins",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-open-陶作雅集",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [
+        {
+          "name": "挂上招牌，开门迎客",
+          "kind": "outside viewport",
+          "box": {
+            "x": 38,
+            "y": 833.0765991210938,
+            "w": 314,
+            "h": 48.796875
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 73
+    },
+    {
+      "label": "390x844-open-拓印小展",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [
+        {
+          "name": "挂上招牌，开门迎客",
+          "kind": "outside viewport",
+          "box": {
+            "x": 38,
+            "y": 930.1446533203125,
+            "w": 314,
+            "h": 48.796875
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 168
+    },
+    {
+      "label": "390x844-open-小园听戏",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [
+        {
+          "name": "挂上招牌，开门迎客",
+          "kind": "outside viewport",
+          "box": {
+            "x": 38,
+            "y": 987.2540893554688,
+            "w": 314,
+            "h": 48.79693603515625
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 227
+    },
+    {
+      "label": "390x844-programs",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-watch",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-practice-ready",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-practice-playing",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-pending-ceramic",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-pending-print",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-settlement",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    }
+  ],
+  "errors": [],
+  "unexpectedNetwork": [],
+  "failures": [
+    {
+      "label": "1366x768-advanced-garden",
+      "layout": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "controlIssues": [
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 36
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": {
+          "x": 0,
+          "y": 0,
+          "w": 1366,
+          "h": 768
+        },
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "1366x768-workshop-hud",
+      "layout": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "controlIssues": [
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 36
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "844x390-advanced-garden",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "controlIssues": [
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 32,
+              "h": 32
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": {
+          "x": 0,
+          "y": 0,
+          "w": 844,
+          "h": 390
+        },
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "844x390-workshop-hud",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "controlIssues": [
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 32,
+              "h": 32
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "844x390-recorded-ruins",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "controlIssues": [
+          {
+            "name": "回到街区",
+            "kind": "outside viewport",
+            "box": {
+              "x": 526.421875,
+              "y": 355.4986877441406,
+              "w": 272.265625,
+              "h": 44
+            }
+          },
+          {
+            "name": "回到街区",
+            "kind": "center occluded",
+            "by": "art-inspect-panel art-paper"
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 0
+      }
+    },
+    {
+      "label": "844x390-open-拓印小展",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "controlIssues": [
+          {
+            "name": "挂上招牌，开门迎客",
+            "kind": "outside viewport",
+            "box": {
+              "x": 406.59375,
+              "y": 376.1418151855469,
+              "w": 406.40625,
+              "h": 41.6875
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 48
+      }
+    },
+    {
+      "label": "844x390-open-小园听戏",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "controlIssues": [
+          {
+            "name": "挂上招牌，开门迎客",
+            "kind": "outside viewport",
+            "box": {
+              "x": 406.59375,
+              "y": 421.10992431640625,
+              "w": 406.40625,
+              "h": 41.6875
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 93
+      }
+    },
+    {
+      "label": "844x390-pending-ceramic",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "controlIssues": [
+          {
+            "name": "放弃这件作品",
+            "kind": "target below 40px",
+            "box": {
+              "w": 272.265625,
+              "h": 32
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 0
+      }
+    },
+    {
+      "label": "844x390-pending-print",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "controlIssues": [
+          {
+            "name": "放弃这件作品",
+            "kind": "target below 40px",
+            "box": {
+              "w": 272.265625,
+              "h": 32
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 0
+      }
+    },
+    {
+      "label": "667x375-advanced-garden",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "controlIssues": [
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 32,
+              "h": 32
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": {
+          "x": 0,
+          "y": 0,
+          "w": 667,
+          "h": 375
+        },
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "667x375-workshop-hud",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "controlIssues": [
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 32,
+              "h": 32
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "667x375-recorded-ruins",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "controlIssues": [
+          {
+            "name": "回到街区",
+            "kind": "outside viewport",
+            "box": {
+              "x": 420.21875,
+              "y": 368.6690979003906,
+              "w": 206.78125,
+              "h": 44
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 0
+      }
+    },
+    {
+      "label": "667x375-open-陶作雅集",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "controlIssues": [
+          {
+            "name": "小园听戏选一段排练过的节目，一起看看动作示意。可以开门",
+            "kind": "outside viewport",
+            "box": {
+              "x": 31,
+              "y": 287.6847839355469,
+              "w": 265.9375,
+              "h": 93.5625
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 30
+      }
+    },
+    {
+      "label": "667x375-open-拓印小展",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "controlIssues": [
+          {
+            "name": "小园听戏选一段排练过的节目，一起看看动作示意。可以开门",
+            "kind": "outside viewport",
+            "box": {
+              "x": 31,
+              "y": 287.6739501953125,
+              "w": 265.9375,
+              "h": 93.5625
+            }
+          },
+          {
+            "name": "挂上招牌，开门迎客",
+            "kind": "outside viewport",
+            "box": {
+              "x": 326.9375,
+              "y": 372.2208251953125,
+              "w": 309.0625,
+              "h": 41.6875
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 63
+      }
+    },
+    {
+      "label": "667x375-open-小园听戏",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "controlIssues": [
+          {
+            "name": "小园听戏选一段排练过的节目，一起看看动作示意。可以开门",
+            "kind": "outside viewport",
+            "box": {
+              "x": 31,
+              "y": 289.3779296875,
+              "w": 265.9375,
+              "h": 93.5625
+            }
+          },
+          {
+            "name": "挂上招牌，开门迎客",
+            "kind": "outside viewport",
+            "box": {
+              "x": 326.9375,
+              "y": 418.9248046875,
+              "w": 309.0625,
+              "h": 41.6875
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 108
+      }
+    },
+    {
+      "label": "667x375-pending-ceramic",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "controlIssues": [
+          {
+            "name": "放弃这件作品",
+            "kind": "target below 40px",
+            "box": {
+              "w": 206.78125,
+              "h": 32
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 0
+      }
+    },
+    {
+      "label": "667x375-pending-print",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "controlIssues": [
+          {
+            "name": "放弃这件作品",
+            "kind": "target below 40px",
+            "box": {
+              "w": 206.78125,
+              "h": 32
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 0
+      }
+    },
+    {
+      "label": "390x844-advanced-garden",
+      "layout": {
+        "viewport": [
+          390,
+          844
+        ],
+        "controlIssues": [
+          {
+            "name": "拓墨轩，进入工坊",
+            "kind": "center occluded",
+            "by": "garden-hud-panel art-paper"
+          },
+          {
+            "name": "镜头回到中心",
+            "kind": "center occluded",
+            "by": "landscape-hint-actions"
+          },
+          {
+            "name": "缩小镜头",
+            "kind": "center occluded",
+            "by": "landscape-hint-actions"
+          },
+          {
+            "name": "放大镜头",
+            "kind": "center occluded",
+            "by": "landscape-hint-actions"
+          },
+          {
+            "name": "全屏游玩",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 44
+            }
+          },
+          {
+            "name": "设置与存档",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 44
+            }
+          },
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 36
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 844
+        },
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "390x844-workshop-hud",
+      "layout": {
+        "viewport": [
+          390,
+          844
+        ],
+        "controlIssues": [
+          {
+            "name": "拓墨轩，进入工坊",
+            "kind": "center occluded",
+            "by": "garden-hud-panel art-paper"
+          },
+          {
+            "name": "镜头回到中心",
+            "kind": "center occluded",
+            "by": "landscape-hint-actions"
+          },
+          {
+            "name": "缩小镜头",
+            "kind": "center occluded",
+            "by": "landscape-hint-actions"
+          },
+          {
+            "name": "放大镜头",
+            "kind": "center occluded",
+            "by": "landscape-hint-actions"
+          },
+          {
+            "name": "全屏游玩",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 44
+            }
+          },
+          {
+            "name": "设置与存档",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 44
+            }
+          },
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 36
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "390x844-recorded-map",
+      "layout": {
+        "viewport": [
+          390,
+          844
+        ],
+        "controlIssues": [
+          {
+            "name": "全屏游玩",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 44
+            }
+          },
+          {
+            "name": "设置与存档",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 44
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": 5,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "390x844-open-陶作雅集",
+      "layout": {
+        "viewport": [
+          390,
+          844
+        ],
+        "controlIssues": [
+          {
+            "name": "挂上招牌，开门迎客",
+            "kind": "outside viewport",
+            "box": {
+              "x": 38,
+              "y": 833.0765991210938,
+              "w": 314,
+              "h": 48.796875
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 73
+      }
+    },
+    {
+      "label": "390x844-open-拓印小展",
+      "layout": {
+        "viewport": [
+          390,
+          844
+        ],
+        "controlIssues": [
+          {
+            "name": "挂上招牌，开门迎客",
+            "kind": "outside viewport",
+            "box": {
+              "x": 38,
+              "y": 930.1446533203125,
+              "w": 314,
+              "h": 48.796875
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 168
+      }
+    },
+    {
+      "label": "390x844-open-小园听戏",
+      "layout": {
+        "viewport": [
+          390,
+          844
+        ],
+        "controlIssues": [
+          {
+            "name": "挂上招牌，开门迎客",
+            "kind": "outside viewport",
+            "box": {
+              "x": 38,
+              "y": 987.2540893554688,
+              "w": 314,
+              "h": 48.79693603515625
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": 227
+      }
+    }
+  ]
+}

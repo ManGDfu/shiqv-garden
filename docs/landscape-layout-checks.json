@@ -1,0 +1,361 @@
+{
+  "checkedAt": "2026-11-25T06:08:14.854Z",
+  "passed": true,
+  "scope": "CSS layout only; parent owner separately checks Phaser canvas resize and fullscreen behavior.",
+  "results": [
+    {
+      "phase": "landscape-title",
+      "viewport": "844x390",
+      "bodyWidth": 844,
+      "menu": [
+        {
+          "text": "开始游戏",
+          "top": 119,
+          "bottom": 163,
+          "height": 44
+        },
+        {
+          "text": "设置与存档",
+          "top": 171,
+          "bottom": 215,
+          "height": 44
+        },
+        {
+          "text": "关于小园",
+          "top": 223,
+          "bottom": 267,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "phase": "garden",
+      "viewport": "844x390",
+      "bodyWidth": 844,
+      "bodyHeight": 390,
+      "layout": "grid",
+      "sidebar": {
+        "x": 0,
+        "y": 46,
+        "width": 226,
+        "height": 294,
+        "right": 226,
+        "bottom": 340
+      },
+      "sidebarScrollable": true,
+      "stage": {
+        "x": 226,
+        "y": 46,
+        "width": 618,
+        "height": 294,
+        "right": 844,
+        "bottom": 340
+      },
+      "canvas": {
+        "x": 226,
+        "y": 46,
+        "width": 618,
+        "height": 294,
+        "right": 844,
+        "bottom": 340
+      },
+      "nav": {
+        "x": 0,
+        "y": 340,
+        "width": 844,
+        "height": 50,
+        "right": 844,
+        "bottom": 390
+      },
+      "navHeights": [
+        44,
+        44,
+        44,
+        44,
+        44
+      ],
+      "cameraHeights": [
+        44,
+        44,
+        44
+      ]
+    },
+    {
+      "phase": "garden",
+      "viewport": "667x375",
+      "bodyWidth": 667,
+      "bodyHeight": 375,
+      "layout": "grid",
+      "sidebar": {
+        "x": 0,
+        "y": 46,
+        "width": 180.078125,
+        "height": 279,
+        "right": 180.078125,
+        "bottom": 325
+      },
+      "sidebarScrollable": true,
+      "stage": {
+        "x": 180.078125,
+        "y": 46,
+        "width": 486.921875,
+        "height": 279,
+        "right": 667,
+        "bottom": 325
+      },
+      "canvas": {
+        "x": 180.078125,
+        "y": 46,
+        "width": 486,
+        "height": 279,
+        "right": 666.078125,
+        "bottom": 325
+      },
+      "nav": {
+        "x": 0,
+        "y": 325,
+        "width": 667,
+        "height": 50,
+        "right": 667,
+        "bottom": 375
+      },
+      "navHeights": [
+        44,
+        44,
+        44,
+        44,
+        44
+      ],
+      "cameraHeights": [
+        44,
+        44,
+        44
+      ]
+    },
+    {
+      "phase": "garden",
+      "viewport": "740x360",
+      "bodyWidth": 740,
+      "bodyHeight": 360,
+      "layout": "grid",
+      "sidebar": {
+        "x": 0,
+        "y": 46,
+        "width": 199.796875,
+        "height": 264,
+        "right": 199.796875,
+        "bottom": 310
+      },
+      "sidebarScrollable": true,
+      "stage": {
+        "x": 199.796875,
+        "y": 46,
+        "width": 540.203125,
+        "height": 264,
+        "right": 740,
+        "bottom": 310
+      },
+      "canvas": {
+        "x": 199.796875,
+        "y": 46,
+        "width": 540,
+        "height": 264,
+        "right": 739.796875,
+        "bottom": 310
+      },
+      "nav": {
+        "x": 0,
+        "y": 310,
+        "width": 740,
+        "height": 50,
+        "right": 740,
+        "bottom": 360
+      },
+      "navHeights": [
+        44,
+        44,
+        44,
+        44,
+        44
+      ],
+      "cameraHeights": [
+        44,
+        44,
+        44
+      ]
+    },
+    {
+      "phase": "garden",
+      "viewport": "568x320",
+      "bodyWidth": 568,
+      "bodyHeight": 320,
+      "layout": "grid",
+      "sidebar": {
+        "x": 0,
+        "y": 46,
+        "width": 180,
+        "height": 224,
+        "right": 180,
+        "bottom": 270
+      },
+      "sidebarScrollable": true,
+      "stage": {
+        "x": 180,
+        "y": 46,
+        "width": 388,
+        "height": 224,
+        "right": 568,
+        "bottom": 270
+      },
+      "canvas": {
+        "x": 180,
+        "y": 46,
+        "width": 388,
+        "height": 224,
+        "right": 568,
+        "bottom": 270
+      },
+      "nav": {
+        "x": 0,
+        "y": 270,
+        "width": 568,
+        "height": 50,
+        "right": 568,
+        "bottom": 320
+      },
+      "navHeights": [
+        44,
+        44,
+        44,
+        44,
+        44
+      ],
+      "cameraHeights": [
+        44,
+        44,
+        44
+      ]
+    },
+    {
+      "phase": "garden",
+      "viewport": "390x844",
+      "bodyWidth": 390,
+      "bodyHeight": 844,
+      "layout": "flex",
+      "sidebar": {
+        "x": 0,
+        "y": 454.671875,
+        "width": 390,
+        "height": 596.140625,
+        "right": 390,
+        "bottom": 1050.8125
+      },
+      "sidebarScrollable": false,
+      "stage": {
+        "x": 0,
+        "y": 58,
+        "width": 390,
+        "height": 396.671875,
+        "right": 390,
+        "bottom": 454.671875
+      },
+      "canvas": {
+        "x": 0,
+        "y": 58,
+        "width": 390,
+        "height": 394,
+        "right": 390,
+        "bottom": 452
+      },
+      "nav": {
+        "x": 0,
+        "y": 778,
+        "width": 390,
+        "height": 66,
+        "right": 390,
+        "bottom": 844
+      },
+      "navHeights": [
+        58.140625,
+        58.140625,
+        58.140625,
+        58.140625,
+        58.140625
+      ],
+      "cameraHeights": [
+        34,
+        34,
+        34
+      ]
+    },
+    {
+      "phase": "garden",
+      "viewport": "1366x900",
+      "bodyWidth": 1366,
+      "bodyHeight": 900,
+      "layout": "grid",
+      "sidebar": {
+        "x": 0,
+        "y": 70,
+        "width": 302,
+        "height": 758,
+        "right": 302,
+        "bottom": 828
+      },
+      "sidebarScrollable": true,
+      "stage": {
+        "x": 302,
+        "y": 70,
+        "width": 1064,
+        "height": 758,
+        "right": 1366,
+        "bottom": 828
+      },
+      "canvas": {
+        "x": 302,
+        "y": 70,
+        "width": 1064,
+        "height": 758,
+        "right": 1366,
+        "bottom": 828
+      },
+      "nav": {
+        "x": 0,
+        "y": 828,
+        "width": 1366,
+        "height": 72,
+        "right": 1366,
+        "bottom": 900
+      },
+      "navHeights": [
+        47.890625,
+        47.890625,
+        47.890625,
+        47.890625,
+        47.890625
+      ],
+      "cameraHeights": [
+        37,
+        37,
+        37
+      ]
+    },
+    {
+      "phase": "short-landscape-settings",
+      "viewport": "568x320",
+      "dialog": {
+        "x": 8,
+        "y": 6,
+        "width": 552,
+        "height": 308
+      },
+      "returnButton": {
+        "x": 26,
+        "y": 245.8125,
+        "width": 516,
+        "height": 48.34375
+      }
+    }
+  ],
+  "errors": []
+}

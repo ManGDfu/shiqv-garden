@@ -1,0 +1,22 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.log
+.DS_Store
+
+# Local configuration and credentials. Only a template may be shared.
+.env
+.env.*
+!.env.example
+.npmrc.local
+*.pem
+*.key
+
+# Player exports and temporary local files are not source code.
+*_存档_*.json
+*.local
+*.tmp
+
+# Browser test PNGs are temporary; submitted evidence uses compact WebP.
+docs/screenshots/*.png

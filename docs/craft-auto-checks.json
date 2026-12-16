@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-28",
+  "scope": "Isolated local component; no player accounts, cloud writes or publication",
+  "checks": [
+    "ceramic wheel/plain manual auto progression, real inputs and exactly-once completion",
+    "ceramic slab/plain manual auto progression, real inputs and exactly-once completion",
+    "ceramic pinch/branch manual auto progression, real inputs and exactly-once completion",
+    "ceramic mold/plain manual auto progression, real inputs and exactly-once completion",
+    "print dab manual diagonal reveal, auto progression and exactly-once completion",
+    "print rub manual diagonal reveal, auto progression and exactly-once completion",
+    "print cicada manual diagonal reveal, auto progression and exactly-once completion",
+    "ceramic wheel/plain assist auto progression, real inputs and exactly-once completion",
+    "ceramic slab/plain assist auto progression, real inputs and exactly-once completion",
+    "ceramic pinch/branch assist auto progression, real inputs and exactly-once completion",
+    "ceramic mold/plain assist auto progression, real inputs and exactly-once completion",
+    "print dab assist diagonal reveal, auto progression and exactly-once completion",
+    "print rub assist diagonal reveal, auto progression and exactly-once completion",
+    "print cicada assist diagonal reveal, auto progression and exactly-once completion",
+    "print dab manual diagonal reveal, auto progression and explicit failure retry",
+    "print cicada deep long-press ink manual diagonal reveal, auto progression and exactly-once completion",
+    "print dab manual diagonal reveal, auto progression and deferred submission guards/successful handoff",
+    "print dab manual diagonal reveal, auto progression and deferred submission guards/failure recovery and explicit retry",
+    "mask outside exclusion/idempotence, cancellation, hidden-tab pause and dispose during pending auto advance"
+  ],
+  "errors": [],
+  "externalRequests": []
+}

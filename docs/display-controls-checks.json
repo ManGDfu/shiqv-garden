@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-25",
+  "results": [
+    "Desktop user-click fullscreen enter and exit succeeds; no mobile hint",
+    "Portrait touch hint and dismiss work; rejected fullscreen has readable fallback, no unhandled promise",
+    {
+      "check": "Rotate during game to 667x375 retains 100 coins, two columns and working settings modal",
+      "layout": {
+        "sidebar": {
+          "x": 0,
+          "y": 46,
+          "w": 180.078125,
+          "h": 279
+        },
+        "scene": {
+          "x": 180.078125,
+          "y": 46,
+          "w": 486.921875,
+          "h": 279
+        },
+        "nav": {
+          "y": 325,
+          "h": 50
+        },
+        "overflow": false
+      }
+    }
+  ],
+  "errors": [],
+  "note": "Local dev product checks with Chrome, mobile UA and touch emulation; not physical WeChat or iOS verification."
+}

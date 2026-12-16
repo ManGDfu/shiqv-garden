@@ -1,0 +1,729 @@
+{
+  "date": "2026-11-28",
+  "mode": "entry",
+  "scope": "Real main.ts entry and UI handlers, actual Phaser/IndexedDB/reducer; isolated guest contexts; config disabled; zero live authentication or cloud writes",
+  "results": [
+    "1366x768: real title, role selection, three Zhou pages, handover 100 coins, full stage",
+    "844x390: real title, role selection, three Zhou pages, handover 100 coins, full stage",
+    "667x375: real title, role selection, three Zhou pages, handover 100 coins, full stage",
+    "390x844: real title, role selection, three Zhou pages, handover 100 coins, full stage"
+  ],
+  "layoutChecks": [
+    {
+      "label": "1366x768-title",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "1366x768-roles",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-handover-1",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-handover-2",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-handover-3",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-new-garden",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 36
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 1366,
+        "h": 768
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "844x390-title",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [
+        {
+          "name": "关于小园",
+          "kind": "target below 40px",
+          "box": {
+            "w": 267.359375,
+            "h": 30
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "844x390-roles",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-handover-1",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-handover-2",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-handover-3",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-new-garden",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 32,
+            "h": 32
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 844,
+        "h": 390
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "667x375-title",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [
+        {
+          "name": "关于小园",
+          "kind": "target below 40px",
+          "box": {
+            "w": 211.28125,
+            "h": 30
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "667x375-roles",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-handover-1",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-handover-2",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-handover-3",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-new-garden",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [
+        {
+          "name": "清扫院内杂草",
+          "kind": "center occluded",
+          "by": "garden-hud-panel art-paper"
+        },
+        {
+          "name": "清扫小径碎屑",
+          "kind": "center occluded",
+          "by": "garden-hud-panel art-paper"
+        },
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 32,
+            "h": 32
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 667,
+        "h": 375
+      },
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-title",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-roles",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-handover-1",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-handover-2",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-handover-3",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-new-garden",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [
+        {
+          "name": "清扫院内杂草",
+          "kind": "center occluded",
+          "by": "H2"
+        },
+        {
+          "name": "清扫小径碎屑",
+          "kind": "center occluded",
+          "by": "P"
+        },
+        {
+          "name": "镜头回到中心",
+          "kind": "center occluded",
+          "by": "landscape-hint-actions"
+        },
+        {
+          "name": "缩小镜头",
+          "kind": "center occluded",
+          "by": "landscape-hint-actions"
+        },
+        {
+          "name": "放大镜头",
+          "kind": "center occluded",
+          "by": "landscape-hint-actions"
+        },
+        {
+          "name": "全屏游玩",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 44
+          }
+        },
+        {
+          "name": "设置与存档",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 44
+          }
+        },
+        {
+          "name": "收起日程",
+          "kind": "target below 40px",
+          "box": {
+            "w": 36,
+            "h": 36
+          }
+        }
+      ],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "pinCount": null,
+      "modalScroll": null
+    }
+  ],
+  "errors": [],
+  "unexpectedNetwork": [],
+  "failures": [
+    {
+      "label": "1366x768-new-garden",
+      "layout": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "controlIssues": [
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 36
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": {
+          "x": 0,
+          "y": 0,
+          "w": 1366,
+          "h": 768
+        },
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "844x390-title",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "controlIssues": [
+          {
+            "name": "关于小园",
+            "kind": "target below 40px",
+            "box": {
+              "w": 267.359375,
+              "h": 30
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "844x390-new-garden",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "controlIssues": [
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 32,
+              "h": 32
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": {
+          "x": 0,
+          "y": 0,
+          "w": 844,
+          "h": 390
+        },
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "667x375-title",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "controlIssues": [
+          {
+            "name": "关于小园",
+            "kind": "target below 40px",
+            "box": {
+              "w": 211.28125,
+              "h": 30
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": null,
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "667x375-new-garden",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "controlIssues": [
+          {
+            "name": "清扫院内杂草",
+            "kind": "center occluded",
+            "by": "garden-hud-panel art-paper"
+          },
+          {
+            "name": "清扫小径碎屑",
+            "kind": "center occluded",
+            "by": "garden-hud-panel art-paper"
+          },
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 32,
+              "h": 32
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": {
+          "x": 0,
+          "y": 0,
+          "w": 667,
+          "h": 375
+        },
+        "pinCount": null,
+        "modalScroll": null
+      }
+    },
+    {
+      "label": "390x844-new-garden",
+      "layout": {
+        "viewport": [
+          390,
+          844
+        ],
+        "controlIssues": [
+          {
+            "name": "清扫院内杂草",
+            "kind": "center occluded",
+            "by": "H2"
+          },
+          {
+            "name": "清扫小径碎屑",
+            "kind": "center occluded",
+            "by": "P"
+          },
+          {
+            "name": "镜头回到中心",
+            "kind": "center occluded",
+            "by": "landscape-hint-actions"
+          },
+          {
+            "name": "缩小镜头",
+            "kind": "center occluded",
+            "by": "landscape-hint-actions"
+          },
+          {
+            "name": "放大镜头",
+            "kind": "center occluded",
+            "by": "landscape-hint-actions"
+          },
+          {
+            "name": "全屏游玩",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 44
+            }
+          },
+          {
+            "name": "设置与存档",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 44
+            }
+          },
+          {
+            "name": "收起日程",
+            "kind": "target below 40px",
+            "box": {
+              "w": 36,
+              "h": 36
+            }
+          }
+        ],
+        "overflow": {
+          "x": 0,
+          "y": 0
+        },
+        "scene": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 844
+        },
+        "pinCount": null,
+        "modalScroll": null
+      }
+    }
+  ]
+}

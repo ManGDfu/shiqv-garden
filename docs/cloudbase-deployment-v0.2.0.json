@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "status": "published_and_verified",
+  "publishedAt": "2026-11-26T15:27:14+08:00",
+  "url": "https://shiqu-garden-d7guc7twt4e78daf3-1525658281.tcloudbaseapp.com/",
+  "envId": "shiqu-garden-d7guc7twt4e78daf3",
+  "region": "ap-shanghai",
+  "method": "CloudBase CLI 3.9.4 static hosting upload, safe backup, remote verification, entry uploaded last",
+  "totalFiles": 271,
+  "successfulFiles": 271,
+  "failedFiles": 0,
+  "remoteVerified": true,
+  "backupPrefix": ".cloudbase-backup/1795677971518/",
+  "prunedRemoteFiles": false,
+  "buildEntry": "index-D5ZHMS5P.js",
+  "webArchiveSha256": "7CDF2C073D35F29101F5188D156159A820AC59B1FC8490003E5CFE1FECA9D2D3",
+  "onlineBrowserEvidence": "published-v0.2.0-checks.json",
+  "physicalPhoneTested": false,
+  "scope": "Real public HTTPS page, desktop and mobile viewport/touch emulation, CloudBase public config and anonymous RLS denial. Earlier authenticated live cloud sync tests are recorded separately.",
+  "oldModelScopeSiteRetained": true
+}

@@ -1,0 +1,340 @@
+{
+  "date": "2026-11-28",
+  "mode": "firing",
+  "base": "http://127.0.0.1:4181/",
+  "expectedVersion": "0.3.1",
+  "entryEvidence": [
+    {
+      "size": [
+        1366,
+        768
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.3.1",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-LxTLS_cM.js"
+      ]
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.3.1",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-LxTLS_cM.js"
+      ]
+    },
+    {
+      "size": [
+        667,
+        375
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.3.1",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-LxTLS_cM.js"
+      ]
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "url": "http://127.0.0.1:4181/",
+      "status": 200,
+      "gameVersion": "0.3.1",
+      "scripts": [
+        "http://127.0.0.1:4181/assets/index-LxTLS_cM.js"
+      ]
+    }
+  ],
+  "scope": "Real main.ts entry and UI handlers, actual Phaser/IndexedDB/reducer; isolated guest contexts; config disabled; zero live authentication or cloud writes. Portrait orientation onboarding is tested, then explicitly dismissed before gameplay checks; explicitly expanded workshop menus may cover a scene door only if the menu offers the same action.",
+  "results": [
+    "1366x768: actual pottery gestures, 3s firing, result and first-work save using actual main+Phaser+Store",
+    "844x390: actual pottery gestures, 3s firing, result and first-work save using actual main+Phaser+Store",
+    "667x375: actual pottery gestures, 3s firing, result and first-work save using actual main+Phaser+Store",
+    "390x844: actual pottery gestures, 3s firing, result and first-work save using actual main+Phaser+Store"
+  ],
+  "layoutChecks": [
+    {
+      "label": "1366x768-pottery-choices",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-pottery-forming",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-firing",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "1366x768-pottery-result",
+      "viewport": [
+        1366,
+        768
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-pottery-choices",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-pottery-forming",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "844x390-firing",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 32
+    },
+    {
+      "label": "844x390-pottery-result",
+      "viewport": [
+        844,
+        390
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-pottery-choices",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-pottery-forming",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-firing",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "667x375-pottery-result",
+      "viewport": [
+        667,
+        375
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390-portrait-onboarding",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": null
+    },
+    {
+      "label": "390x844-pottery-choices",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-pottery-forming",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-firing",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    },
+    {
+      "label": "390x844-pottery-result",
+      "viewport": [
+        390,
+        844
+      ],
+      "controlIssues": [],
+      "allowedOcclusions": [],
+      "overflow": {
+        "x": 0,
+        "y": 0
+      },
+      "scene": null,
+      "pinCount": null,
+      "modalScroll": 0
+    }
+  ],
+  "errors": [],
+  "unexpectedNetwork": [],
+  "failures": []
+}
