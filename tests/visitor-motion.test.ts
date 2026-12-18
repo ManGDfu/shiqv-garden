@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {activityVisitorMotion,idleVisitorMotion,sampleWalk} from '../src/visitor-motion';
+import {activityVisitorMotion,idleVisitorMotion,sampleWalk,spaceVisitors,type WalkPoint} from '../src/visitor-motion';
 import type {VisitorPlan} from '../src/types';
 
 const blocks=[
@@ -49,4 +49,32 @@ test('听戏主题来客先在戏台前驻足，再沿通道去工坊',()=>{
   const plan=plans[1],watch=activityVisitorMotion(plan,3300),experience=activityVisitorMotion(plan,6500);
   assert.equal(watch.state,'看戏');assert.equal(watch.moving,false);assert(watch.x<670&&watch.y>550);
   assert.equal(experience.state,'传拓体验');assert.equal(experience.moving,false);assert(experience.x>900&&experience.y<400);
+});
+
+test('两人迎面经过可短暂重叠，隐藏访客不触发避让',()=>{
+  const base=idleVisitorMotion('06',5000,0),offsets:WalkPoint[]=[];
+  for(let x=-40;x<=40;x++){
+    const people=[{...base,x:790+x,y:490},{...base,x:790-x,y:490},{...base,x:790,y:490,visible:false}];
+    assert.deepEqual(spaceVisitors(people,offsets,16),people);
+  }
+});
+
+test('人群平滑散开并回到原路线，不能挤进展台或南墙',()=>{
+  for(const spot of [{x:790,y:490},{x:674,y:450},{x:736,y:700}]){
+    const people=Array.from({length:6},()=>({...idleVisitorMotion('06',5000,0),...spot}));
+    const offsets:WalkPoint[]=[];
+    let prev=people;
+    for(let frame=0;frame<60;frame++){
+      const next=spaceVisitors(people,offsets,16);
+      next.forEach((p,i)=>{
+        clearPath(p);
+        assert(Math.hypot(p.x-prev[i].x,p.y-prev[i].y)<3);
+        assert(Math.hypot(p.x-spot.x,p.y-spot.y)<=17);
+      });
+      prev=next;
+    }
+    if(spot.x===790)assert.equal(new Set(prev.map(p=>p.x)).size,6);
+    for(let frame=0;frame<60;frame++)prev=spaceVisitors(people.slice(0,2),offsets,16);
+    for(const p of prev)assert(Math.hypot(p.x-spot.x,p.y-spot.y)<.01);
+  }
 });

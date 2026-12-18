@@ -4,7 +4,7 @@ import Phaser from 'phaser';
 import {A,displayPositions,gardenSpots,explorationSpots} from './assets';
 import type {GameSave} from './types';
 import {ACTIVITY_TIMELINE as TIMELINE} from './activity';
-import {reserveSpace,stroll,activityVisitorMotion,idleVisitorMotion,type VisitorMotion} from './visitor-motion';
+import {spaceVisitors,stroll,activityVisitorMotion,idleVisitorMotion,type VisitorMotion} from './visitor-motion';
 import {workAppearanceKey,renderWorkAppearance} from './work-appearance';
 import './scene-hotspots.css';
 
@@ -16,7 +16,7 @@ type SceneLayer={signature:string;objects:Phaser.GameObjects.GameObject[]};
 export class GardenScene extends Phaser.Scene {
   private opts:GardenOptions;private layers=new Map<string,SceneLayer>();private collecting?:SceneLayer;private background?:Phaser.GameObjects.Image;private people=new Map<string,Phaser.GameObjects.Sprite>();private performer?:Phaser.GameObjects.Sprite;private mode:Mode='garden';private dragging=false;private moved=0;private prev={x:0,y:0};private zoomBase=1;
   private hotspotLayer?:HTMLDivElement;private targets:MapTarget[]=[];private cameraKey='';private following:string|null=null;
-  private targetSignature='';private sceneMode:Mode|null=null;private idleIds:string[]=[];private bubbles=new Map<string,HTMLDivElement>();private ambientElapsed=0;private ready=false;
+  private targetSignature='';private sceneMode:Mode|null=null;private offsets:MapPoint[]=[];private idleIds:string[]=[];private bubbles=new Map<string,HTMLDivElement>();private ambientElapsed=0;private ready=false;
   private ambient:Array<{sprite:Phaser.GameObjects.Sprite;id:string;x:number;y:number;offset:number}>=[];
   constructor(opts:GardenOptions,private host?:HTMLElement){super('garden');this.opts=opts;}
   preload(){
@@ -177,7 +177,7 @@ export class GardenScene extends Phaser.Scene {
     const idle=Array.from({length:count},(_,i)=>pool[(i+salt)%pool.length]+':'+i);
     const peopleSignature=JSON.stringify([s.activeRun?.runId??'idle',planned,idle]);
     this.layer('people',peopleSignature,()=>{
-      this.cameras.main.stopFollow();this.people.clear();this.clearBubbles();this.idleIds=idle;
+      this.cameras.main.stopFollow();this.people.clear();this.clearBubbles();this.offsets=[];this.idleIds=idle;
       for(const id of [...planned,...idle])this.addPerson(id);
       if(this.following&&!this.followVisitor(this.following))this.following=null;
     });
@@ -215,10 +215,10 @@ export class GardenScene extends Phaser.Scene {
     if(this.mode==='street'){for(const actor of this.ambient){const time=(_time+actor.offset)%9000,p=time/4500,direction=p<1?1:-1,distance=(p<1?p:2-p)*22;actor.sprite.setPosition(actor.x+distance,actor.y+distance*.24).setDepth(actor.y+distance*.24);const cols=Math.round(actor.sprite.texture.source[0].width/A.sprites[actor.id].frameWidth),frame=(direction===1?2:1)*cols+2+Math.floor(_time/180)%6;if(actor.sprite.texture.has(String(frame)))actor.sprite.setFrame(frame);}return;}
     const run=this.opts.getState().activeRun,t=this.opts.getElapsed();
     if(this.performer)this.performer.setVisible(t>=TIMELINE.showStartMs&&t<TIMELINE.showEndMs).setFrame([0,1,2,1,0,1,3,2][Math.floor(Math.max(0,t-TIMELINE.showStartMs)/500)%8]);
-    const occupied:MapPoint[]=[];
-    if(run)for(const visitor of run.visitorPlan)this.movePerson(visitor.visitorId,reserveSpace(activityVisitorMotion(visitor,t),occupied),t);
     this.ambientElapsed=run?t:this.ambientElapsed+Math.min(delta,250);
-    this.idleIds.forEach((id,index)=>this.movePerson(id,reserveSpace(run?stroll(index,t,hash(run.seed)):idleVisitorMotion(id,this.ambientElapsed,index,false),occupied),this.ambientElapsed));
+    const people=(run?.visitorPlan??[]).map(v=>({id:v.visitorId,motion:activityVisitorMotion(v,t)}));
+    this.idleIds.forEach((id,index)=>people.push({id,motion:run?stroll(index,t,hash(run.seed)):idleVisitorMotion(id,this.ambientElapsed,index,false)}));
+    spaceVisitors(people.map(p=>p.motion),this.offsets,delta).forEach((p,i)=>this.movePerson(people[i].id,p,this.ambientElapsed));
   }
 }
 export function mountGarden(host:HTMLElement,opts:GardenOptions){

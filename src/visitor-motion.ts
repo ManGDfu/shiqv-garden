@@ -90,20 +90,38 @@ export function stroll(index:number,t:number,seed:number):VisitorMotion{
  return {...from,visible:t>=delay,moving:!stop,direction:stop?0:Math.abs(bx-x)>Math.abs(by-y)?(u<.32?2:1):(u<.32?3:0),state:stop?pose:'行走',bubble:wait?'还没轮到我':text};
 }
 
-// Only the drawing position may move. Jobs and rewards use the original plan.
-export function reserveSpace(p:VisitorMotion,occupied:WalkPoint[]){
- if(!p.visible)return p;
- const clear=(x:number,y:number)=>occupied.every(q=>((q.x-x)/29)**2+((q.y-y)/24)**2>=1);
- if(!clear(p.x,p.y)){
-   const allowed=(x:number,y:number)=>{
-     if(y>640&&y<740)return x>=735&&x<=856;
-     if(y<555&&(x<629||x>1060))return false;
-     if((y>419&&y<475||y>513&&y<568)&&(x>674&&x<762||x>812&&x<900))return false;
-     return y>=376&&y<=778;
-   };
-   for(const [dx,dy] of [[-15,0],[15,0],[0,16],[0,-16],[-30,0],[30,0],[0,26],[0,-26],[-27,19],[27,19],[-27,-19],[27,-19],[-42,0],[42,0]]){
-     if(allowed(p.x+dx,p.y+dy)&&clear(p.x+dx,p.y+dy)){p={...p,x:p.x+dx,y:p.y+dy};break;}
-   }
- }
- occupied.push(p);return p;
+// A pair can pass freely. Fade in a small, stable offset as a third person approaches.
+function walkable(x:number,y:number){
+  if(y>640&&y<740)return x>=735&&x<=856;
+  if(y<555&&(x<629||x>1060))return false;
+  if((y>419&&y<475||y>513&&y<568)&&(x>674&&x<762||x>812&&x<900))return false;
+  return y>=376&&y<=778;
+}
+
+export function spaceVisitors(people:VisitorMotion[],offsets:WalkPoint[],delta:number){
+  return people.map((p,i)=>{
+    if(!p.visible){offsets[i]={x:0,y:0};return p;}
+    let nearest=Infinity,second=Infinity;
+    for(const q of people){
+      if(q===p||!q.visible)continue;
+      const d=Math.hypot((q.x-p.x)/38,(q.y-p.y)/32);
+      if(d<nearest){second=nearest;nearest=d;}
+      else if(d<second)second=d;
+    }
+    const k=Math.max(0,1-second);
+    // Keep a consistent side even when people exchange places in the crowd.
+    const angle=i*Math.PI*(3-Math.sqrt(5)),radius=17*k*k*(3-2*k);
+    const prev=offsets[i]??{x:0,y:0},blend=1-Math.exp(-delta/105);
+    const dx=prev.x+(radius*Math.cos(angle)-prev.x)*blend;
+    const dy=prev.y+(radius*Math.sin(angle)-prev.y)*blend;
+    // Clip the offset along the segment so a detour cannot cross a display or wall.
+    const steps=Math.ceil(Math.hypot(dx,dy));
+    let x=0,y=0;
+    for(let n=1;n<=steps;n++){
+      if(!walkable(p.x+dx*n/steps,p.y+dy*n/steps))break;
+      x=dx*n/steps;y=dy*n/steps;
+    }
+    offsets[i]={x,y};
+    return x||y?{...p,x:p.x+x,y:p.y+y}:p;
+  });
 }
