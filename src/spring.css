@@ -1,0 +1,29 @@
+.silhouette img{filter:brightness(0);opacity:.4}
+.neighbor-card{text-align:center;line-height:1.5;padding:6px 10px;color:#60422d}
+.neighbor-card img{width:74px;image-rendering:pixelated}
+.neighbor-card h3,.neighbor-card p{margin:4px 0}
+.coin-gain{position:fixed;z-index:99999;top:12%;left:13%;pointer-events:none;color:#ffda73;text-shadow:0 1px 3px #422408;font-size:24px;animation:rise-gold 1.55s forwards}
+@keyframes rise-gold{to{opacity:0;transform:translateY(-48px)}}
+#sidebar:has(.neighbor-card):not([hidden]){display:block;overflow:auto;max-height:72%;pointer-events:auto}
+#sidebar:has(.neighbor-card) button.wide{margin-top:5px}
+@media(max-height:540px){.neighbor-card img{width:46px;float:left}.neighbor-card{font-size:12px}#sidebar:has(.neighbor-card){max-height:68%;width:min(230px,34vw)}}
+.scene-visitor-bubble.mood{background:transparent center/contain no-repeat;box-shadow:none;border:0;width:32px;height:34px;padding:0;image-rendering:pixelated}
+.scene-visitor-bubble.mood::after{display:none}
+
+#sidebar:not([hidden]):has(.visitor-list){overflow:auto;max-height:70%}
+#sidebar .visitor-list{display:grid;grid-template-columns:1fr}
+@media(max-width:600px){
+ #sidebar:has(.neighbor-card),#sidebar:has(.visitor-list){width:min(222px,62vw);right:6px;left:auto;top:80px;bottom:auto;max-height:62%;overflow:auto}
+ .neighbor-card{font-size:13px;line-height:1.35;padding:0}
+ .neighbor-card img{width:50px}
+ #sidebar .visitor-row{font-size:12px}
+}
+
+@media(max-width:600px){#sidebar:has(.neighbor-card),#sidebar:has(.visitor-list){top:108px}}
+.yard-grid.coll-shop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto;align-content:start}
+.yard-item{display:grid;justify-items:center;align-content:center;gap:5px;font:inherit;color:#61452e;border:2px solid #c9a878;border-radius:6px;background:#fff2d7;padding:10px 2px;cursor:pointer}
+.yard-item.selected{background:#e0ead6;border-color:#538272}
+.yard-item img{width:min(92%,100px);height:76px;object-fit:contain;image-rendering:pixelated}
+@media(max-width:650px),(max-height:540px){.yard-grid.coll-shop-grid{grid-template-columns:1fr;overflow:auto}.yard-item{font-size:13px;grid-template-columns:28% 1fr;gap:1px;padding:3px}.yard-item img{grid-row:span 2;height:42px}}
+
+.cc-settlement-summary .income-list{overflow-y:auto;min-height:0}

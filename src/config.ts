@@ -15,7 +15,7 @@ export const OPTIONS: Option[] = [
 ];
 
 export const BUILDINGS: {id:BuildingId;name:string;cost:number}[] = [
-  {id:'CERAMIC',name:'昌南陶舍',cost:20},{id:'PRINT',name:'拓墨轩',cost:20},{id:'STAGE',name:'小园戏台',cost:20},
+  {id:'CERAMIC',name:'昌南陶舍',cost:50},{id:'PRINT',name:'拓墨轩',cost:150},{id:'STAGE',name:'小园戏台',cost:200},
 ];
 export const THEMES: {id:ThemeId;name:string;description:string}[] = [
   {id:'TH_CERAMIC',name:'陶作雅集',description:'摆好陶作样品，邀请街坊亲手体验。'},

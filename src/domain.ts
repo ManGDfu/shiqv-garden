@@ -1,3 +1,4 @@
+import {furniture,installed,decorIncome,incidents,outing,hash} from './seasons';
 import type {ActivityRun, BuildingId, Command, GameSave, PerformanceId, Recipe, RunResult, ThemeId, WorkKind} from './types';
 import {ACTIVITY_DURATION_MS, LEGACY_ACTIVITY_DURATION_MS, ACTIVITY_TIMELINE, legacyToActivityTime} from './activity';
 import {APPROVED_KNOWLEDGE_IDS, BUILDINGS, KNOWLEDGE_IDS, OPTIONS, OPTION_BY_ID, SLOTS, THEMES, VISITORS, optionName} from './config';
@@ -91,7 +92,9 @@ function eligibleVisitors(s:GameSave):string[]{
   const pool=['06','07','15'];
   if(restored(s,'PRINT')&&has(s,'first_print'))pool.push('08','11');
   if(restored(s,'STAGE')){
-    pool.push('14');
+    pool.push('14','09');
+    if(installed(s,'plant'))pool.push('12');
+    if(installed(s,'bench')&&installed(s,'flowers'))pool.push('13A','13B');
     if(s.journal.some(j=>j.kind==='completed'&&j.themeId==='TH_PRINT'))pool.push('10');
   }
   return pool;
@@ -101,7 +104,7 @@ function planRun(s:GameSave,themeId:ThemeId,performanceId:PerformanceId|null):Ac
   const ids:string[]=[];
   if(s.completedSessions===0)ids.push('06','07');
   else {
-    const newcomer=['15','08','11','14','10'].find(v=>eligible.includes(v)&&!s.visitors[v].firstSeen);
+    const newcomer=['15','08','11','14','10','09','12','13A','13B'].find(v=>eligible.includes(v)&&!s.visitors[v].firstSeen);
     if(newcomer)ids.push(newcomer);
     const old=eligible.filter(v=>s.visitors[v].firstSeen&&!ids.includes(v));
     while(ids.length<cap&&old.length){
@@ -118,7 +121,7 @@ function planRun(s:GameSave,themeId:ThemeId,performanceId:PerformanceId|null):Ac
     const point=points[target][0]<=points[target][1]?0:1,jobStartMs=points[target][point],jobEndMs=jobStartMs+T.experienceDurationMs;points[target][point]=jobEndMs;
     return {visitorId,arrivalMs:T.arrivalStartMs+i*T.arrivalGapMs,target,jobStartMs,jobEndMs,watchedShow:themeId==='TH_STAGE'};
   });
-  return {durationMs:ACTIVITY_DURATION_MS,runId,createdRevision:s.revision+1,elapsedMs:0,seed,snapshot:{themeId,performanceId:themeId==='TH_STAGE'?performanceId:null,stars:themeId==='TH_STAGE'&&performanceId?s.bestStars[performanceId]:0,capacity:cap,displayedWorkIds:SLOTS.filter(slot=>slot.id.startsWith('yard_')).map(slot=>s.displaySlots[slot.id]).filter((x):x is string=>x!==null),activeWorkshops},visitorPlan,provisionalIntroIds:ids.filter(v=>!s.visitors[v].firstSeen),processedEventIds:[]};
+  return {durationMs:ACTIVITY_DURATION_MS,runId,createdRevision:s.revision+1,elapsedMs:0,seed,snapshot:{season:1,themeId,performanceId:themeId==='TH_STAGE'?performanceId:null,stars:themeId==='TH_STAGE'&&performanceId?s.bestStars[performanceId]:0,capacity:cap,displayedWorkIds:SLOTS.filter(slot=>slot.id.startsWith('yard_')).map(slot=>s.displaySlots[slot.id]).filter((x):x is string=>x!==null),activeWorkshops},visitorPlan,provisionalIntroIds:ids.filter(v=>!s.visitors[v].firstSeen),processedEventIds:[]};
 }
 function eventIds(run:ActivityRun,legacy=false){const events:{id:string;time:number}[]=[];for(const v of run.visitorPlan){events.push({id:`${v.visitorId}:arrival`,time:v.arrivalMs},{id:`${v.visitorId}:experience`,time:v.jobEndMs});if(v.watchedShow)events.push({id:`${v.visitorId}:show`,time:legacy?60_000:T.showEndMs});}return events.sort((a,b)=>a.time-b.time||a.id.localeCompare(b.id));}
 function evaluate(s:GameSave,run:ActivityRun){
@@ -154,12 +157,23 @@ export function reduce(save:GameSave,command:Command):GameSave{
       const clue=({EX01:'CL_PRINT',EX02:'CL_CERAMIC',EX04:'CL_STAGE'} as Record<string,string>)[command.eventId];if(clue)append(s.clues,clue);
       if(command.eventId==='EX03')s.decorations.push({instanceId:id(),kind:'plant',location:'bag'});break;
     }
+    case 'outing':{
+      freePreparation(s);const walk=outing(s);
+      assert(walk&&command.session===s.completedSessions&&walk[0]===command.place,'这次见闻已收好，下一场结束再来。');
+      s.lastOuting=s.completedSessions;s.coins+=12;break;
+    }
+    case 'furnish':{
+      freePreparation(s);const item=furniture.find(d=>d.key===command.key);
+      assert(item&&restored(s,'CERAMIC'),'先修好陶舍。');if(installed(s,item.key))return save;
+      assert(item.key!=='plant'||s.explorationDone.includes('EX03'),'先去河边老树领取绿植。');
+      assert(s.coins>=item.cost,'园币不足。');s.coins-=item.cost;reward(s,'yard:'+item.key);break;
+    }
     case 'repair':{
       freePreparation(s);assert(BUILDING_IDS.includes(command.building),'未知建筑。');if(restored(s,command.building))return save;assert(allClean(s),'先完成三片清扫。');
       const event=({CERAMIC:'EX02',PRINT:'EX01',STAGE:'EX04'} as const)[command.building];assert(s.explorationDone.includes(event),'先去街区取得修缮线索。');
       if(command.building==='PRINT')assert(uniqueVisitorCount(s)>=3,'需要先认识三位不同游客。');
       if(command.building==='STAGE')assert(uniqueVisitorCount(s)>=5&&has(s,'first_print'),'需要先认识五位不同游客并收藏首张拓片。');
-      assert(s.coins>=20,'园币不足，修缮需要20园币。');s.coins-=20;s.restoredBuildings.push(command.building);if(command.building!=='STAGE')unlockInitial(s,command.building==='CERAMIC'?'ceramic':'print');break;
+      const cost=BUILDINGS.find(b=>b.id===command.building)!.cost;assert(s.coins>=cost,`还差${cost-s.coins}园币，开园或出售作品可以赚取园币。`);s.coins-=cost;s.restoredBuildings.push(command.building);if(command.building!=='STAGE')unlockInitial(s,command.building==='CERAMIC'?'ceramic':'print');break;
     }
     case 'prepareCraft':{
       freePreparation(s);assert(restored(s,command.kind==='ceramic'?'CERAMIC':'PRINT'),'先修复对应工坊。');checkRecipe(s,command.kind,command.recipe);
@@ -197,10 +211,12 @@ export function reduce(save:GameSave,command:Command):GameSave{
     case 'settle':{
       const run=s.activeRun;assert(run&&run.runId===command.runId,'当前没有这场活动。');assert(command.kind==='completed'||command.kind==='aborted','未知结算类型。');assert(command.kind==='completed'?run.elapsedMs===END_MS:run.elapsedMs<END_MS,'活动尚未完整结束，或已经到达完整结算时间。');
       const {completed,themeMet}=evaluate(s,run),full=command.kind==='completed',beforeMessages=new Set(s.messages);
-      const income={base:full?25:0,experience:completed.length*3,theme:full&&themeMet?10:0,first:full&&!has(s,'first_open')?50:0,total:0};income.total=income.base+income.experience+income.theme+income.first;
+      const roll=hash(run.seed),incident=run.snapshot.season&&full&&s.completedSessions>=2&&roll%100<35?Math.floor(roll/100)%incidents.length:undefined;
+      const decor=full?decorIncome(s):0,bonus=incident===undefined?0:incidents[incident][2];
+      const income={...(decor?{decor}:{}),...(bonus?{bonus}:{}),base:full?25:0,experience:completed.length*3,theme:full&&themeMet?10:0,first:full&&!has(s,'first_open')?50:0,total:0};income.total=income.base+income.experience+income.theme+income.first+bonus+decor;
       if(full){s.completedSessions++;reward(s,'first_open');for(const v of run.visitorPlan){s.visitors[v.visitorId].firstSeen=true;s.visitors[v.visitorId].visitCount++;}s.saleQuota={ceramic:2,print:2};refresh(s);}
       s.coins+=income.total;
-      const result:RunResult={durationMs:ACTIVITY_DURATION_MS,runId:run.runId,kind:command.kind,elapsedMs:run.elapsedMs,sessionNumber:full?s.completedSessions:null,themeId:run.snapshot.themeId,visitorIds:run.visitorPlan.map(v=>v.visitorId),newVisitorIds:full?run.provisionalIntroIds:[],completedVisitorIds:completed.map(v=>v.visitorId),themeMet:full&&themeMet,income,messageIds:s.messages.filter(m=>!beforeMessages.has(m)),acknowledged:false};
+      const result:RunResult={durationMs:ACTIVITY_DURATION_MS,runId:run.runId,kind:command.kind,elapsedMs:run.elapsedMs,sessionNumber:full?s.completedSessions:null,themeId:run.snapshot.themeId,visitorIds:run.visitorPlan.map(v=>v.visitorId),newVisitorIds:full?run.provisionalIntroIds:[],completedVisitorIds:completed.map(v=>v.visitorId),themeMet:full&&themeMet,income,...(incident===undefined?{}:{incident}),messageIds:s.messages.filter(m=>!beforeMessages.has(m)),acknowledged:false};
       s.lastRunResult=result;if(full)s.journal.push(structuredClone(result));append(s.completedTransactionIds,`settle:${run.runId}`);s.activeRun=null;break;
     }
     case 'ackResult':if(!s.lastRunResult||s.lastRunResult.acknowledged)return save;else{s.lastRunResult.acknowledged=true;break;}
@@ -234,7 +250,9 @@ export function validateSave(value:unknown):GameSave{
   assert(typeof s.handoverDone==='boolean','存档交接状态不正确。');
   assert(stringArray(s.cleanedZones,CLEAN_ZONES)&&stringArray(s.explorationDone,EVENTS)&&stringArray(s.clues,CLUES)&&stringArray(s.restoredBuildings,BUILDING_IDS),'存档的清扫、探索或修缮记录不正确。');
   assert(stringArray(s.unlockedOptions,OPTIONS.map(o=>o.id))&&stringArray(s.claimedRewardKeys)&&stringArray(s.completedTransactionIds),'存档含有未知选项或重复操作记录。');
-  const allowedRewards=['hand_over','first_ceramic','first_print','first_open','first_practice:huangmei','first_practice:nuo',...EVENTS.map(e=>`explore:${e}`)];
+  assert(!installed(s,'plant')||s.explorationDone.includes('EX03'),'布置绿植需要老树见闻。');
+  assert(s.lastOuting===undefined||integer(s.lastOuting,1,s.completedSessions),'见闻场次无效');
+  const allowedRewards=[...furniture.map(d=>'yard:'+d.key),'hand_over','first_ceramic','first_print','first_open','first_practice:huangmei','first_practice:nuo',...EVENTS.map(e=>`explore:${e}`)];
   assert(s.claimedRewardKeys.every(x=>allowedRewards.includes(x))&&s.completedTransactionIds.every(x=>/^settle:[a-zA-Z0-9_-]+$/.test(x)),'存档含有未知奖励或交易记录。');
   assert(has(s,'hand_over')===s.handoverDone,'存档的交接奖励状态不一致。');
   assert(has(s,'first_open')===(s.completedSessions>0),'存档的首次开门奖励状态不一致。');
@@ -324,7 +342,8 @@ function validateResult(s:GameSave,r:RunResult,journal:boolean,legacy=false){
   assert(record(r)&&workIdValid(r.runId)&&['completed','aborted'].includes(r.kind)&&integer(r.elapsedMs,0,duration)&&typeof r.acknowledged==='boolean','结算摘要格式不正确。');
   assert(THEMES.some(t=>t.id===r.themeId)&&stringArray(r.visitorIds,VISITOR_IDS)&&stringArray(r.newVisitorIds,VISITOR_IDS)&&stringArray(r.completedVisitorIds,VISITOR_IDS),'结算游客或主题不正确。');
   assert(r.visitorIds.length>=1&&r.visitorIds.length<=4&&r.newVisitorIds.every(v=>r.visitorIds.includes(v))&&r.completedVisitorIds.every(v=>r.visitorIds.includes(v)),'结算游客引用不正确。');
-  assert(record(r.income)&&Object.values(r.income).every(v=>integer(v))&&r.income.experience===r.completedVisitorIds.length*3&&r.income.total===r.income.base+r.income.experience+r.income.theme+r.income.first&&typeof r.themeMet==='boolean','结算收入不正确。');
+  assert((r.incident===undefined||integer(r.incident,0,incidents.length-1))&&(r.income?.bonus??0)===(r.incident===undefined?0:incidents[r.incident][2])&&[0,3,5,8,10,13].includes(r.income?.decor??0)&&(r.kind==='completed'||(!r.income?.bonus&&!r.income?.decor)),'活动额外收入不正确。');
+  assert(record(r.income)&&Object.values(r.income).every(v=>integer(v))&&r.income.experience===r.completedVisitorIds.length*3&&r.income.total===r.income.base+r.income.experience+r.income.theme+r.income.first+(r.income.decor??0)+(r.income.bonus??0)&&typeof r.themeMet==='boolean','结算收入不正确。');
   assert(stringArray(r.messageIds,MESSAGE_IDS)&&s.completedTransactionIds.includes(`settle:${r.runId}`),'结算摘要缺少已提交标记。');
   if(r.kind==='completed')assert(r.elapsedMs===duration&&integer(r.sessionNumber,1,s.completedSessions)&&r.income.base===25&&r.income.theme===(r.themeMet?10:0)&&r.income.first===(r.sessionNumber===1?50:0)&&sameMembers(r.completedVisitorIds,r.visitorIds),'完整结算摘要不正确。');
   else assert(!journal&&r.elapsedMs<duration&&r.sessionNumber===null&&r.newVisitorIds.length===0&&r.messageIds.length===0&&!r.themeMet&&r.income.base===0&&r.income.theme===0&&r.income.first===0,'提前结束摘要不正确。');
@@ -352,13 +371,14 @@ function validateRun(s:GameSave,run:ActivityRun,legacy=false){
   if(run.snapshot.themeId==='TH_STAGE')assert(run.snapshot.stars===s.bestStars[run.snapshot.performanceId!],'活动排练星级与准备状态不一致。');
   else assert(run.snapshot.performanceId===null&&run.snapshot.stars===0,'非听戏活动不应有演出快照。');
   assert(Array.isArray(run.visitorPlan)&&run.visitorPlan.length>=1&&run.visitorPlan.length<=run.snapshot.capacity,'活动来客计划不正确。');
+  assert(run.snapshot.season===undefined||run.snapshot.season===1,'未知活动版本。');
   const elig=eligibleVisitors(s);
   for(const v of run.visitorPlan)assert(record(v)&&VISITOR_IDS.includes(v.visitorId)&&elig.includes(v.visitorId)&&integer(v.arrivalMs,0,T.showStartMs*scale)&&integer(v.jobStartMs,T.workshopStartMs*scale,14_500*scale)&&v.jobEndMs===v.jobStartMs+T.experienceDurationMs*scale&&run.snapshot.activeWorkshops.includes(v.target)&&typeof v.watchedShow==='boolean','活动来客条件或服务时间不正确。');
   assert(unique(run.visitorPlan.map(v=>v.visitorId))&&stringArray(run.provisionalIntroIds,VISITOR_IDS)&&run.provisionalIntroIds.every(v=>run.visitorPlan.some(p=>p.visitorId===v)&&!s.visitors[v].firstSeen),'活动新客记录不正确。');
   assert(run.provisionalIntroIds.length===(s.completedSessions===0?2:Math.min(1,run.provisionalIntroIds.length)),'每场仅保留一位新游客。');
   const actualNew=run.visitorPlan.filter(v=>!s.visitors[v.visitorId].firstSeen).map(v=>v.visitorId);
   assert(sameMembers(actualNew,run.provisionalIntroIds),'活动新客计划存在缺漏。');
-  if(s.completedSessions>0){const required=['15','08','11','14','10'].find(v=>elig.includes(v)&&!s.visitors[v].firstSeen);assert(required?actualNew.length===1&&actualNew[0]===required:actualNew.length===0,'活动未保留正确的新游客名额。');}
+  if(s.completedSessions>0){const required=(run.snapshot.season?['15','08','11','14','10','09','12','13A','13B']:['15','08','11','14','10']).find(v=>elig.includes(v)&&!s.visitors[v].firstSeen);assert(required?actualNew.length===1&&actualNew[0]===required:actualNew.length===0,'活动未保留正确的新游客名额。');}
   if(s.completedSessions===0)assert(run.visitorPlan.length===2&&run.visitorPlan[0].visitorId==='06'&&run.visitorPlan[1].visitorId==='07','首场必须为06和07。');
   const points:Record<WorkKind,number[]>={ceramic:[T.workshopStartMs*scale,T.workshopStartMs*scale],print:[T.workshopStartMs*scale,T.workshopStartMs*scale]};
   for(const v of run.visitorPlan){const slots=points[v.target],point=slots[0]<=slots[1]?0:1;assert(v.jobStartMs===slots[point],'工坊服务时间不符合两工位队列。');slots[point]=v.jobEndMs;assert(v.watchedShow===(run.snapshot.themeId==='TH_STAGE'),'游客观看计划与主题不一致。');}
@@ -373,16 +393,18 @@ export function nextObjective(s:GameSave):{title:string;detail:string;action:str
   if(s.lastRunResult&&!s.lastRunResult.acknowledged)return{title:'看看本场收获',detail:'确认结算后，继续打理小园。',action:'open'};
   if(!allClean(s))return{title:'先扫出一片好风景',detail:`清扫小园三片区域，已完成 ${s.cleanedZones.length}/3。`,action:'clean'};
   if(!s.explorationDone.includes('EX02'))return{title:'去百货问问陶舍的事',detail:'在街区找到EX02，带回修缮线索。',action:'street'};
-  if(!restored(s,'CERAMIC'))return{title:'让陶舍重新开门',detail:'花20园币修复昌南陶舍。',action:'ceramic'};
+  if(!restored(s,'CERAMIC'))return{title:'让陶舍重新开门',detail:'花50园币修复昌南陶舍。',action:'ceramic'};
   if(!has(s,'first_ceramic'))return{title:'做一件自己的陶作',detail:'完成成型、利坯、纹样和施釉，烧成后收藏。',action:'ceramic'};
   if(!s.displaySlots.sample_ceramic)return{title:'摆好陶舍样品',detail:'在背包中选一件陶作，放到陶舍样品位。',action:'bag'};
   if(uniqueVisitorCount(s)<3)return{title:'邀请街坊来坐坐',detail:`完整举办陶作活动，认识3位不同游客（当前${uniqueVisitorCount(s)}位）。`,action:'open'};
   if(!s.explorationDone.includes('EX01'))return{title:'纸铺有了新消息',detail:'认识3位不同游客后，去街区纸铺找传拓线索。',action:'street'};
-  if(!restored(s,'PRINT'))return{title:'修好拓墨轩',detail:'花20园币，让纸与墨的工坊重新开放。',action:'print'};
+  if(!restored(s,'PRINT')&&s.coins<150)return{title:'为拓墨轩攒园币',detail:`还差${150-s.coins}园币。继续营业，也可以出售背包里的作品。`,action:'open'};
+  if(!restored(s,'PRINT'))return{title:'修好拓墨轩',detail:'花150园币，让纸与墨的工坊重新开放。',action:'print'};
   if(!has(s,'first_print'))return{title:'留下一张纹理',detail:'完成覆纸、湿润、上墨与揭纸，收藏首张拓片。',action:'print'};
   if(uniqueVisitorCount(s)<5)return{title:'让更多人认识小园',detail:`继续完整开门，认识5位不同游客（当前${uniqueVisitorCount(s)}位）。`,action:'open'};
   if(!s.explorationDone.includes('EX04'))return{title:'去看看旧戏台遗址',detail:'街区遗址已可以探索，带回戏台线索。',action:'street'};
-  if(!restored(s,'STAGE'))return{title:'修好小园戏台',detail:'花20园币修复戏台，再选一段节目排练。',action:'stage'};
+  if(!restored(s,'STAGE')&&s.coins<200)return{title:'为戏台攒园币',detail:`还差${200-s.coins}园币。办一场主题活动，或去街区收集见闻。`,action:'open'};
+  if(!restored(s,'STAGE'))return{title:'修好小园戏台',detail:'花200园币修复戏台，再选一段节目排练。',action:'stage'};
   if(Math.max(s.bestStars.huangmei,s.bestStars.nuo)<1)return{title:'排练一段小园节目',detail:'完成八拍练习，达到一星即可举办听戏活动。',action:'stage'};
   if(!s.journal.some(j=>j.themeId==='TH_STAGE'))return{title:'办一场小园听戏',detail:'选择已排练的节目，完整举办听戏主题。',action:'open'};
   return{title:'小园的故事，慢慢继续',detail:'三类文化体验已经贯通。换些作品，尝试新配方，再邀街坊来坐坐。',action:'shop'};

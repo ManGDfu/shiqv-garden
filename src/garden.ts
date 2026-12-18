@@ -1,8 +1,10 @@
+import {drawFaces} from './eyes';
+import {installed,outing,hash} from './seasons';
 import Phaser from 'phaser';
 import {A,displayPositions,gardenSpots,explorationSpots} from './assets';
 import type {GameSave} from './types';
 import {ACTIVITY_TIMELINE as TIMELINE} from './activity';
-import {activityVisitorMotion,idleVisitorMotion,type VisitorMotion} from './visitor-motion';
+import {reserveSpace,stroll,activityVisitorMotion,idleVisitorMotion,type VisitorMotion} from './visitor-motion';
 import {workAppearanceKey,renderWorkAppearance} from './work-appearance';
 import './scene-hotspots.css';
 
@@ -18,6 +20,8 @@ export class GardenScene extends Phaser.Scene {
   private ambient:Array<{sprite:Phaser.GameObjects.Sprite;id:string;x:number;y:number;offset:number}>=[];
   constructor(opts:GardenOptions,private host?:HTMLElement){super('garden');this.opts=opts;}
   preload(){
+    this.load.image('plant','assets/coll-plant.webp');
+    for(const key of ['bench','flowers'])this.load.svg(key,'moods/'+key+'.svg');
     this.load.image('garden',A.garden);this.load.image('street',A.street);
     for(const [key,a] of Object.entries(A.buildingOverlays))this.load.image('building-'+key,a.url);
     for(const a of A.cleaning)this.load.image(a.id,a.url);
@@ -31,6 +35,12 @@ export class GardenScene extends Phaser.Scene {
     this.load.once('complete',()=>bar.destroy());
   }
   create(){
+    for(const [id,m] of Object.entries(A.sprites)){
+      const key='person-'+id;if(!this.textures.exists(key))continue;
+      const src=this.textures.get(key).getSourceImage() as HTMLImageElement;
+      const sheet=drawFaces(id,src,m.frameWidth,m.frameHeight);
+      this.textures.addSpriteSheet('face-'+id,sheet as unknown as HTMLImageElement,{frameWidth:m.frameWidth,frameHeight:m.frameHeight});
+    }
     this.ready=true;this.events.once('shutdown',()=>this.ready=false);
     if(this.host){this.hotspotLayer=document.createElement('div');this.hotspotLayer.className='scene-hotspots';this.hotspotLayer.setAttribute('role','group');this.hotspotLayer.setAttribute('aria-label','场景中的互动地点');this.host.append(this.hotspotLayer);this.events.once('shutdown',()=>this.hotspotLayer?.remove());this.events.once('destroy',()=>this.hotspotLayer?.remove());}
     // Only the gate canopy is re-drawn in front of people; the rest of the
@@ -63,9 +73,9 @@ export class GardenScene extends Phaser.Scene {
   private clearLayers(){this.cameras.main.stopFollow();for(const layer of this.layers.values())layer.objects.forEach(o=>o.destroy());this.layers.clear();this.people.clear();this.ambient=[];this.performer=undefined;this.clearBubbles();}
   private clearBubbles(){for(const bubble of this.bubbles.values())bubble.remove();this.bubbles.clear();}
   private addPerson(id:string){
-    const meta=A.sprites[id],key='person-'+id;if(!meta||!this.textures.exists(key))return;
+    const source=id.split(':')[0],meta=A.sprites[source],key='face-'+source;if(!meta||!this.textures.exists(key))return;
     const sp=this.keep(this.add.sprite(800,758,key,0).setVisible(false).setOrigin(meta.anchorX/meta.frameWidth,meta.anchorY/meta.frameHeight));
-    sp.setInteractive({useHandCursor:true});sp.on('pointerup',()=>{if(this.input.enabled&&this.moved<12)this.opts.onAction('visitor:'+id);});this.people.set(id,sp);
+    sp.setInteractive({useHandCursor:true});sp.on('pointerup',()=>{if(this.input.enabled&&this.moved<12)this.opts.onAction(id.includes(':')?'stroll:'+source:'visitor:'+id);});this.people.set(id,sp);
     if(this.hotspotLayer){const bubble=document.createElement('div');bubble.className='scene-visitor-bubble';bubble.dataset.visitorBubble=id;bubble.setAttribute('aria-hidden','true');bubble.hidden=true;this.hotspotLayer.append(bubble);this.bubbles.set(id,bubble);}
   }
   private target(point:MapPoint,action:string,label:string,css:string,html:string){
@@ -75,6 +85,7 @@ export class GardenScene extends Phaser.Scene {
     this.hotspotLayer.append(button);this.targets.push({button,point});
   }
   private streetPin(point:MapPoint,id:string,name:string,available:boolean,done:boolean){
+    if(outing(this.opts.getState())?.[0]===id){name+=' · 见闻';done=false;available=true;}
     const state=id==='garden'?'home':done?'recorded':available?'ready':'locked';
     const status=id==='garden'?'回到小园':done?'线索已记录':available?'发现线索':'线索尚未开放，点击查看条件';
     this.target(point,id==='garden'?'garden':'explore:'+id,`${name}，${status}`,'scene-pin scene-pin-'+state,`<img src="assets/scene-${state}.webp" alt=""><span class="scene-pin-label">${name}</span>`);
@@ -100,7 +111,7 @@ export class GardenScene extends Phaser.Scene {
     }
     if(this.mode==='street'){
       const n=Object.values(s.visitors).filter(v=>v.firstSeen).length;
-      const signature=JSON.stringify([s.cleanedZones,s.explorationDone,n]);
+      const signature=JSON.stringify([s.cleanedZones,s.explorationDone,n,s.lastOuting,s.completedSessions]);
       if(this.targetSignature!==signature){
         this.hotspotLayer?.replaceChildren();this.targets=[];this.targetSignature=signature;this.cameraKey='';
         this.streetPin({x:282,y:117},'garden','拾趣小园',true,false);
@@ -110,7 +121,7 @@ export class GardenScene extends Phaser.Scene {
         this.streetPin(explorationSpots.EX04,'EX04','旧戏台遗址',allClean&&n>=5&&s.claimedRewardKeys.includes('first_print'),s.explorationDone.includes('EX04'));
       }
       this.layer('street-people','street',()=>{
-        for(const [id,x,y,offset]of [['06',414,276,0],['07',910,367,4000]]as const){const meta=A.sprites[id];if(!meta||!this.textures.exists('person-'+id))continue;const sprite=this.keep(this.add.sprite(x,y,'person-'+id,0).setOrigin(meta.anchorX/meta.frameWidth,meta.anchorY/meta.frameHeight).setScale(.62).setDepth(y));this.ambient.push({sprite,id,x,y,offset});}
+        for(const [id,x,y,offset]of [['06',414,276,0],['07',910,367,4000]]as const){const meta=A.sprites[id];if(!meta||!this.textures.exists('person-'+id))continue;const sprite=this.keep(this.add.sprite(x,y,'face-'+id,0).setOrigin(meta.anchorX/meta.frameWidth,meta.anchorY/meta.frameHeight).setScale(.62).setDepth(y));this.ambient.push({sprite,id,x,y,offset});}
       });
       this.positionTargets();return;
     }
@@ -120,6 +131,11 @@ export class GardenScene extends Phaser.Scene {
         if(a&&this.textures.exists('building-'+key))this.keep(this.add.image(a.x,a.y,'building-'+key).setOrigin(0).setDepth(10));
       }
       if(s.activeRun)for(const kind of s.activeRun.snapshot.activeWorkshops){const id=kind==='ceramic'?'CERAMIC':'PRINT',a=A.buildingDoors[id];if(a)this.keep(this.add.image(a.x,a.y,'door-'+id).setOrigin(0).setDepth(11));}
+    });
+    this.layer('furnishings',s.claimedRewardKeys.join(','),()=>{
+      for(const [key,x,y,w,h] of [['plant',637,575,38,42],['bench',1003,590,64,44],['flowers',938,592,48,34]] as const){
+        if(installed(s,key))this.keep(this.add.image(x,y,key).setOrigin(.5,1).setDisplaySize(w,h).setDepth(y));
+      }
     });
     this.layer('clutter',s.cleanedZones.join(','),()=>{
       // These corner images are also rubbish overlays, not finished scenery.
@@ -141,7 +157,7 @@ export class GardenScene extends Phaser.Scene {
         }).catch(()=>{if(this.sys.isActive())console.warn('陈列作品暂未绘制完成',slot);});
       });
     }
-    const targetSignature=JSON.stringify([s.cleanedZones,s.restoredBuildings,Boolean(s.activeRun)]);
+    const targetSignature=JSON.stringify([s.cleanedZones,s.restoredBuildings,Boolean(s.activeRun),s.claimedRewardKeys]);
     if(this.targetSignature!==targetSignature){
       // Preserve live visitor bubbles while reconciling only the map controls.
       for(const target of this.targets)target.button.remove();this.targets=[];this.targetSignature=targetSignature;this.cameraKey='';
@@ -149,10 +165,16 @@ export class GardenScene extends Phaser.Scene {
       if(allClean&&!s.activeRun){const names={CERAMIC:'昌南陶舍',PRINT:'拓墨轩',STAGE:'小园戏台'};
         for(const id of ['CERAMIC','PRINT','STAGE'] as const){const p=gardenSpots[id],ready=s.restoredBuildings.includes(id);this.target({x:p.x,y:p.y+35},'building:'+id,names[id]+(ready?'，进入工坊':'，查看修缮'),'scene-door'+(ready?' scene-door-ready':''),`<span aria-hidden="true">${ready?'进':'修'}</span>`);}
       }
+      if(allClean&&!s.activeRun){
+        for(const [key,label,x,y] of [['plant','浇水',637,534],['bench','擦拭',1003,546],['flowers','修剪',938,552]] as const)
+          if(installed(s,key))this.target({x,y},'yard:'+key,label,'scene-door scene-door-ready yard-action','<span>✦</span>');
+      }
       if(allClean)this.target({x:1063,y:525},'shop','街口杂货铺，进入','scene-door scene-door-ready scene-shop','<span aria-hidden="true">进</span>');
     }
     const known=Object.entries(s.visitors).filter(([,visitor])=>visitor.firstSeen).map(([id])=>id),planned=s.activeRun?.visitorPlan.map(v=>v.visitorId)??[];
-    const idle=known.filter(id=>!planned.includes(id)).slice(0,s.activeRun?1:2);
+    const pool=[...new Set([...known,...planned])],salt=hash(s.activeRun?.seed??'');
+    const count=s.activeRun?(s.restoredBuildings.includes('STAGE')?6:s.restoredBuildings.includes('PRINT')?4:3):Math.min(3,known.length);
+    const idle=Array.from({length:count},(_,i)=>pool[(i+salt)%pool.length]+':'+i);
     const peopleSignature=JSON.stringify([s.activeRun?.runId??'idle',planned,idle]);
     this.layer('people',peopleSignature,()=>{
       this.cameras.main.stopFollow();this.people.clear();this.clearBubbles();this.idleIds=idle;
@@ -171,23 +193,32 @@ export class GardenScene extends Phaser.Scene {
   }
   private movePerson(id:string,p:VisitorMotion,time:number){
     const sp=this.people.get(id);if(!sp)return;sp.setPosition(p.x,p.y).setDepth(p.y).setVisible(p.visible);
-    const meta=A.sprites[id],anim=meta.animations?.[p.state]??meta.animations?.['行走'];let frame=0;
+    const meta=A.sprites[id.split(':')[0]],anim=meta.animations?.[p.state]??meta.animations?.['行走'];let frame=0;
     if(anim){const durations=anim.帧时长ms;let cursor=time%durations.reduce((a,b)=>a+b,0),index=0;while(index<durations.length-1&&cursor>=durations[index]){cursor-=durations[index];index++;}const cols=Math.round(sp.texture.source[0].width/meta.frameWidth);frame=p.direction*cols+anim.起始列+index;}
     if(sp.texture.has(String(frame)))sp.setFrame(frame);
     const bubble=this.bubbles.get(id);if(!bubble)return;
     const camera=this.cameras.main,screenX=camera.width/2+(p.x-camera.scrollX-camera.width/2)*camera.zoom,screenY=camera.height/2+(p.y-meta.frameHeight-9-camera.scrollY-camera.height/2)*camera.zoom;
     // The canopy also conceals speech while someone passes under it.
-    bubble.hidden=!p.visible||p.y>585&&p.y<730||screenX<25||screenY<20||screenX>camera.width-25||screenY>camera.height;
-    if(!bubble.hidden){if(bubble.textContent!==p.bubble)bubble.textContent=p.bubble;bubble.style.transform=`translate(${Math.round(screenX)}px,${Math.round(screenY)}px) translate(-50%,-100%)`;}
+    const slot=id.includes(':')?Number(id.split(':')[1])+4:(this.opts.getState().activeRun?.visitorPlan.findIndex(x=>x.visitorId===id)??0);
+    const windowMs=(time+slot*1270)%6500;
+    bubble.hidden= !p.visible || (p.y>585&&p.y<730&&p.x>684&&p.x<914)||screenX<25||screenY<20||screenX>camera.width-25||screenY>camera.height||(windowMs>1140&&p.bubble!=='还没轮到我');
+    if(!bubble.hidden){
+      const mood=p.bubble==='还没轮到我'?'不满':p.moving?'平静':'开心';
+      const showMood=!p.moving||Math.floor((time+slot*1270)/6500)%2===0;
+      bubble.classList.toggle('mood',showMood);
+      const token=showMood?mood:p.bubble;
+      if(bubble.dataset.token!==token){bubble.dataset.token=token;bubble.style.backgroundImage=showMood?'url("moods/'+mood+'.png")':'';bubble.textContent=showMood?'':p.bubble;}
+      bubble.style.transform=`translate(${Math.round(screenX)}px,${Math.round(screenY)}px) translate(-50%,-100%)`;}
   }
   update(_time:number,delta:number){
     this.opts.onFrame(Math.min(delta,250));this.positionTargets();
     if(this.mode==='street'){for(const actor of this.ambient){const time=(_time+actor.offset)%9000,p=time/4500,direction=p<1?1:-1,distance=(p<1?p:2-p)*22;actor.sprite.setPosition(actor.x+distance,actor.y+distance*.24).setDepth(actor.y+distance*.24);const cols=Math.round(actor.sprite.texture.source[0].width/A.sprites[actor.id].frameWidth),frame=(direction===1?2:1)*cols+2+Math.floor(_time/180)%6;if(actor.sprite.texture.has(String(frame)))actor.sprite.setFrame(frame);}return;}
     const run=this.opts.getState().activeRun,t=this.opts.getElapsed();
     if(this.performer)this.performer.setVisible(t>=TIMELINE.showStartMs&&t<TIMELINE.showEndMs).setFrame([0,1,2,1,0,1,3,2][Math.floor(Math.max(0,t-TIMELINE.showStartMs)/500)%8]);
-    if(run)for(const visitor of run.visitorPlan)this.movePerson(visitor.visitorId,activityVisitorMotion(visitor,t),t);
-    this.ambientElapsed+=Math.min(delta,250);
-    this.idleIds.forEach((id,index)=>this.movePerson(id,idleVisitorMotion(id,this.ambientElapsed,index,Boolean(run)),this.ambientElapsed));
+    const occupied:MapPoint[]=[];
+    if(run)for(const visitor of run.visitorPlan)this.movePerson(visitor.visitorId,reserveSpace(activityVisitorMotion(visitor,t),occupied),t);
+    this.ambientElapsed=run?t:this.ambientElapsed+Math.min(delta,250);
+    this.idleIds.forEach((id,index)=>this.movePerson(id,reserveSpace(run?stroll(index,t,hash(run.seed)):idleVisitorMotion(id,this.ambientElapsed,index,false),occupied),this.ambientElapsed));
   }
 }
 export function mountGarden(host:HTMLElement,opts:GardenOptions){

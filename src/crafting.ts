@@ -59,7 +59,7 @@ export function mountCraft(host:HTMLElement, opts:CraftOptions):()=>void {
   if(dialog){host.classList.add('craft-body');dialog.classList.add('craft-dialog');}
   const ceramic=opts.kind==='ceramic';
   const steps=ceramic?['器形与做法','成型','利坯','画坯','施釉','装匣入窑','起名收藏']:['选版与用墨','覆纸','湿润','上墨','揭取','起名收藏'];
-  const groups:(keyof Recipe)[]=ceramic?['shape','method','palette','pattern']:['plate','ink','technique'];
+  let groups:(keyof Recipe)[]=ceramic?['shape','method']:['plate','ink','technique'];
   const labels:Record<string,string>={shape:'器形',method:'成型工法',palette:'釉色',pattern:'纹样',plate:'拓版',ink:'墨色',technique:'拓法'};
   const recipe:Recipe=ceramic?{shape:'bowl',method:'wheel',palette:'white',pattern:'plain'}:{plate:'tile',ink:'black',technique:'dab'};
   const appearance:Record<string,number>={patternOffset:0,inkDepth:.45};
@@ -115,10 +115,11 @@ export function mountCraft(host:HTMLElement, opts:CraftOptions):()=>void {
     }
     return '';
   }
-  function canContinue(){return phase===0||(done&&!peeling);}
-  function nextLabel(){if(phase===0)return ceramic?'开始制陶':'开始传拓';return finishFailed?'重试提交':'完成后自动继续';}
+  let choosing=false;
+  function canContinue(){return choosing||phase===0||(done&&!peeling);}
+  function nextLabel(){if(choosing)return phase===3?"确认纹样":"开始施釉";if(phase===0)return ceramic?'开始制陶':'开始传拓';return finishFailed?'重试提交':'完成后自动继续';}
   function updateAction(){
-    const next=host.querySelector<HTMLButtonElement>('[data-cf-next]');if(next){next.hidden=phase>0&&!finishFailed;next.disabled=!canContinue()||busy;next.textContent=nextLabel();}
+    const next=host.querySelector<HTMLButtonElement>('[data-cf-next]');if(next){next.hidden=!choosing&&phase>0&&!finishFailed;next.disabled=!canContinue()||busy;next.textContent=nextLabel();}
     const root=host.querySelector<HTMLElement>('.cf-root');if(root){root.dataset.cfPhase=String(phase);root.dataset.cfState=peeling?'peeling':finishDelivered?'finished':busy?'submitting':done?'success':'input';}
     const feedback=host.querySelector<HTMLElement>('[data-cf-feedback]');if(feedback){feedback.hidden=finishFailed;feedback.textContent=busy?'正在完成作品……':peeling?'纸张正沿着一角缓缓揭开……':done?'完成 · 即将自动继续':'完成操作后自动继续';}
     const retry=host.querySelector<HTMLButtonElement>('[data-cf-retry]');if(retry)retry.disabled=busy||finishDelivered;
@@ -133,11 +134,11 @@ export function mountCraft(host:HTMLElement, opts:CraftOptions):()=>void {
     const title=ceramic?'昌南陶舍':'拓墨轩';
     // CSS variables containing relative URLs resolve against the built stylesheet's URL.
     const room=new URL(ceramic?A.ceramicRoom:A.printRoom,document.baseURI).href;
-    host.innerHTML=`<section class="cf-root cf-scene ${ceramic?'cf-ceramic':'cf-print'} ${phase===0?'cf-selecting':'cf-making'}" style="--cf-room:url('${esc(room)}')"><header class="cf-head"><div><h2>${title}</h2><p>${ceramic?'一抔泥土，一件心意':'一纸清影，留住纹理'}</p></div><button class="cf-back" data-cf-exit>回到小园</button></header><div class="cf-progress" aria-label="制作进度">${steps.map((s,i)=>`<span class="cf-step ${i===phase?'cf-current':i<phase?'cf-done':''}"${i===phase?' aria-current="step"':''}><i aria-hidden="true">${i<phase?'✓':i===phase?'◆':'○'}</i>${s}</span>`).join('')}</div><div data-cf-content></div><p class="cf-error" role="alert"></p><footer class="cf-actions"><span class="cf-mini">${phase===0?'制作免费 · 新选项可在杂货铺解锁':'作品在完成后确认收藏'}</span>${opts.onKnowledge?'<button class="cf-knowledge" data-cf-knowledge>工艺小记</button>':''}<button class="cf-primary" data-cf-next>${nextLabel()}</button></footer></section>`;
+    host.innerHTML=`<section class="cf-root cf-scene ${ceramic?'cf-ceramic':'cf-print'} ${phase===0||choosing?'cf-selecting':'cf-making'}" style="--cf-room:url('${esc(room)}')"><header class="cf-head"><div><h2>${title}</h2><p>${ceramic?'一抔泥土，一件心意':'一纸清影，留住纹理'}</p></div><button class="cf-back" data-cf-exit>回到小园</button></header><div class="cf-progress" aria-label="制作进度">${steps.map((s,i)=>`<span class="cf-step ${i===phase?'cf-current':i<phase?'cf-done':''}"${i===phase?' aria-current="step"':''}><i aria-hidden="true">${i<phase?'✓':i===phase?'◆':'○'}</i>${s}</span>`).join('')}</div><div data-cf-content></div><p class="cf-error" role="alert"></p><footer class="cf-actions"><span class="cf-mini">${phase===0?'制作免费 · 新选项可在杂货铺解锁':'作品在完成后确认收藏'}</span>${opts.onKnowledge?'<button class="cf-knowledge" data-cf-knowledge>工艺小记</button>':''}<button class="cf-primary" data-cf-next>${nextLabel()}</button></footer></section>`;
     host.querySelector('[data-cf-exit]')!.addEventListener('click',()=>{if(busy||finishDelivered)return;if(phase===0||window.confirm('离开会放弃这件尚未完成的作品，确定返回吗？'))opts.onCancel();},{signal:stepEvents.signal});
     host.querySelector('[data-cf-next]')!.addEventListener('click',next,{signal:stepEvents.signal});
     host.querySelector('[data-cf-knowledge]')?.addEventListener('click',()=>{if(busy||finishDelivered)return;const shapeIds:Record<string,string>={bowl:'BOWL',meiping:'MEIPING',jar:'JAR',yuhuchun:'YUHU',cupstand:'ZHANTUO'};opts.onKnowledge?.(ceramic?`KN_SHAPE_${shapeIds[recipe.shape??'bowl']}`:`KN_PLATE_${(recipe.plate??'tile').toUpperCase()}`);},{signal:stepEvents.signal});
-    if(phase===0)renderSelection();else renderWorkspace();updateAction();
+    if(phase===0||choosing)renderSelection();else renderWorkspace();updateAction();
   }
   function optionIllustration(group:keyof Recipe,value:string){
     let url='';
@@ -152,7 +153,7 @@ export function mountCraft(host:HTMLElement, opts:CraftOptions):()=>void {
   }
   function renderSelection(){
     const container=host.querySelector('[data-cf-content]')!;
-    container.innerHTML=`<section class="cf-selection-panel"><h3 class="cf-panel-title">${ceramic?'挑选器形与材料':'选一块拓版'}</h3><div class="cf-selection cf-selection-paged"><nav class="cf-group-tabs" role="tablist" aria-label="配方类别">${groups.map(group=>`<button class="cf-group-tab" role="tab" id="cf-tab-${group}" aria-controls="cf-panel-${group}" aria-selected="${selectedGroup===group}" data-cf-group="${group}"><strong>${labels[group]}</strong><small data-cf-chosen="${group}"></small></button>`).join('')}</nav><div class="cf-group-panels">${groups.map(group=>`<fieldset class="cf-field" role="tabpanel" id="cf-panel-${group}" aria-labelledby="cf-tab-${group}" data-cf-panel="${group}" ${selectedGroup===group?'':'hidden'}><legend>${labels[group]}</legend><div class="cf-options">${OPTIONS.filter(o=>o.kind===opts.kind&&o.group===group).map(o=>{const enabled=opts.save.unlockedOptions.includes(o.id);return `<button class="cf-option" data-cf-option="${esc(o.id)}" aria-pressed="${recipe[group]===o.id.split(':')[1]}" ${enabled?'':'disabled title="在杂货铺或探索中解锁"'}>${optionIllustration(group,o.id.split(':')[1])}<span>${esc(o.name)}</span>${enabled?'':'<small>未解锁</small>'}</button>`;}).join('')}</div><p class="cf-description" data-cf-description="${group}"></p></fieldset>`).join('')}</div><aside class="cf-preview"><img alt="所选配方预览" data-cf-preview><strong data-cf-recipe-name></strong><small>按自己的喜好选择配方</small></aside></div></section>`;
+    container.innerHTML=`<section class="cf-selection-panel"><h3 class="cf-panel-title">${ceramic?(choosing?(phase===3?'画坯 · 选一道纹样':'施釉 · 选一种釉色'):'先选器形与成型工法'):'选一块拓版'}</h3><div class="cf-selection cf-selection-paged"><nav class="cf-group-tabs" role="tablist" aria-label="配方类别">${groups.map(group=>`<button class="cf-group-tab" role="tab" id="cf-tab-${group}" aria-controls="cf-panel-${group}" aria-selected="${selectedGroup===group}" data-cf-group="${group}"><strong>${labels[group]}</strong><small data-cf-chosen="${group}"></small></button>`).join('')}</nav><div class="cf-group-panels">${groups.map(group=>`<fieldset class="cf-field" role="tabpanel" id="cf-panel-${group}" aria-labelledby="cf-tab-${group}" data-cf-panel="${group}" ${selectedGroup===group?'':'hidden'}><legend>${labels[group]}</legend><div class="cf-options">${OPTIONS.filter(o=>o.kind===opts.kind&&o.group===group).map(o=>{const enabled=opts.save.unlockedOptions.includes(o.id);return `<button class="cf-option" data-cf-option="${esc(o.id)}" aria-pressed="${recipe[group]===o.id.split(':')[1]}" ${enabled?'':'disabled title="在杂货铺或探索中解锁"'}>${optionIllustration(group,o.id.split(':')[1])}<span>${esc(o.name)}</span>${enabled?'':'<small>未解锁</small>'}</button>`;}).join('')}</div><p class="cf-description" data-cf-description="${group}"></p></fieldset>`).join('')}</div><aside class="cf-preview"><img alt="所选配方预览" data-cf-preview><strong data-cf-recipe-name></strong><small>${ceramic&&!phase?'利坯后再选纹样和釉色':'选择喜欢的搭配'}</small></aside></div></section>`;
     const panel=container.querySelector('.cf-selection-panel')!;panel.append(host.querySelector('.cf-actions')!);
     const selectGroup=(group:keyof Recipe)=>{
       selectedGroup=group;
@@ -171,7 +172,7 @@ export function mountCraft(host:HTMLElement, opts:CraftOptions):()=>void {
   function updateSelection(){
     for(const group of groups){const description=host.querySelector(`[data-cf-description="${group}"]`);if(description)description.textContent=OPTIONS.find(o=>o.id===`${group}:${recipe[group]}`)?.description??'';const chosen=host.querySelector(`[data-cf-chosen="${group}"]`);if(chosen)chosen.textContent=optionName(group,recipe[group]);}
     const preview=host.querySelector<HTMLImageElement>('[data-cf-preview]');if(preview)preview.src=workImage(opts.kind,recipe);
-    const name=host.querySelector('[data-cf-recipe-name]');if(name)name.textContent=ceramic?`${optionName('palette',recipe.palette)}${optionName('shape',recipe.shape)}`:`${optionName('ink',recipe.ink)}色 · ${optionName('plate',recipe.plate)}`;
+    const name=host.querySelector('[data-cf-recipe-name]');if(name)name.textContent=ceramic?`${phase===4?optionName('palette',recipe.palette):''}${optionName('shape',recipe.shape)}`:`${optionName('ink',recipe.ink)}色 · ${optionName('plate',recipe.plate)}`;
   }
   function renderWorkspace(){
     const painting=(ceramic&&phase===4)||(!ceramic&&phase===3);
@@ -305,7 +306,7 @@ export function mountCraft(host:HTMLElement, opts:CraftOptions):()=>void {
     const root=host.querySelector<HTMLElement>('.cf-root');if(root)root.dataset.cfPeel=peel.toFixed(2);
   }
   function draw(){
-    if(!ctx||!canvas||phase===0||disposed)return;
+    if(!ctx||!canvas||choosing||phase===0||disposed)return;
     const c=ctx;c.clearRect(0,0,W,H);c.imageSmoothingEnabled=false;
     c.fillStyle='#745a3620';c.beginPath();c.ellipse(240,283,139,15,0,0,Math.PI*2);c.fill();
     const box=objectBox();
@@ -364,12 +365,13 @@ export function mountCraft(host:HTMLElement, opts:CraftOptions):()=>void {
   function line(from:Point,to:Point){if(!ctx)return;ctx.save();ctx.setLineDash([4,6]);ctx.strokeStyle='#6b805a';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(from.x,from.y);ctx.lineTo(to.x,to.y);ctx.stroke();ctx.restore();}
   async function next(){
     if(!canContinue()||busy||disposed||finishDelivered)return;advanceRemaining=null;sound();
-    if((ceramic&&phase===4)||(!ceramic&&phase===4)){
+    if(choosing){choosing=false;render();return;}
+    if(phase===4){
       busy=true;finishFailed=false;host.querySelector('.cf-error')!.textContent='';updateAction();
       try{await opts.onFinish({...recipe},{...appearance});finishDelivered=true;if(!disposed){busy=false;setStatus('制作完成，接下来为作品起名收藏。');updateAction();}}catch(error){if(!disposed){busy=false;finishFailed=true;host.querySelector('.cf-error')!.textContent=error instanceof Error?error.message:'暂时未能保存，请重试';setStatus('作品已完成，请重试提交后继续收藏。');updateAction();}}
       return;
     }
-    phase++;progress=0;done=false;grid=null;maskCanvas=null;paintCanvas=null;patternPlaced=false;render();
+    phase++;if(ceramic&&(phase===3||phase===4)){choosing=true;selectedGroup=phase===3?'pattern':'palette';groups=[selectedGroup];}progress=0;done=false;grid=null;maskCanvas=null;paintCanvas=null;patternPlaced=false;render();
   }
   function animate(time:number){
     if(disposed)return;

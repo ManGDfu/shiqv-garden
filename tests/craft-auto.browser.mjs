@@ -32,7 +32,7 @@ async function mount({kind='ceramic',method='wheel',pattern='plain',technique='d
   },{kind,assist,fail,defer});
   if(kind==='ceramic'){
     await page.locator('[data-cf-group="method"]').click();await page.locator(`[data-cf-option="method:${method}"]`).click();
-    await page.locator('[data-cf-group="pattern"]').click();await page.locator(`[data-cf-option="pattern:${pattern}"]`).click();
+    assert.equal(await page.locator('[data-cf-group=pattern],[data-cf-group=palette]').count(),0);
   }else{await page.locator('[data-cf-group="technique"]').click();await page.locator(`[data-cf-option="technique:${technique}"]`).click();}
   await run(3000);assert.equal(await phase(),'0','selection must wait for explicit Start');
   const bg=await root().evaluate(e=>getComputedStyle(e).backgroundImage);
@@ -66,8 +66,8 @@ async function makeCeramic(method,assist){
   assert.equal(await root().getAttribute('data-cf-state'),'success');await run(250);assert.equal(await phase(),'1','success feedback must remain visible');await advance(2,550);await inputRequired(2);
   await tap(205,95);
   if(method==='wheel'&&!assist){const before=await page.locator('canvas').evaluate(c=>c.toDataURL());await run(90);const after=await page.locator('canvas').evaluate(c=>c.toDataURL());assert.notEqual(after,before,'trim knife/local clay must move between visible frames');await page.screenshot({path:'test-results/craft-auto/trim-motion.png'});}
-  await tap(282,237);await advance(3);if(pattern==='plain')await advance(4);else{await inputRequired(3);if(assist)await tap(240,160);else await drag(65,150,240,160);await advance(4,1250);}
-  await inputRequired(4);await cover('ceramic','rub',assist);await run(800);
+  await tap(282,237);await advance(3);await page.locator('[data-cf-option="pattern:'+pattern+'"]').click();await page.locator('[data-cf-next]').click();if(pattern==='plain')await advance(4);else{await inputRequired(3);if(assist)await tap(240,160);else await drag(65,150,240,160);await advance(4,1250);}
+  await page.locator('[data-cf-option="palette:rice"]').click();await page.locator('[data-cf-next]').click();await inputRequired(4);await cover('ceramic','rub',assist);await run(800);
   const result=await page.evaluate(()=>window.__result);assert.equal(result.recipe.method,method);assert.equal(result.recipe.pattern,pattern);await page.locator('[data-cf-next]').evaluate(b=>{b.click();b.click();});await run(3000);assert.equal(await page.evaluate(()=>window.__calls),1);
   checks.push(`ceramic ${method}/${pattern} ${assist?'assist':'manual'} auto progression, real inputs and exactly-once completion`);
 }

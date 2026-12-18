@@ -36,7 +36,7 @@ function printGarden():GameSave{
 }
 function stageGarden():GameSave{
   let s=printGarden();[s]=make(s,'print');s=complete(complete(s));
-  s=reduce(s,{type:'explore',eventId:'EX04'});s=reduce(s,{type:'repair',building:'STAGE'});return s;
+  s=reduce(s,{type:'explore',eventId:'EX04'});for(let i=0;i<4&&s.coins<200;i++)s=complete(s);s=reduce(s,{type:'repair',building:'STAGE'});return s;
 }
 
 test('配置ID唯一，包含所有制作选项、11个游客和六展位',()=>{
@@ -60,7 +60,7 @@ test('昵称按Unicode可见字符计数，去首尾空格和控制字符',()=>{
 });
 test('未交接不能清扫，清扫与修复均防重复',()=>{
   assert.throws(()=>reduce(createSave(),{type:'clean',zone:'clean_a'}),/交接/);
-  const s=garden();assert.deepEqual(s.cleanedZones,['clean_a','clean_b','clean_c']);assert.equal(s.coins,80);
+  const s=garden();assert.deepEqual(s.cleanedZones,['clean_a','clean_b','clean_c']);assert.equal(s.coins,50);
   assert.equal(reduce(s,{type:'clean',zone:'clean_b'}),s);assert.equal(reduce(s,{type:'repair',building:'CERAMIC'}),s);
 });
 test('未清扫和无探索线索时直接调用命令仍被拒绝',()=>{
@@ -79,10 +79,10 @@ test('待收藏结果可序列化恢复，唯一实例与首作奖励不重复',
   let s=garden();s=reduce(s,{type:'prepareCraft',kind:'ceramic',recipe:CERAMIC});
   const wid=s.pendingCraft!.workId,variant=s.pendingCraft!.variant;
   s=validateSave(JSON.parse(JSON.stringify(s)));assert.equal(s.pendingCraft!.workId,wid);assert.equal(s.pendingCraft!.variant,variant);
-  s=reduce(s,{type:'saveCraft',name:'我的碗'});assert.equal(s.works[wid].name,'我的碗');assert.equal(s.coins,100);
+  s=reduce(s,{type:'saveCraft',name:'我的碗'});assert.equal(s.works[wid].name,'我的碗');assert.equal(s.coins,70);
   assert(s.unlockedOptions.includes('shape:meiping'));assert(s.unlockedOptions.includes('pattern:branch'));
   assert.equal(reduce(s,{type:'saveCraft',name:'重复保存'}),s);
-  const [next]=make(s);assert.equal(next.coins,100);assert.equal(Object.keys(next.works).length,2);
+  const [next]=make(s);assert.equal(next.coins,70);assert.equal(Object.keys(next.works).length,2);
 });
 test('未修复或未开放的配方不能直接制造，失败不改旧状态',()=>{
   const s=garden(),before=JSON.stringify(s);
@@ -107,7 +107,7 @@ test('移动同一作品只占一个展位，替换作品回背包',()=>{
 test('出售只接受背包未消费实例，同类初始额度2且不能卖两次',()=>{
   let s=garden(),a:string,b:string,c:string;[s,a]=make(s);[s,b]=make(s);[s,c]=make(s);
   s=reduce(s,{type:'bind',slotId:'yard_1',workId:a});assert.throws(()=>reduce(s,{type:'sell',workId:a}),/收回/);
-  s=reduce(s,{type:'bind',slotId:'yard_1',workId:null});s=reduce(s,{type:'sell',workId:a});assert.equal(s.coins,115);
+  s=reduce(s,{type:'bind',slotId:'yard_1',workId:null});s=reduce(s,{type:'sell',workId:a});assert.equal(s.coins,85);
   assert.throws(()=>reduce(s,{type:'sell',workId:a}),/出售/);assert.throws(()=>reduce(s,{type:'bind',slotId:'yard_1',workId:a}),/使用/);
   s=reduce(s,{type:'sell',workId:b});assert.throws(()=>reduce(s,{type:'sell',workId:c}),/额度/);assert.equal(s.saleQuota.ceramic,0);
 });
@@ -116,11 +116,11 @@ test('只修陶舍和一个陶作样品即可首场，院内空位只影响主�
   const done=complete(s);assert.equal(done.lastRunResult!.income.total,81);assert.equal(done.lastRunResult!.themeMet,false);
 });
 test('两件院内陶作的首场收益为91，余额191，首访仅06/07',()=>{
-  let s=ready(true);assert.equal(s.coins,100);s=reduce(s,{type:'startRun',themeId:'TH_CERAMIC',performanceId:null});
+  let s=ready(true);assert.equal(s.coins,70);s=reduce(s,{type:'startRun',themeId:'TH_CERAMIC',performanceId:null});
   assert.deepEqual(s.activeRun!.visitorPlan.map(v=>v.visitorId),['06','07']);
   assert.equal(uniqueVisitorCount(s),0);assert(!s.restoredBuildings.includes('PRINT'));
   s=reduce(s,{type:'advanceRun',elapsedMs:ACTIVITY_DURATION_MS});s=reduce(s,{type:'settle',runId:s.activeRun!.runId,kind:'completed'});
-  assert.equal(s.lastRunResult!.income.total,91);assert.equal(s.coins,191);assert.equal(uniqueVisitorCount(s),2);assert.equal(s.completedSessions,1);
+  assert.equal(s.lastRunResult!.income.total,91);assert.equal(s.coins,161);assert.equal(uniqueVisitorCount(s),2);assert.equal(s.completedSessions,1);
 });
 test('20秒前不能完整结算；保存活动、关闭重开不增加逻辑时间',()=>{
   let s=reduce(ready(),{type:'startRun',themeId:'TH_CERAMIC',performanceId:null});s=reduce(s,{type:'advanceRun',elapsedMs:7_200});
@@ -261,5 +261,38 @@ test('对象继承属性不是玩家所有的作品，不能改名、出售或�
     assert.throws(()=>reduce(s,{type:'sell',workId}),/不存在/);
   }
   assert.equal(({} as {location?:unknown}).location,undefined);
-  assert.equal(Object.keys(s.works).length,0);assert.equal(s.coins,80);
+  assert.equal(Object.keys(s.works).length,0);assert.equal(s.coins,50);
+});
+
+import {outing,decorIncome,incidents} from '../src/seasons';
+test('每场仅领取一次见闻，三件庭院装饰不重购，十一位街坊全部可收录',()=>{
+  let s=stageGarden(),wid:string;
+  s=reduce(s,{type:'explore',eventId:'EX03'});
+  const walk=outing(s)!;
+  const claim={type:'outing',place:walk[0],session:s.completedSessions} as const;
+  const before=s.coins;s=reduce(s,claim);assert.equal(s.coins,before+12);
+  assert.throws(()=>reduce(s,claim));assert.equal(outing(s),undefined);
+  [s,wid]=make(s,'print');s=reduce(s,{type:'bind',slotId:'sample_print',workId:wid});
+  for(let j=0;j<3;j++)s=complete(s,'TH_PRINT');
+  for(const key of ['plant','bench','flowers']){
+    s=reduce(s,{type:'furnish',key});
+    assert.equal(reduce(s,{type:'furnish',key}),s);
+  }
+  assert.equal(decorIncome(s),13);
+  for(let j=0;j<7;j++){
+    const before=s.coins;s=complete(s);const r=s.lastRunResult!;
+    assert.equal(r.income.decor,13);assert.equal(s.coins,before+r.income.total);
+    assert.equal(r.income.bonus??0,r.incident===undefined?0:incidents[r.incident][2]);
+    s=validateSave(JSON.parse(JSON.stringify(s)));
+  }
+  assert.equal(uniqueVisitorCount(s),11);
+  assert.throws(()=>reduce(s,claim));
+});
+test('修缮资金不足可继续营业，提前结束不会取得装饰和偶遇奖励',()=>{
+ let s=printGarden();[s]=make(s,'print');s=complete(complete(s));
+ s=reduce(s,{type:'explore',eventId:'EX04'});assert.throws(()=>reduce(s,{type:'repair',building:'STAGE'}),/还差/);
+ s=reduce(s,{type:'furnish',key:'bench'});
+ s=reduce(s,{type:'startRun',themeId:'TH_CERAMIC',performanceId:null});
+ s=reduce(s,{type:'settle',kind:'aborted',runId:s.activeRun!.runId});
+ assert.equal(s.lastRunResult!.income.total,0);
 });
